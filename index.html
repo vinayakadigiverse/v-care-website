@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- =========================================
+ <!-- =========================================
      SECTION 01: PREMIUM GLASS NAVIGATION
 ========================================= -->
 
@@ -22,34 +22,56 @@
 
     <div class="container">
 
-        <!-- Logo -->
-        <a class="navbar-brand" href="#">
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">
             <img src="assets/logo.png" alt="V-Care Services Logo">
         </a>
 
-        <!-- Mobile Toggle -->
-        <button class="navbar-toggler" type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNavbar">
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler mobile-menu-toggle"
+                type="button"
+                id="mobileMenuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
 
             <i class="bi bi-list"></i>
 
         </button>
 
-        <!-- Navigation Links -->
+        <!-- MOBILE OVERLAY -->
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+        <!-- NAVIGATION MENU -->
         <div class="collapse navbar-collapse" id="mainNavbar">
 
+            <!-- MOBILE DRAWER HEADER -->
+            <div class="mobile-drawer-header">
+
+                <span>MENU</span>
+
+                <button type="button"
+                        class="mobile-menu-close"
+                        id="mobileMenuClose"
+                        aria-label="Close navigation menu">
+
+                    <i class="bi bi-x-lg"></i>
+
+                </button>
+
+            </div>
+
+            <!-- NAVIGATION LINKS -->
             <ul class="navbar-nav mx-auto align-items-lg-center">
 
                 <li class="nav-item">
-                    <a class="nav-link active" href="#home">Home</a>
+                    <a class="nav-link" href="index.html">Home</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="./about.html">About</a>
                 </li>
 
-                <!-- Services Dropdown -->
+                <!-- SERVICES DROPDOWN -->
                 <li class="nav-item dropdown">
 
                     <a class="nav-link dropdown-toggle"
@@ -64,7 +86,7 @@
                     <ul class="dropdown-menu services-dropdown">
 
                         <li>
-                            <a class="dropdown-item" href="#">
+                            <a class="dropdown-item" href="./services/STP.html">
                                 ETP & STP Construction
                             </a>
                         </li>
@@ -104,21 +126,21 @@
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#work">Our Work</a>
+                    <a class="nav-link" href="index.html#work">Our Work</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#blog">Blog</a>
+                    <a class="nav-link" href="index.html#blog">Blog</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
+                    <a class="nav-link" href="index.html#contact">Contact</a>
                 </li>
 
             </ul>
 
-            <!-- Consultation Button -->
-            <a href="#contact" class="consultation-btn">
+            <!-- CONSULTATION BUTTON -->
+            <a href="index.html#contact" class="consultation-btn">
                 Get Consultation
                 <i class="bi bi-arrow-up-right"></i>
             </a>
@@ -126,8 +148,8 @@
         </div>
 
     </div>
+
 </nav>
-```html
 <!-- =========================================
      SECTION 02: ANIMATED HERO SECTION
 ========================================= -->
@@ -257,7 +279,7 @@
                             playsinline>
 
                             <source
-                                src="./assets/168060-838141700_medium.mp4"
+                                src="./assets/videos/168060-838141700_medium.mp4"
                                 type="video/mp4">
 
                         </video>

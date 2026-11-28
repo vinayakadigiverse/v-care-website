@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT PAGE</title>
+       <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <!-- =========================================
+     SECTION 01: PREMIUM GLASS NAVIGATION
+========================================= -->
+
+<nav class="navbar navbar-expand-lg glass-navbar fixed-top">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo.png" alt="V-Care Services Logo">
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler mobile-menu-toggle"
+                type="button"
+                id="mobileMenuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+
+            <i class="bi bi-list"></i>
+
+        </button>
+
+        <!-- MOBILE OVERLAY -->
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+        <!-- NAVIGATION MENU -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <!-- MOBILE DRAWER HEADER -->
+            <div class="mobile-drawer-header">
+
+                <span>MENU</span>
+
+                <button type="button"
+                        class="mobile-menu-close"
+                        id="mobileMenuClose"
+                        aria-label="Close navigation menu">
+
+                    <i class="bi bi-x-lg"></i>
+
+                </button>
+
+            </div>
+
+            <!-- NAVIGATION LINKS -->
+            <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <!-- SERVICES DROPDOWN -->
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+
+                        Services  ↓
+
+                    </a>
+
+                    <ul class="dropdown-menu services-dropdown">
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                ETP & STP Construction
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Plant Operation & Maintenance
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Environmental Consultancy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Laboratory Testing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Pollution Board NOC
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Water Treatment Solutions
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#work">Our Work</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#blog">Blog</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- CONSULTATION BUTTON -->
+            <a href="index.html#contact" class="consultation-btn">
+                Get Consultation
+                <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+    </div>
+</nav>
+<br>
+<!-- =========================================
+     SECTION 01: COMPANY STORY & TEAM
+========================================= -->
+
+<section class="company-story-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <!-- LEFT: OUR STORY -->
+            <div class="col-lg-6">
+
+                <span class="story-label">OUR STORY</span>
+
+                <h2>
+                    Built with a Purpose.
+                    <span>Driven by Responsibility.</span>
+                </h2>
+
+                <p>
+                    V-Care Services was established with a vision to
+                    provide practical environmental engineering
+                    solutions and support industries in managing
+                    their environmental responsibilities.
+                </p>
+
+                <p>
+                    With a focus on water and wastewater treatment,
+                    environmental consultancy and technical services,
+                    we aim to help businesses adopt responsible
+                    practices and create a cleaner environment.
+                </p>
+
+                <div class="story-purpose">
+
+                    <i class="bi bi-globe-asia-australia"></i>
+
+                    <div>
+                        <h5>Our Purpose</h5>
+
+                        <p>
+                            To contribute towards a sustainable future
+                            through reliable engineering solutions,
+                            environmental awareness and responsible practices.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: TEAM CAROUSEL -->
+            <div class="col-lg-6">
+
+                <div class="team-box">
+
+                    <!-- CAROUSEL HEADING -->
+                    <div class="team-header">
+
+                        <div>
+                            <span>THE PEOPLE BEHIND V-CARE</span>
+                            <h3>Meet Our Team</h3>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOOTSTRAP CAROUSEL -->
+                    <div id="teamCarousel"
+                         class="carousel slide"
+                         data-bs-ride="carousel"
+                         data-bs-interval="2500"
+                         data-bs-pause="hover">
+
+                        <div class="carousel-inner">
+
+                            <!-- MEMBER 01 -->
+                            <div class="carousel-item active">
+
+                                <div class="team-photo">
+
+                                    <i class="bi bi-person-fill"></i>
+
+                                    <span>MEMBER 01</span>
+
+                                </div>
+
+                                <div class="team-details">
+
+                                    <h4>Member Name 01</h4>
+
+                                    <p>Founder & Managing Director</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- MEMBER 02 -->
+                            <div class="carousel-item">
+
+                                <div class="team-photo">
+
+                                    <i class="bi bi-person-fill"></i>
+
+                                    <span>MEMBER 02</span>
+
+                                </div>
+
+                                <div class="team-details">
+
+                                    <h4>Member Name 02</h4>
+
+                                    <p>Director</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- MEMBER 03 -->
+                            <div class="carousel-item">
+
+                                <div class="team-photo">
+
+                                    <i class="bi bi-person-fill"></i>
+
+                                    <span>MEMBER 03</span>
+
+                                </div>
+
+                                <div class="team-details">
+
+                                    <h4>Member Name 03</h4>
+
+                                    <p>Technical Head</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- =========================================
+     ABOUT PAGE - SECTION 01: HERO
+========================================= -->
+
+<section class="about-hero">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6">
+
+                <span class="about-label">
+                    ABOUT V-CARE
+                </span>
+
+                <h1>
+                    Engineering Solutions
+                    for a <span>Sustainable Future.</span>
+                </h1>
+
+                <p>
+                    V-Care Services provides environmental engineering
+                    and consultancy solutions designed to help industries
+                    manage water, wastewater and environmental compliance
+                    requirements.
+                </p>
+
+                <p>
+                    We focus on practical solutions, reliable execution
+                    and responsible environmental management.
+                </p>
+
+                <a href="index.html#contact" class="about-hero-btn">
+                    Get in Touch
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="col-lg-6">
+
+                <div class="about-hero-image">
+
+                    <img src="./assets/images/noFilter.webp"
+                         alt="Environmental engineering and water treatment facility">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 02: WHO WE ARE
+========================================= -->
+
+<section class="who-we-are">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6">
+
+                <span class="who-label">WHO WE ARE</span>
+
+                <h2>
+                    Practical Environmental
+                    Solutions for <span>Modern Industries.</span>
+                </h2>
+
+                <p>
+                    V-Care Services focuses on environmental engineering
+                    and consultancy solutions that help businesses manage
+                    their water, wastewater and environmental requirements.
+                </p>
+
+                <p>
+                    From treatment plant construction and operation to
+                    environmental consultancy, laboratory testing and
+                    regulatory support, we aim to provide practical
+                    solutions based on each client's requirements.
+                </p>
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-6">
+
+                <div class="who-expertise">
+
+                    <div class="expertise-item">
+                        <i class="bi bi-droplet-half"></i>
+                        <div>
+                            <h5>Water & Wastewater Management</h5>
+                            <p>ETP, STP and water treatment solutions.</p>
+                        </div>
+                    </div>
+
+                    <div class="expertise-item">
+                        <i class="bi bi-gear-wide-connected"></i>
+                        <div>
+                            <h5>Plant Operation & Maintenance</h5>
+                            <p>Operational support for treatment facilities.</p>
+                        </div>
+                    </div>
+
+                    <div class="expertise-item">
+                        <i class="bi bi-clipboard-check"></i>
+                        <div>
+                            <h5>Environmental Consultancy</h5>
+                            <p>Environmental guidance and compliance support.</p>
+                        </div>
+                    </div>
+
+                    <div class="expertise-item">
+                        <i class="bi bi-graph-up"></i>
+                        <div>
+                            <h5>Testing & Regulatory Support</h5>
+                            <p>Laboratory testing and pollution board assistance.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 03: OUR EXPERTISE
+========================================= -->
+
+<section class="expertise-section">
+
+    <div class="container">
+
+        <div class="expertise-heading">
+            <span>OUR EXPERTISE</span>
+            <h2>Environmental Solutions <br>Built Around Your Needs.</h2>
+            <p>
+                We provide practical engineering and environmental
+                solutions to support industries at every stage.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- CARD 01 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card">
+                    <span class="expertise-number">01</span>
+                    <i class="bi bi-droplet-half"></i>
+                    <h4>Water & Wastewater Treatment</h4>
+                    <p>
+                        ETP, STP and water treatment solutions
+                        for industrial and commercial requirements.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CARD 02 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card">
+                    <span class="expertise-number">02</span>
+                    <i class="bi bi-gear-wide-connected"></i>
+                    <h4>Plant Operation & Maintenance</h4>
+                    <p>
+                        Treatment plant operation, maintenance
+                        and performance support.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CARD 03 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card">
+                    <span class="expertise-number">03</span>
+                    <i class="bi bi-clipboard-check"></i>
+                    <h4>Environmental Consultancy</h4>
+                    <p>
+                        Environmental approvals, regulatory
+                        guidance and compliance assistance.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CARD 04 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="expertise-card">
+                    <span class="expertise-number">04</span>
+                    <i class="bi bi-eyedropper"></i>
+                    <h4>Laboratory Testing</h4>
+                    <p>
+                        Environmental sample testing and
+                        analytical support for industries.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 04: MISSION & VISION
+========================================= -->
+
+<section class="mv-section">
+    <div class="container">
+
+        <div class="mv-heading">
+            <span>OUR PURPOSE</span>
+            <h2>Driven by Purpose.<br>Focused on a Better Future.</h2>
+            <p>
+                Our work is guided by a commitment to responsible
+                environmental practices and practical engineering solutions.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Mission -->
+            <div class="col-lg-6">
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="bi bi-bullseye"></i>
+                    </div>
+
+                    <span class="mv-number">01 / OUR MISSION</span>
+
+                    <h3>Delivering Practical Environmental Solutions.</h3>
+
+                    <p>
+                        To provide reliable environmental engineering,
+                        consultancy and treatment solutions that help
+                        industries manage their environmental responsibilities
+                        efficiently and responsibly.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Vision -->
+            <div class="col-lg-6">
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="bi bi-eye"></i>
+                    </div>
+
+                    <span class="mv-number">02 / OUR VISION</span>
+
+                    <h3>Building a More Sustainable Tomorrow.</h3>
+
+                    <p>
+                        To contribute towards a cleaner and more sustainable
+                        environment by supporting industries with responsible
+                        water management, pollution control and environmental
+                        practices.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 05: WHY CHOOSE US
+========================================= -->
+
+<section class="why-vcare">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Left Content -->
+            <div class="col-lg-5">
+                <span class="why-vcare-label">WHY CHOOSE V-CARE</span>
+
+                <h2>
+                    A Reliable Partner for
+                    <span>Environmental Solutions.</span>
+                </h2>
+
+                <p>
+                    Choosing the right environmental partner matters.
+                    We focus on understanding your requirements and
+                    providing practical solutions that support your
+                    operational and environmental goals.
+                </p>
+            </div>
+
+            <!-- Right Features -->
+            <div class="col-lg-7">
+                <div class="why-vcare-grid">
+
+                    <div class="why-vcare-item">
+                        <i class="bi bi-tools"></i>
+                        <h4>Practical Engineering Approach</h4>
+                        <p>
+                            Solutions developed around actual site
+                            conditions and operational requirements.
+                        </p>
+                    </div>
+
+                    <div class="why-vcare-item">
+                        <i class="bi bi-diagram-3"></i>
+                        <h4>Integrated Services</h4>
+                        <p>
+                            Support across treatment systems,
+                            consultancy, testing and maintenance.
+                        </p>
+                    </div>
+
+                    <div class="why-vcare-item">
+                        <i class="bi bi-person-check"></i>
+                        <h4>Client-Focused Support</h4>
+                        <p>
+                            Attention to individual project needs
+                            and clear communication throughout.
+                        </p>
+                    </div>
+
+                    <div class="why-vcare-item">
+                        <i class="bi bi-shield-check"></i>
+                        <h4>Responsible Practices</h4>
+                        <p>
+                            Emphasis on environmental responsibility
+                            and applicable compliance requirements.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 06: INDUSTRIES
+========================================= -->
+
+<section class="industries-section">
+    <div class="container">
+
+        <div class="industries-heading">
+            <span>INDUSTRIES WE SERVE</span>
+            <h2>Supporting Industries Across<br>Different Sectors.</h2>
+            <p>
+                Environmental requirements vary across industries.
+                Our solutions are designed around the specific needs
+                of different industrial and commercial sectors.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-buildings"></i>
+                    <h4>Manufacturing</h4>
+                    <p>Environmental and wastewater management for manufacturing facilities.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-capsule"></i>
+                    <h4>Pharmaceuticals</h4>
+                    <p>Treatment and environmental support for pharmaceutical operations.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-flask"></i>
+                    <h4>Chemical Industries</h4>
+                    <p>Wastewater treatment and pollution management solutions.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-cup-straw"></i>
+                    <h4>Food & Beverage</h4>
+                    <p>Environmental solutions for food processing and production units.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-hospital"></i>
+                    <h4>Healthcare</h4>
+                    <p>Wastewater management support for hospitals and healthcare facilities.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-building"></i>
+                    <h4>Commercial Buildings</h4>
+                    <p>Water and sewage treatment support for commercial properties.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-houses"></i>
+                    <h4>Residential Projects</h4>
+                    <p>STP and water management solutions for residential developments.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="industry-card">
+                    <i class="bi bi-grid-3x3-gap"></i>
+                    <h4>Industrial Estates</h4>
+                    <p>Environmental support for industrial parks and shared facilities.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 07: OUR APPROACH
+========================================= -->
+
+<section class="approach-section">
+    <div class="container">
+
+        <div class="approach-heading">
+            <span>OUR APPROACH</span>
+            <h2>A Clear Process.<br>Practical Results.</h2>
+            <p>
+                We follow a structured approach to understand project
+                requirements and deliver suitable environmental solutions.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Step 01 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="approach-card">
+                    <span class="approach-number">01</span>
+                    <i class="bi bi-chat-square-text"></i>
+                    <h4>Understand</h4>
+                    <p>
+                        We understand your requirements, challenges
+                        and project objectives.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 02 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="approach-card">
+                    <span class="approach-number">02</span>
+                    <i class="bi bi-clipboard-data"></i>
+                    <h4>Assess & Plan</h4>
+                    <p>
+                        We evaluate the requirements and identify
+                        suitable technical solutions.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 03 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="approach-card">
+                    <span class="approach-number">03</span>
+                    <i class="bi bi-gear"></i>
+                    <h4>Execute</h4>
+                    <p>
+                        We work towards implementing the agreed
+                        solution according to project needs.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 04 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="approach-card">
+                    <span class="approach-number">04</span>
+                    <i class="bi bi-headset"></i>
+                    <h4>Support</h4>
+                    <p>
+                        We provide relevant operational and
+                        technical support as required.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- =========================================
+     ABOUT PAGE - SECTION 08: CONTACT CTA
+========================================= -->
+
+<section class="about-cta">
+    <div class="container">
+        <div class="about-cta-content">
+
+            <div>
+                <span>LET'S WORK TOGETHER</span>
+
+                <h2>
+                    Looking for the Right
+                    Environmental Solution?
+                </h2>
+
+                <p>
+                    Connect with V-Care Services to discuss your
+                    water treatment, wastewater management or
+                    environmental consultancy requirements.
+                </p>
+            </div>
+
+            <div class="about-cta-action">
+                <a href="index.html#contact">
+                    Contact Our Team
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<br>
+<!-- =========================================
+     SECTION 10: PREMIUM FOOTER
+========================================= -->
+
+<footer class="main-footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+            <!-- COLUMN 1: BRAND -->
+            <div class="footer-brand">
+
+                <a href="#home" class="footer-logo">
+                    <img src="assets/logo.png" alt="V-Care Services">
+                </a>
+
+                <p class="footer-description">
+                    Your trusted partner for environmental consultancy,
+                    industrial compliance and sustainable engineering solutions.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- COLUMN 2: QUICK LINKS -->
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Our Projects</a></li>
+                    <li><a href="#showcase">Videos</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 3: SERVICES -->
+            <div class="footer-column footer-services">
+
+                <h4>Our Services</h4>
+
+                <ul>
+                    <li><a href="#services">Environmental Clearances & Approvals</a></li>
+                    <li><a href="#services">Pollution NOC / CTE / CTO Assistance</a></li>
+                    <li><a href="#services">Environmental Audits</a></li>
+                    <li><a href="#services">Government Compliance Documentation</a></li>
+                    <li><a href="#services">Industrial Consultancy</a></li>
+                    <li><a href="#services">STP / ETP Annual Maintenance</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 4: CONTACT -->
+            <div class="footer-column footer-contact">
+
+                <h4>Contact Information</h4>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <p>Your Office Address, India</p>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:info@yourcompany.com">
+                        info@yourcompany.com
+                    </a>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-clock"></i>
+                    <p>Monday – Saturday · 9 AM – 6 PM</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="footer-year"></span> V-Care Services.
+                All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="bi bi-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

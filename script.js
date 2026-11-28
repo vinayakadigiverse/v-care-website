@@ -1,3 +1,68 @@
+/* =========================================
+   MOBILE NAVIGATION DRAWER
+========================================= */
+
+const menuToggle = document.getElementById("mobileMenuToggle");
+const menuClose = document.getElementById("mobileMenuClose");
+const navbarMenu = document.getElementById("mainNavbar");
+const menuOverlay = document.getElementById("mobileMenuOverlay");
+
+function openMobileMenu() {
+
+    navbarMenu.classList.add("show");
+    menuOverlay.classList.add("show");
+
+    document.body.classList.add("mobile-menu-open");
+
+    menuToggle.setAttribute("aria-expanded", "true");
+
+}
+
+function closeMobileMenu() {
+
+    navbarMenu.classList.remove("show");
+    menuOverlay.classList.remove("show");
+
+    document.body.classList.remove("mobile-menu-open");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+
+}
+
+// OPEN MENU
+menuToggle.addEventListener("click", openMobileMenu);
+
+// CLOSE MENU
+menuClose.addEventListener("click", closeMobileMenu);
+
+// CLOSE WHEN CLICKING OVERLAY
+menuOverlay.addEventListener("click", closeMobileMenu);
+
+// CLOSE WHEN CLICKING A NAVIGATION LINK
+navbarMenu.querySelectorAll(".nav-link:not(.dropdown-toggle), .dropdown-item")
+    .forEach(link => {
+
+        link.addEventListener("click", closeMobileMenu);
+
+    });
+
+// CLOSE USING ESCAPE KEY
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeMobileMenu();
+    }
+
+});
+
+// RESET WHEN RESIZING TO DESKTOP
+window.addEventListener("resize", function() {
+
+    if (window.innerWidth > 991) {
+        closeMobileMenu();
+    }
+
+});
 
 // =========================================
 // SECTION 02: HERO SLIDER
@@ -141,8 +206,8 @@ contactForm.addEventListener("submit", function (e) {
     const message = document.getElementById("contactMessage").value.trim();
 
     // V-CARE BUSINESS DETAILS
-    const whatsappNumber = "91XXXXXXXXXX";
-    const businessEmail = "yourbusiness@gmail.com";
+    const whatsappNumber = "+917083021583";
+    const businessEmail = "vinayakadigiverse@gmail.com";
 
     const enquiryMessage = `
 NEW WEBSITE ENQUIRY - V-CARE SERVICES
@@ -158,7 +223,7 @@ ${message}
 
     // WHATSAPP URL
     const whatsappURL =
-        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiryMessage)}`;
+        `https://wa.me/${+917083021583}?text=${encodeURIComponent(enquiryMessage)}`;
 
     // GMAIL URL
     const gmailURL =
@@ -205,3 +270,108 @@ document.querySelectorAll(".faq-question").forEach((question) => {
 
 document.getElementById("footer-year").textContent =
     new Date().getFullYear();
+
+
+    //NAVIGATION SERVICES DROPDOWN HOVER
+    document.querySelectorAll(".navbar .nav-item.dropdown").forEach(item => {
+    const toggle = item.querySelector(".dropdown-toggle");
+
+    item.addEventListener("mouseenter", () => {
+        if (window.innerWidth >= 992) {
+            bootstrap.Dropdown.getOrCreateInstance(toggle).show();
+        }
+    });
+
+    item.addEventListener("mouseleave", () => {
+        if (window.innerWidth >= 992) {
+            bootstrap.Dropdown.getOrCreateInstance(toggle).hide();
+        }
+    });
+});
+
+//about us page javascript
+/* =========================================
+   TEAM CAROUSEL
+========================================= */
+
+(function () {
+
+    const track = document.getElementById("teamTrack");
+
+    if (!track) return;
+
+    const slides = track.querySelectorAll(".team-slide");
+
+    const nextBtn = document.getElementById("teamNext");
+    const prevBtn = document.getElementById("teamPrev");
+
+    const current = document.getElementById("teamCurrent");
+    const total = document.getElementById("teamTotal");
+    const progress = document.getElementById("teamProgressBar");
+
+    let index = 0;
+    let timer;
+
+    const totalSlides = slides.length;
+
+    total.textContent = String(totalSlides).padStart(2, "0");
+
+    function showSlide() {
+
+        track.style.transform =
+            "translateX(-" + (index * 100) + "%)";
+
+        current.textContent =
+            String(index + 1).padStart(2, "0");
+
+        progress.style.width =
+            ((index + 1) / totalSlides * 100) + "%";
+
+    }
+
+    function nextSlide() {
+
+        index = (index + 1) % totalSlides;
+
+        showSlide();
+
+    }
+
+    function previousSlide() {
+
+        index = (index - 1 + totalSlides) % totalSlides;
+
+        showSlide();
+
+    }
+
+    function startSlider() {
+
+        clearInterval(timer);
+
+        timer = setInterval(function () {
+
+            nextSlide();
+
+        }, 3000);
+
+    }
+
+    nextBtn.addEventListener("click", function () {
+
+        nextSlide();
+        startSlider();
+
+    });
+
+    prevBtn.addEventListener("click", function () {
+
+        previousSlide();
+        startSlider();
+
+    });
+
+    showSlide();
+    startSlider();
+
+})();

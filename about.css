@@ -1,0 +1,939 @@
+/* =========================================
+   SECTION 01: COMPANY STORY
+========================================= */
+
+.company-story-section {
+    padding: 95px 0;
+    background: #f3f7f1;
+}
+
+.story-label {
+    display: inline-block;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.company-story-section h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 45px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.company-story-section h2 span {
+    display: block;
+    color: #16875f;
+}
+
+.company-story-section .col-lg-6 > p {
+    color: #68756c;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+
+/* PURPOSE BOX */
+
+.story-purpose {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    margin-top: 28px;
+    background: #fff;
+    border-left: 4px solid #16875f;
+    border-radius: 6px;
+}
+
+.story-purpose > i {
+    color: #16875f;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.story-purpose h5 {
+    color: #19372b;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.story-purpose p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================================
+   TEAM CAROUSEL
+========================================= */
+
+.team-box {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e8eee9;
+    border-radius: 9px;
+}
+
+.team-header {
+    margin-bottom: 25px;
+}
+
+.team-header span {
+    color: #16875f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.team-header h3 {
+    color: #19372b;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 8px 0 0;
+}
+
+
+/* MEMBER PLACEHOLDER */
+
+.team-photo {
+    width: 100%;
+    height: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #e8f1eb;
+    color: #16875f;
+    border-radius: 7px;
+}
+
+.team-photo i {
+    font-size: 65px;
+}
+
+.team-photo span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* MEMBER DETAILS */
+
+.team-details {
+    padding-top: 20px;
+}
+
+.team-details h4 {
+    color: #19372b;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.team-details p {
+    color: #16875f;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .company-story-section {
+        padding: 70px 0;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .company-story-section {
+        padding: 55px 0;
+    }
+
+    .team-box {
+        padding: 20px;
+    }
+
+    .team-photo {
+        height: 280px;
+    }
+
+    .team-header h3 {
+        font-size: 22px;
+    }
+
+
+}
+/* =========================================
+   ABOUT PAGE - SECTION 01: HERO
+========================================= */
+
+.about-hero {
+    padding: 150px 0 90px;
+    background: #f3f7f1;
+}
+
+.about-label {
+    display: inline-block;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.about-hero h1 {
+    font-size: clamp(36px, 4.5vw, 58px);
+    line-height: 1.15;
+    font-weight: 700;
+    color: #19372b;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 span {
+    color: #16875f;
+}
+
+.about-hero p {
+    color: #66736a;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    max-width: 520px;
+}
+
+.about-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 18px;
+    padding: 14px 22px;
+
+    background: #16875f;
+    color: #ffffff;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.about-hero-btn:hover {
+    background: #125c43;
+    color: #ffffff;
+}
+
+.about-hero-image {
+    height: 440px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .about-hero {
+        padding: 120px 0 65px;
+    }
+
+    .about-hero-image {
+        height: 350px;
+        margin-top: 40px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .about-hero {
+        padding: 110px 0 50px;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .about-hero-image {
+        height: 270px;
+    }
+
+}
+/* =========================================
+   ABOUT PAGE - SECTION 02: WHO WE ARE
+========================================= */
+
+.who-we-are {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.who-label {
+    display: inline-block;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.who-we-are h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.who-we-are h2 span {
+    color: #16875f;
+}
+
+.who-we-are p {
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* EXPERTISE */
+
+.who-expertise {
+    padding-left: 35px;
+}
+
+.expertise-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.expertise-item:last-child {
+    border-bottom: none;
+}
+
+.expertise-item i {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #edf6ef;
+    color: #16875f;
+
+    border-radius: 8px;
+    font-size: 22px;
+}
+
+.expertise-item h5 {
+    color: #19372b;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.expertise-item p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .who-we-are {
+        padding: 65px 0;
+    }
+
+    .who-expertise {
+        padding-left: 0;
+        margin-top: 35px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .who-we-are {
+        padding: 55px 0;
+    }
+
+    .expertise-item {
+        gap: 14px;
+        padding: 18px 0;
+    }
+
+}
+
+/* =========================================
+   ABOUT PAGE - SECTION 03: OUR EXPERTISE
+========================================= */
+
+.expertise-section {
+    padding: 90px 0;
+    background: #f3f7f1;
+}
+
+.expertise-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.expertise-heading span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.expertise-heading h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.expertise-heading p {
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.expertise-card {
+    height: 100%;
+    min-height: 270px;
+    padding: 28px 24px;
+    background: #ffffff;
+    border: 1px solid #e8eee9;
+    border-radius: 8px;
+}
+
+.expertise-number {
+    display: block;
+    color: #16875f;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.expertise-card i {
+    display: block;
+    color: #16875f;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.expertise-card h4 {
+    color: #19372b;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.expertise-card p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .expertise-section {
+        padding: 60px 0;
+    }
+
+    .expertise-heading {
+        margin-bottom: 35px;
+    }
+
+    .expertise-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+}
+/* =========================================
+   ABOUT PAGE - SECTION 04: MISSION & VISION
+========================================= */
+
+.mv-section {
+    padding: 90px 0;
+    background: #fff;
+}
+
+.mv-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.mv-heading span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.mv-heading h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.mv-heading p {
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.mv-card {
+    height: 100%;
+    padding: 38px;
+    background: #f3f7f1;
+    border-left: 4px solid #16875f;
+    border-radius: 6px;
+}
+
+.mv-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    color: #16875f;
+    border-radius: 8px;
+    font-size: 25px;
+    margin-bottom: 28px;
+}
+
+.mv-number {
+    display: block;
+    color: #16875f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.mv-card h3 {
+    color: #19372b;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.mv-card p {
+    color: #68756c;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+    .mv-section {
+        padding: 60px 0;
+    }
+
+    .mv-heading {
+        margin-bottom: 35px;
+    }
+
+    .mv-card {
+        padding: 28px 24px;
+    }
+
+    .mv-card h3 {
+        font-size: 20px;
+    }
+}
+
+/* =========================================
+   ABOUT PAGE - SECTION 05: WHY CHOOSE US
+========================================= */
+
+.why-vcare {
+    padding: 90px 0;
+    background: #f3f7f1;
+}
+
+.why-vcare-label {
+    display: inline-block;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.why-vcare h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.why-vcare h2 span {
+    color: #16875f;
+}
+
+.why-vcare > .container > .row > .col-lg-5 > p {
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 440px;
+}
+
+.why-vcare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.why-vcare-item {
+    padding: 28px 24px;
+    background: #fff;
+    border: 1px solid #e8eee9;
+    border-radius: 7px;
+}
+
+.why-vcare-item i {
+    display: inline-flex;
+    color: #16875f;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.why-vcare-item h4 {
+    color: #19372b;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.why-vcare-item p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+    .why-vcare {
+        padding: 65px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .why-vcare {
+        padding: 55px 0;
+    }
+
+    .why-vcare-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .why-vcare-item {
+        padding: 24px;
+    }
+}
+/* =========================================
+   ABOUT PAGE - SECTION 06: INDUSTRIES
+========================================= */
+
+.industries-section {
+    padding: 90px 0;
+    background: #fff;
+}
+
+.industries-heading {
+    max-width: 650px;
+    text-align: center;
+    margin: 0 auto 50px;
+}
+
+.industries-heading span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.industries-heading h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.industries-heading p {
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.industry-card {
+    height: 100%;
+    min-height: 210px;
+    padding: 28px 24px;
+    background: #f3f7f1;
+    border: 1px solid #e8eee9;
+    border-radius: 7px;
+}
+
+.industry-card i {
+    display: inline-flex;
+    color: #16875f;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.industry-card h4 {
+    color: #19372b;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.industry-card p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+    .industries-section {
+        padding: 60px 0;
+    }
+
+    .industries-heading {
+        margin-bottom: 35px;
+    }
+
+    .industry-card {
+        min-height: auto;
+        padding: 24px;
+    }
+}
+
+/* =========================================
+   ABOUT PAGE - SECTION 07: OUR APPROACH
+========================================= */
+
+.approach-section {
+    padding: 90px 0;
+    background: #f3f7f1;
+}
+
+.approach-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.approach-heading span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.approach-heading h2 {
+    color: #19372b;
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.approach-heading p {
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.approach-card {
+    height: 100%;
+    min-height: 260px;
+    padding: 28px 24px;
+    background: #fff;
+    border: 1px solid #e8eee9;
+    border-radius: 7px;
+}
+
+.approach-number {
+    display: block;
+    color: #16875f;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.approach-card i {
+    display: inline-flex;
+    color: #16875f;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.approach-card h4 {
+    color: #19372b;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.approach-card p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+    .approach-section {
+        padding: 60px 0;
+    }
+
+    .approach-heading {
+        margin-bottom: 35px;
+    }
+
+    .approach-card {
+        min-height: auto;
+        padding: 25px;
+    }
+}
+/* =========================================
+   ABOUT PAGE - SECTION 08: CONTACT CTA
+========================================= */
+
+.about-cta {
+    padding: 75px 0;
+    background: #19372b;
+}
+
+.about-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-cta-content > div:first-child {
+    max-width: 650px;
+}
+
+.about-cta-content span {
+    display: inline-block;
+    color: #7ed6a8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.about-cta-content h2 {
+    color: #fff;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.about-cta-content p {
+    color: #c3d2c8;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.about-cta-action {
+    flex-shrink: 0;
+}
+
+.about-cta-action a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 24px;
+    background: #16875f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.about-cta-action a:hover {
+    background: #116b4a;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .about-cta {
+        padding: 60px 0;
+    }
+
+    .about-cta-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+    }
+}

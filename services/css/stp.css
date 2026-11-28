@@ -1,0 +1,813 @@
+/* =========================================
+   SECTION 01: ETP & STP HERO
+========================================= */
+
+.wastewater-hero {
+    padding: 110px 0;
+    background: #f3f7f1;
+    overflow: hidden;
+}
+
+.wastewater-label {
+    display: inline-block;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.wastewater-hero h1 {
+    color: #19372b;
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 750;
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+.wastewater-hero h1 span {
+    display: block;
+    color: #16875f;
+}
+
+.wastewater-hero p {
+    max-width: 570px;
+    color: #68756c;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.wastewater-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.wastewater-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 23px;
+    background: #16875f;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.wastewater-btn:hover {
+    background: #116b4a;
+    color: #fff;
+}
+
+.wastewater-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #19372b;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.wastewater-link:hover {
+    color: #16875f;
+}
+
+.wastewater-hero-image {
+    height: 430px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.wastewater-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .wastewater-hero {
+        padding: 80px 0;
+    }
+
+    .wastewater-hero-image {
+        height: 360px;
+        margin-top: 45px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .wastewater-hero {
+        padding: 60px 0;
+    }
+
+    .wastewater-hero h1 {
+        font-size: 36px;
+    }
+
+    .wastewater-hero p {
+        font-size: 14px;
+    }
+
+    .wastewater-buttons {
+        gap: 20px;
+    }
+
+    .wastewater-hero-image {
+        height: 260px;
+        margin-top: 35px;
+    }
+
+}
+
+/* =========================================
+   SECTION 02: TREATMENT PLANT SOLUTIONS
+========================================= */
+
+.treatment-solutions {
+    padding: 95px 0;
+    background: #ffffff;
+}
+
+.solutions-heading {
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+.solutions-heading > span {
+    display: inline-block;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.solutions-heading h2 {
+    color: #19372b;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 17px;
+}
+
+.solutions-heading h2 span {
+    color: #16875f;
+}
+
+.solutions-heading p {
+    color: #68756c;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* SOLUTION CARD */
+
+.solution-card {
+    height: 100%;
+    background: #f6f8f5;
+    border: 1px solid #e8eee9;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: 0.25s ease;
+}
+
+.solution-card:hover {
+    transform: translateY(-5px);
+    border-color: #cbded1;
+}
+
+/* IMAGE */
+
+.solution-image {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+}
+
+.solution-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.solution-card:hover .solution-image img {
+    transform: scale(1.04);
+}
+
+.solution-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: #16875f;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* CONTENT */
+
+.solution-content {
+    padding: 28px;
+}
+
+.solution-category {
+    color: #16875f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.solution-content h3 {
+    color: #19372b;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.solution-content p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* FEATURES */
+
+.solution-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid #e1e9e2;
+}
+
+.solution-features span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #435349;
+    font-size: 12px;
+}
+
+.solution-features i {
+    color: #16875f;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .treatment-solutions {
+        padding: 65px 0;
+    }
+
+    .solutions-heading {
+        margin-bottom: 30px;
+    }
+
+    .solution-image {
+        height: 220px;
+    }
+
+    .solution-content {
+        padding: 22px;
+    }
+
+    .solution-content h3 {
+        font-size: 19px;
+    }
+
+}
+.extra-features {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.solution-features.expanded .extra-features {
+    display: flex;
+}
+
+.show-more-btn {
+    width: fit-content;
+    padding: 0;
+    margin-top: 8px;
+    border: none;
+    background: transparent;
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.show-more-btn i {
+    margin-left: 5px;
+}
+
+.show-more-btn:hover {
+    color: #116b4a;
+}
+/* =========================================
+   SECTION 03: INSIDE THE TREATMENT PLANT
+========================================= */
+
+.plant-components-section {
+    padding: 95px 0;
+    background: #f3f7f1;
+}
+
+.components-heading {
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.components-heading > span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.components-heading h2 {
+    color: #19372b;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.components-heading h2 span {
+    color: #16875f;
+}
+
+.components-heading p {
+    color: #68756c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* TABS */
+
+.plant-tabs {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #dce6de;
+    margin-bottom: 28px;
+}
+
+.plant-tabs .nav-link {
+    padding: 13px 22px;
+    color: #68756c;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.plant-tabs .nav-link.active {
+    color: #16875f;
+    background: transparent;
+    border-bottom-color: #16875f;
+}
+
+/* COMPONENT CARDS */
+
+.component-card {
+    height: 100%;
+    min-height: 210px;
+    position: relative;
+    padding: 27px;
+    background: #ffffff;
+    border: 1px solid #e6eee7;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.component-card:hover {
+    border-color: #16875f;
+}
+
+.component-card > span {
+    position: absolute;
+    top: 20px;
+    right: 22px;
+    color: #c4d5c8;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.component-card > i {
+    display: block;
+    color: #16875f;
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.component-card h4 {
+    color: #19372b;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.component-card p {
+    color: #68756c;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.components-note {
+    margin: 25px 0 0;
+    color: #7b887e;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .plant-components-section {
+        padding: 65px 0;
+    }
+
+    .plant-tabs .nav-link {
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+
+    .component-card {
+        min-height: 190px;
+        padding: 20px;
+    }
+
+    .component-card h4 {
+        font-size: 15px;
+    }
+
+}
+/* =========================================
+   SECTION 04: TREATMENT PROCESS VIDEO
+========================================= */
+
+.treatment-video-section {
+    padding: 95px 0;
+    background: #ffffff;
+}
+
+.treatment-video-heading {
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+.treatment-video-heading > span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.treatment-video-heading h2 {
+    color: #19372b;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.treatment-video-heading h2 span {
+    color: #16875f;
+}
+
+.treatment-video-heading p {
+    color: #68756c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* VIDEO */
+
+.treatment-video-wrapper {
+    width: 100%;
+    overflow: hidden;
+    background: #14251d;
+    border-radius: 10px;
+}
+
+.treatment-video-wrapper video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+/* PROCESS CONTENT */
+
+.treatment-process-content {
+    padding-left: 15px;
+}
+
+.process-label {
+    color: #16875f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.treatment-process-content h3 {
+    color: #19372b;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.treatment-process-content > p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* PROCESS STEPS */
+
+.process-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 0;
+    border-top: 1px solid #e8eee9;
+}
+
+.process-step > span {
+    color: #16875f;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.process-step h5 {
+    color: #19372b;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.process-step p {
+    color: #68756c;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.treatment-video-note {
+    color: #879188;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .treatment-video-section {
+        padding: 75px 0;
+    }
+
+    .treatment-process-content {
+        padding: 15px 0 0;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .treatment-video-section {
+        padding: 60px 0;
+    }
+
+    .treatment-video-heading {
+        margin-bottom: 30px;
+    }
+
+    .treatment-process-content h3 {
+        font-size: 22px;
+    }
+
+}
+/* =========================================
+   SECTION 05: ENGINEERING & CONSTRUCTION
+========================================= */
+
+.construction-capabilities {
+    padding: 95px 0;
+    background: #f3f7f1;
+}
+
+.capabilities-heading {
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+.capabilities-heading > span {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.capabilities-heading h2 {
+    color: #19372b;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.capabilities-heading h2 span {
+    color: #16875f;
+}
+
+.capabilities-heading p {
+    color: #68756c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CARDS */
+
+.capability-card {
+    position: relative;
+    height: 100%;
+    min-height: 235px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5ede6;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.capability-card:hover {
+    border-color: #16875f;
+    transform: translateY(-4px);
+}
+
+.capability-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf4ed;
+    color: #16875f;
+    border-radius: 7px;
+    margin-bottom: 22px;
+}
+
+.capability-icon i {
+    font-size: 23px;
+}
+
+.capability-card > span {
+    position: absolute;
+    top: 28px;
+    right: 25px;
+    color: #c4d5c8;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.capability-card h4 {
+    color: #19372b;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 11px;
+}
+
+.capability-card p {
+    color: #68756c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .construction-capabilities {
+        padding: 65px 0;
+    }
+
+    .capabilities-heading {
+        margin-bottom: 30px;
+    }
+
+    .capability-card {
+        min-height: 210px;
+        padding: 23px;
+    }
+
+}
+/* =========================================
+   SECTION 06: CONNECT WITH US
+========================================= */
+
+.etp-contact-section {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.etp-contact-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 55px 50px;
+    background: #19372b;
+    border-radius: 10px;
+}
+
+.etp-contact-box span {
+    color: #8bd5ad;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.etp-contact-box h2 {
+    color: #ffffff;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 700;
+    margin: 14px 0;
+}
+
+.etp-contact-box p {
+    max-width: 550px;
+    color: #c5d5ca;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.etp-contact-btn {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 23px;
+    background: #16875f;
+    color: #ffffff;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.etp-contact-btn:hover {
+    background: #ffffff;
+    color: #19372b;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 767px) {
+
+    .etp-contact-section {
+        padding: 55px 0;
+    }
+
+    .etp-contact-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 35px 25px;
+    }
+
+}
