@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- =========================================
+     SECTION 01: PREMIUM GLASS NAVIGATION
+========================================= -->
+
+<nav class="navbar navbar-expand-lg glass-navbar fixed-top">
+
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+            <img src="assets/logo.png" alt="V-Care Services Logo">
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar">
+
+            <i class="bi bi-list"></i>
+
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <!-- Services Dropdown -->
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+
+                        Services
+
+                    </a>
+
+                    <ul class="dropdown-menu services-dropdown">
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                ETP & STP Construction
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Plant Operation & Maintenance
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Environmental Consultancy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Laboratory Testing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Pollution Board NOC
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Water Treatment Solutions
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#work">Our Work</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#blog">Blog</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Consultation Button -->
+            <a href="#contact" class="consultation-btn">
+                Get Consultation
+                <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+```html
+<!-- =========================================
+     SECTION 02: ANIMATED HERO SECTION
+========================================= -->
+
+<section class="hero-section" id="home">
+
+    <!-- Background Images -->
+    <div class="hero-background active"
+         style="background-image: url('assets/hero-etp.jpg');"></div>
+
+    <div class="hero-background"
+         style="background-image: url('assets/hero-environment.jpg');"></div>
+
+    <div class="hero-background"
+         style="background-image: url('assets/hero-water.jpg');"></div>
+
+    <div class="hero-background"
+         style="background-image: url('assets/hero-industrial.jpg');"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-container">
+
+        <div class="hero-content animate-in">
+
+            <span class="hero-label" id="hero-label">
+                WASTEWATER TREATMENT
+            </span>
+
+            <h1 id="hero-title">
+                Advanced
+                <span id="changing-text">ETP & STP Solutions</span>
+                for Industries
+            </h1>
+
+            <p id="changing-description">
+                Advanced wastewater treatment plant design,
+                construction and installation.
+            </p>
+
+            <a href="#services" class="hero-btn">
+                Explore Services
+                <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="hero-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+
+    </div>
+
+</section>
+```
+<!-- =========================================
+     SECTION 03: BRAND VIDEO TYPOGRAPHY
+========================================= -->
+
+<section class="brand-section">
+
+    <div class="container">
+
+        <div class="brand-wrapper">
+
+            <!-- Left Side: Video Typography -->
+            <div class="brand-video-area">
+
+                <span class="brand-label">
+                    ENVIRONMENTAL EXCELLENCE
+                </span>
+
+                <svg class="brand-video-text"
+                     viewBox="0 0 1100 330"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <defs>
+
+                        <!-- Text Mask -->
+                        <mask id="brandTextMask">
+
+                            <rect width="1100"
+                                  height="330"
+                                  fill="black"/>
+
+                            <text x="0"
+                                  y="145"
+                                  font-size="190"
+                                  font-weight="900"
+                                  fill="white"
+                                  font-family="Arial">
+
+                                V CARE
+
+                            </text>
+
+                            <text x="0"
+                                  y="300"
+                                  font-size="180"
+                                  font-weight="900"
+                                  fill="white"
+                                  font-family="Arial">
+
+                                INDIA
+
+                            </text>
+
+                        </mask>
+
+                    </defs>
+
+                    <!-- Video inside text -->
+                    <foreignObject
+                        width="1100"
+                        height="330"
+                        mask="url(#brandTextMask)">
+
+                        <video
+                            xmlns="http://www.w3.org/1999/xhtml"
+                            autoplay
+                            muted
+                            loop
+                            playsinline>
+
+                            <source
+                                src="./assets/168060-838141700_medium.mp4"
+                                type="video/mp4">
+
+                        </video>
+
+                    </foreignObject>
+
+                </svg>
+
+                <p class="brand-caption">
+                    Driven by innovation. Committed to sustainability.
+                </p>
+
+            </div>
+
+            <!-- Right Side: Tagline -->
+            <div class="brand-tagline">
+
+                <h2>
+                    End to End<br>
+                    Solutions Provider
+                </h2>
+
+                <div class="tagline-line"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- =========================================
+     SECTION 04: OUR SERVICES
+========================================= -->
+
+<section class="services-section" id="services">
+
+    <div class="container">
+
+        <!-- Section Introduction -->
+        <div class="services-intro">
+
+            <span class="services-eyebrow">
+                <span></span>
+                SECTION 04 / OUR SERVICES
+            </span>
+
+            <div class="services-heading-row">
+
+                <div class="services-heading">
+                    <span class="services-label">OUR SERVICES</span>
+
+                    <h2>
+                        Practical compliance support
+                        <span>for every stage of your project.</span>
+                    </h2>
+                </div>
+
+                <div class="services-intro-text">
+                    <p>
+                        We provide comprehensive environmental solutions
+                        that help businesses meet regulatory requirements
+                        and operate responsibly.
+                    </p>
+
+                    <p>
+                        From approvals and audits to treatment plant
+                        maintenance, we support your environmental journey.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Services Grid -->
+        <div class="services-grid">
+
+            <!-- Service 01 -->
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="assets/service-clearances.jpg"
+                         alt="Environmental Clearances and Approvals">
+
+                    <span class="service-image-number">01</span>
+
+                    <div class="service-image-overlay">
+                        <i class="bi bi-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="service-card-content">
+
+                    <span class="service-number">01 / ENVIRONMENTAL</span>
+
+                    <h3>Environmental Clearances & Approvals</h3>
+
+                    <p>
+                        End-to-end support for obtaining environmental
+                        clearances for new and expanding projects.
+                    </p>
+
+                    <a href="#" class="service-link">
+                        Explore Service
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 02 -->
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="assets/service-pollution-noc.jpg"
+                         alt="Pollution NOC Assistance">
+
+                    <span class="service-image-number">02</span>
+
+                    <div class="service-image-overlay">
+                        <i class="bi bi-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="service-card-content">
+
+                    <span class="service-number">02 / REGULATORY</span>
+
+                    <h3>Pollution NOC / CTE / CTO Assistance</h3>
+
+                    <p>
+                        Guidance and filing support for State Pollution
+                        Control Board consents.
+                    </p>
+
+                    <a href="#" class="service-link">
+                        Explore Service
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 03 -->
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="assets/service-environmental-audits.jpg"
+                         alt="Environmental Audits">
+
+                    <span class="service-image-number">03</span>
+
+                    <div class="service-image-overlay">
+                        <i class="bi bi-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="service-card-content">
+
+                    <span class="service-number">03 / ASSESSMENT</span>
+
+                    <h3>Environmental Audits</h3>
+
+                    <p>
+                        Independent audits that assess compliance
+                        and identify gaps and risks.
+                    </p>
+
+                    <a href="#" class="service-link">
+                        Explore Service
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 04 -->
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="assets/service-documentation.jpg"
+                         alt="Government Compliance Documentation">
+
+                    <span class="service-image-number">04</span>
+
+                    <div class="service-image-overlay">
+                        <i class="bi bi-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="service-card-content">
+
+                    <span class="service-number">04 / DOCUMENTATION</span>
+
+                    <h3>Government Compliance Documentation</h3>
+
+                    <p>
+                        Accurate preparation of returns, reports
+                        and statutory records.
+                    </p>
+
+                    <a href="#" class="service-link">
+                        Explore Service
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 05 -->
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="assets/service-industrial-consultancy.jpg"
+                         alt="Industrial Consultancy">
+
+                    <span class="service-image-number">05</span>
+
+                    <div class="service-image-overlay">
+                        <i class="bi bi-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="service-card-content">
+
+                    <span class="service-number">05 / CONSULTANCY</span>
+
+                    <h3>Industrial Consultancy</h3>
+
+                    <p>
+                        Practical advice on regulatory strategy,
+                        risk and sustainable operations.
+                    </p>
+
+                    <a href="#" class="service-link">
+                        Explore Service
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 06 -->
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="assets/service-stp-etp.jpg"
+                         alt="STP and ETP Annual Maintenance">
+
+                    <span class="service-image-number">06</span>
+
+                    <div class="service-image-overlay">
+                        <i class="bi bi-arrow-up-right"></i>
+                    </div>
+                </div>
+
+                <div class="service-card-content">
+
+                    <span class="service-number">06 / MAINTENANCE</span>
+
+                    <h3>STP / ETP Annual Maintenance</h3>
+
+                    <p>
+                        Scheduled maintenance and monitoring
+                        for treatment plants.
+                    </p>
+
+                    <a href="#" class="service-link">
+                        Explore Service
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SECTION 05: WHY CHOOSE US
+========================================= -->
+
+<section class="why-section" id="why-us">
+
+    <div class="container">
+
+        <div class="why-wrapper">
+
+            <!-- LEFT: FEATURE IMAGE -->
+            <div class="why-image">
+
+                <img src="assets/why-choose-us.jpg"
+                     alt="Environmental engineering and industrial treatment facility">
+
+                <div class="why-image-overlay"></div>
+
+                <div class="why-image-caption">
+                    <span>V-CARE SERVICES</span>
+                    <p>Committed to a cleaner, sustainable future.</p>
+                </div>
+
+                <div class="why-image-badge">
+                    <i class="bi bi-leaf"></i>
+                    <span>Environmental<br>Excellence</span>
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: CONTENT -->
+            <div class="why-content">
+
+                <span class="why-eyebrow">
+                    <span></span>
+                    WHY CHOOSE US
+                </span>
+
+                <h2>
+                    Reliable partners for
+                    <span>environmental compliance.</span>
+                </h2>
+
+                <p class="why-description">
+                    We combine technical knowledge, regulatory understanding
+                    and practical solutions to support your environmental
+                    requirements from planning to ongoing compliance.
+                </p>
+
+
+                <!-- BENEFITS LIST -->
+                <div class="why-list">
+
+                    <!-- 01 -->
+                    <div class="why-item">
+
+                        <div class="why-icon">
+                            <i class="bi bi-person-check"></i>
+                        </div>
+
+                        <div class="why-item-content">
+                            <h3>Experienced Consultants</h3>
+                            <p>
+                                Professional guidance for environmental
+                                projects and compliance requirements.
+                            </p>
+                        </div>
+
+                        <span class="why-number">01</span>
+
+                    </div>
+
+
+                    <!-- 02 -->
+                    <div class="why-item">
+
+                        <div class="why-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+
+                        <div class="why-item-content">
+                            <h3>Regulatory Expertise</h3>
+                            <p>
+                                Support with applicable environmental
+                                regulations, approvals and documentation.
+                            </p>
+                        </div>
+
+                        <span class="why-number">02</span>
+
+                    </div>
+
+
+                    <!-- 03 -->
+                    <div class="why-item">
+
+                        <div class="why-icon">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+
+                        <div class="why-item-content">
+                            <h3>End-to-End Support</h3>
+                            <p>
+                                Assistance across project planning,
+                                implementation and compliance.
+                            </p>
+                        </div>
+
+                        <span class="why-number">03</span>
+
+                    </div>
+
+
+                    <!-- 04 -->
+                    <div class="why-item">
+
+                        <div class="why-icon">
+                            <i class="bi bi-calendar-check"></i>
+                        </div>
+
+                        <div class="why-item-content">
+                            <h3>Transparent Timelines</h3>
+                            <p>
+                                Clear communication about project stages,
+                                requirements and expected timelines.
+                            </p>
+                        </div>
+
+                        <span class="why-number">04</span>
+
+                    </div>
+
+
+                    <!-- 05 -->
+                    <div class="why-item">
+
+                        <div class="why-icon">
+                            <i class="bi bi-sliders"></i>
+                        </div>
+
+                        <div class="why-item-content">
+                            <h3>Customised Solutions</h3>
+                            <p>
+                                Solutions planned around your industry's
+                                specific operational requirements.
+                            </p>
+                        </div>
+
+                        <span class="why-number">05</span>
+
+                    </div>
+
+
+                    <!-- 06 -->
+                    <div class="why-item">
+
+                        <div class="why-icon">
+                            <i class="bi bi-arrow-repeat"></i>
+                        </div>
+
+                        <div class="why-item-content">
+                            <h3>Ongoing Compliance Support</h3>
+                            <p>
+                                Continued assistance with monitoring,
+                                documentation and maintenance.
+                            </p>
+                        </div>
+
+                        <span class="why-number">06</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     SECTION 06: WORKING PROCESS
+========================================= -->
+
+<section class="process-section" id="process">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="process-header">
+
+            <span class="process-eyebrow">
+                <span></span>
+                HOW WE WORK
+            </span>
+
+            <h2>
+                Our four-step
+                <span>process.</span>
+            </h2>
+
+            <p>
+                A structured approach to understanding your requirements
+                and delivering reliable environmental solutions.
+            </p>
+
+        </div>
+
+
+        <!-- Process Steps -->
+        <div class="process-grid">
+
+            <!-- STEP 01 -->
+            <div class="process-card">
+
+                <div class="process-top">
+
+                    <span class="process-number">01</span>
+
+                    <div class="process-icon">
+                        <i class="bi bi-chat-square-text"></i>
+                    </div>
+
+                </div>
+
+                <div class="process-line"></div>
+
+                <div class="process-content">
+
+                    <span class="process-label">STEP ONE</span>
+
+                    <h3>Initial Discussion</h3>
+
+                    <p>
+                        We understand your project, business objectives
+                        and environmental requirements.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 02 -->
+            <div class="process-card">
+
+                <div class="process-top">
+
+                    <span class="process-number">02</span>
+
+                    <div class="process-icon">
+                        <i class="bi bi-clipboard-check"></i>
+                    </div>
+
+                </div>
+
+                <div class="process-line"></div>
+
+                <div class="process-content">
+
+                    <span class="process-label">STEP TWO</span>
+
+                    <h3>Requirement Assessment</h3>
+
+                    <p>
+                        We evaluate applicable regulations, project
+                        requirements and the necessary scope of work.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 03 -->
+            <div class="process-card">
+
+                <div class="process-top">
+
+                    <span class="process-number">03</span>
+
+                    <div class="process-icon">
+                        <i class="bi bi-file-earmark-text"></i>
+                    </div>
+
+                </div>
+
+                <div class="process-line"></div>
+
+                <div class="process-content">
+
+                    <span class="process-label">STEP THREE</span>
+
+                    <h3>Documentation</h3>
+
+                    <p>
+                        We prepare the required documents, reports
+                        and supporting compliance records.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 04 -->
+            <div class="process-card">
+
+                <div class="process-top">
+
+                    <span class="process-number">04</span>
+
+                    <div class="process-icon">
+                        <i class="bi bi-check2-circle"></i>
+                    </div>
+
+                </div>
+
+                <div class="process-line"></div>
+
+                <div class="process-content">
+
+                    <span class="process-label">STEP FOUR</span>
+
+                    <h3>Application & Ongoing Support</h3>
+
+                    <p>
+                        We assist with application processes and
+                        continued environmental compliance support.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     SECTION 07: VIDEO SHOWCASE
+========================================= -->
+
+<section class="showcase-section" id="showcase">
+
+    <div class="container">
+
+        <!-- Section Header -->
+        <div class="showcase-header">
+
+            <div>
+                <span class="showcase-eyebrow">
+                    <span></span>
+                    INSIDE V-CARE SERVICES
+                </span>
+
+                <h2>
+                    See our work.<br>
+                    <span>Experience our commitment.</span>
+                </h2>
+            </div>
+
+            <p>
+                Discover our approach to environmental engineering,
+                treatment solutions and sustainable industrial practices.
+            </p>
+
+        </div>
+
+        <!-- Showcase Video -->
+        <div class="showcase-video">
+
+            <video
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/showcase-poster.jpg">
+
+                <source
+                    src="assets/showcase-video.mp4"
+                    type="video/mp4">
+
+                Your browser does not support HTML5 video.
+
+            </video>
+
+        </div>
+
+        <!-- Bottom Caption -->
+        <div class="showcase-bottom">
+
+            <span>V-CARE SERVICES</span>
+
+            <p>
+                Engineering better solutions for a sustainable tomorrow.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SECTION 07B: GOOGLE REVIEWS -->
+<section class="reviews-section" id="reviews">
+    <div class="container">
+
+        <div class="reviews-header">
+            <span class="reviews-eyebrow">
+                <span></span> CLIENT FEEDBACK
+            </span>
+
+            <h2>
+                Trusted by clients.<br>
+                <span>Proven through experience.</span>
+            </h2>
+
+            <p>
+                See what our clients say about their experience
+                working with V-Care Services.
+            </p>
+        </div>
+
+        <!-- ELFSIGHT GOOGLE REVIEWS WIDGET -->
+        <div class="reviews-widget">
+            
+            <!-- Paste your Elfsight Google Reviews widget code here -->
+
+        </div>
+
+    </div>
+</section>
+
+<!-- =========================================
+     SECTION 07C: CONTACT FORM
+========================================= -->
+
+<section class="contact-section" id="contact">
+    <div class="container">
+
+        <div class="contact-wrapper">
+
+            <!-- LEFT: CONTACT INFORMATION -->
+            <div class="contact-info">
+
+                <span class="contact-eyebrow">
+                    <span></span> GET IN TOUCH
+                </span>
+
+                <h2>
+                    Let's discuss your
+                    <span>next project.</span>
+                </h2>
+
+                <p class="contact-description">
+                    Have an environmental or industrial requirement?
+                    Share your details with us. Our team will get in touch
+                    to understand your needs.
+                </p>
+
+                <div class="contact-details">
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <div>
+                            <span>CALL US</span>
+                            <h5>+91 XXXXX XXXXX</h5>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div>
+                            <span>EMAIL US</span>
+                            <h5>info@yourcompany.com</h5>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <div>
+                            <span>OUR LOCATION</span>
+                            <h5>Your Office Address, India</h5>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: CONTACT FORM -->
+            <div class="contact-form-card">
+
+                <div class="form-heading">
+                    <h3>Send us an enquiry</h3>
+                    <p>Fill in the details below and we'll contact you.</p>
+                </div>
+
+                <form action="#" method="POST">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input
+                                type="text"
+                                id="contactName"
+                                name="name"
+                                placeholder="Enter your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number *</label>
+                            <input
+                                type="tel"
+                                id="contactPhone"
+                                name="phone"
+                                placeholder="Enter phone number"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactService">Service Required *</label>
+                        <select id="contactService" name="service" required>
+                            <option value="" disabled selected>
+                                Select a service
+                            </option>
+                            <option>Environmental Consultancy</option>
+                            <option>ETP & STP Solutions</option>
+                            <option>Pollution Board NOC</option>
+                            <option>Environmental Audits</option>
+                            <option>Laboratory Testing</option>
+                            <option>Industrial Compliance</option>
+                            <option>Other Requirements</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message *</label>
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            rows="4"
+                            placeholder="Tell us about your requirements..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit-btn">
+                        Submit Enquiry
+                        <i class="bi bi-arrow-up-right"></i>
+                    </button>
+
+                    <p class="form-note">
+                        <i class="bi bi-shield-check"></i>
+                        Your information will be kept confidential.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- =========================================
+     SECTION 08: FAQ
+========================================= -->
+
+<section class="faq-section" id="faq">
+    <div class="container">
+
+        <div class="faq-label">SECTION 8 - FAQ</div>
+
+        <h2 class="faq-title">Frequently asked questions</h2>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>What documents are needed for an environmental clearance?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Requirements depend on the project type and applicable
+                        regulations. Common documents may include project details,
+                        land documents, site plans, process information and
+                        supporting environmental reports.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>How long does CTE / CTO approval take?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Processing time depends on the application category,
+                        completeness of documents and the concerned Pollution
+                        Control Board's review process.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>Which industries need an environmental audit?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Industries subject to environmental regulations or
+                        specific consent conditions may require environmental
+                        audits. Requirements depend on the industry and
+                        applicable regulatory provisions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>Do you handle filings with pollution control boards?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Yes, V-Care can assist with applicable documentation,
+                        application preparation and filing support for
+                        Pollution Control Board requirements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>What does STP / ETP maintenance include?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Maintenance requirements can include equipment
+                        inspection, process monitoring, cleaning, operational
+                        checks and troubleshooting, depending on the plant.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>How do I start a consultation?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Submit your details through the contact form on our
+                        website. Share your service requirements and our team
+                        can get in touch to discuss the next steps.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================================
+     SECTION 10: PREMIUM FOOTER
+========================================= -->
+
+<footer class="main-footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+            <!-- COLUMN 1: BRAND -->
+            <div class="footer-brand">
+
+                <a href="#home" class="footer-logo">
+                    <img src="assets/logo.png" alt="V-Care Services">
+                </a>
+
+                <p class="footer-description">
+                    Your trusted partner for environmental consultancy,
+                    industrial compliance and sustainable engineering solutions.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- COLUMN 2: QUICK LINKS -->
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Our Projects</a></li>
+                    <li><a href="#showcase">Videos</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 3: SERVICES -->
+            <div class="footer-column footer-services">
+
+                <h4>Our Services</h4>
+
+                <ul>
+                    <li><a href="#services">Environmental Clearances & Approvals</a></li>
+                    <li><a href="#services">Pollution NOC / CTE / CTO Assistance</a></li>
+                    <li><a href="#services">Environmental Audits</a></li>
+                    <li><a href="#services">Government Compliance Documentation</a></li>
+                    <li><a href="#services">Industrial Consultancy</a></li>
+                    <li><a href="#services">STP / ETP Annual Maintenance</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 4: CONTACT -->
+            <div class="footer-column footer-contact">
+
+                <h4>Contact Information</h4>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <p>Your Office Address, India</p>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:info@yourcompany.com">
+                        info@yourcompany.com
+                    </a>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="bi bi-clock"></i>
+                    <p>Monday – Saturday · 9 AM – 6 PM</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="footer-year"></span> V-Care Services.
+                All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="bi bi-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
