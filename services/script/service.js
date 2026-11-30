@@ -15,3 +15,19 @@ document.querySelectorAll(".show-more-btn").forEach(button => {
     });
 
 });
+
+document.querySelectorAll('.audit-compliance-sidebar-item').forEach(item => {
+    item.addEventListener('click', function () {
+
+        document.querySelectorAll('.audit-compliance-sidebar-item')
+            .forEach(i => i.classList.remove('active'));
+
+        document.querySelectorAll('.audit-content-panel')
+            .forEach(p => p.classList.remove('active'));
+
+        this.classList.add('active');
+
+        document.getElementById(this.dataset.target)
+            .classList.add('active');
+    });
+});

@@ -375,3 +375,5 @@ document.getElementById("footer-year").textContent =
     startSlider();
 
 })();
+
+

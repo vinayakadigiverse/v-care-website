@@ -383,26 +383,6 @@ body {
    NAVIGATION: SUBTLE GLASS PILL EFFECT
 ========================================= */
 
-.glass-navbar .nav-link {
-    position: relative;
-    padding: 11px 17px;
-    margin: 0 3px;
-
-    color: rgba(255, 255, 255, 0.85);
-    font-size: 14px;
-    font-weight: 500;
-
-    border: 1px solid transparent;
-    border-radius: 30px;
-
-    background: transparent;
-
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-
-    transition: all 0.3s ease;
-}
-
 /* Hover Glass Effect */
 
 .glass-navbar .nav-link:hover {

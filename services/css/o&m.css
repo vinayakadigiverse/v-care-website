@@ -1,0 +1,894 @@
+/* =========================================
+   SECTION 01: O&M HERO
+========================================= */
+
+.om-hero {
+    position: relative;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    background: url('/assets/images/noFilter.webp') center center/cover no-repeat;
+    overflow: hidden;
+}
+
+.om-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 35, 27, 0.92) 0%,
+        rgba(15, 35, 27, 0.78) 50%,
+        rgba(15, 35, 27, 0.35) 100%
+    );
+}
+
+.om-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.om-hero-content {
+    max-width: 720px;
+    padding: 100px 0;
+}
+
+.om-hero-label {
+    display: inline-block;
+    color: #8bd5ad;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 22px;
+}
+
+.om-hero-content h1 {
+    color: #ffffff;
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.om-hero-content h1 span {
+    color: #8bd5ad;
+}
+
+.om-hero-content p {
+    max-width: 580px;
+    color: #d5dfd9;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.om-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.om-btn-primary,
+.om-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.25s ease;
+}
+
+.om-btn-primary {
+    background: #16875f;
+    color: #ffffff;
+}
+
+.om-btn-primary:hover {
+    background: #ffffff;
+    color: #19372b;
+}
+
+.om-btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    color: #ffffff;
+}
+
+.om-btn-outline:hover {
+    background: #ffffff;
+    color: #19372b;
+    border-color: #ffffff;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .om-hero {
+        min-height: 540px;
+        background-position: 65% center;
+    }
+
+    .om-hero-overlay {
+        background: rgba(15, 35, 27, 0.78);
+    }
+
+    .om-hero-content {
+        padding: 85px 0;
+    }
+
+    .om-hero-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .om-hero-content h1 {
+        font-size: 38px;
+    }
+
+    .om-hero-content p {
+        font-size: 14px;
+    }
+
+    .om-hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .om-btn-primary,
+    .om-btn-outline {
+        width: 100%;
+    }
+
+}
+/* =========================================
+   VIDEO SECTION: PLANT OPERATIONS
+========================================= */
+
+.om-video-section {
+    padding: 55px 0;
+    background: #f5f8f5;
+}
+
+
+/* VIDEO */
+.om-video-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #111;
+}
+
+.om-video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENT */
+
+.om-video-content {
+    padding-left: 15px;
+}
+
+.om-video-content h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 14px 0;
+}
+
+.om-video-content h2 span {
+    color: #16875f;
+}
+
+.om-video-content p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+
+/* POINTS */
+
+.om-video-points {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.om-video-points div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #394b40;
+    font-size: 13px;
+}
+
+.om-video-points i {
+    color: #16875f;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .om-video-content {
+        padding-left: 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .om-video-section {
+        padding: 40px 0;
+    }
+
+    .om-video-content h2 {
+        font-size: 29px;
+    }
+
+}
+/* =========================================
+   SECTION 02: OUR O&M SERVICES
+========================================= */
+
+.om-services-section {
+    padding: 100px 0;
+    background: #f5f8f5;
+}
+
+/* SECTION HEADER */
+
+.om-services-header {
+    max-width: 700px;
+    margin-bottom: 55px;
+}
+
+.om-section-label {
+    color: #16875f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.om-services-header h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    line-height: 1.25;
+    color: #19372b;
+    margin: 15px 0;
+}
+
+.om-services-header h2 span {
+    color: #16875f;
+}
+
+.om-services-header p {
+    color: #66736b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* SERVICE CARD */
+
+.om-service-card {
+    height: 100%;
+    padding: 35px 30px;
+    background: #ffffff;
+    border: 1px solid #e5ece6;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+.om-service-card:hover {
+    border-color: #16875f;
+    transform: translateY(-5px);
+}
+
+
+/* CARD TOP */
+
+.om-service-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.om-service-number {
+    color: #a1afa5;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.om-service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf4ee;
+    border-radius: 8px;
+    color: #16875f;
+    font-size: 23px;
+}
+
+
+/* CARD CONTENT */
+
+.om-service-card h3 {
+    color: #19372b;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.om-service-card p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* FEATURES */
+
+.om-service-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.om-service-card ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #394b40;
+    font-size: 13px;
+}
+
+.om-service-card ul li i {
+    color: #16875f;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .om-services-section {
+        padding: 65px 0;
+    }
+
+    .om-services-header {
+        margin-bottom: 35px;
+    }
+
+    .om-service-card {
+        padding: 28px 24px;
+    }
+
+    .om-service-card h3 {
+        font-size: 19px;
+    }
+
+}
+/* =========================================
+   SECTION 03: HOW WE MANAGE YOUR PLANT
+========================================= */
+
+.om-process-section {
+    padding: 65px 0;
+    background: #ffffff;
+}
+
+
+/* HEADER */
+
+.om-process-header {
+    max-width: 680px;
+    margin-bottom: 35px;
+}
+
+.om-process-header h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.om-process-header h2 span {
+    color: #16875f;
+}
+
+.om-process-header p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* PROCESS CARDS */
+
+.om-process-card {
+    height: 100%;
+    padding: 25px 22px;
+    background: #f5f8f5;
+    border-radius: 6px;
+    border: 1px solid #e6ece7;
+}
+
+.om-process-number {
+    color: #16875f;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.om-process-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e1eee5;
+    color: #16875f;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.om-process-card h3 {
+    color: #19372b;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.om-process-card p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .om-process-section {
+        padding: 50px 0;
+    }
+
+    .om-process-header {
+        margin-bottom: 25px;
+    }
+
+    .om-process-card {
+        padding: 22px 20px;
+    }
+
+}
+
+/* =========================================
+   SECTION 04: TECHNICAL MANPOWER
+========================================= */
+
+.om-manpower-section {
+    padding: 60px 0;
+    background: #f5f8f5;
+}
+
+/* IMAGE */
+
+.om-manpower-image {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.om-manpower-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENT */
+
+.om-manpower-content {
+    padding-left: 15px;
+}
+
+.om-manpower-content h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.om-manpower-content h2 span {
+    color: #16875f;
+}
+
+.om-manpower-content > p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* PERSONNEL */
+
+.om-manpower-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.om-manpower-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.om-manpower-item > i {
+    color: #16875f;
+    font-size: 22px;
+    margin-top: 2px;
+}
+
+.om-manpower-item h4 {
+    color: #19372b;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.om-manpower-item p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .om-manpower-content {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .om-manpower-section {
+        padding: 45px 0;
+    }
+
+    .om-manpower-image img {
+        height: 300px;
+    }
+
+    .om-manpower-content h2 {
+        font-size: 30px;
+    }
+}
+/* =========================================
+   SECTION 05: CHEMICALS & SPARES SUPPLY
+========================================= */
+
+.om-supply-section {
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+/* HEADER */
+
+.om-supply-header {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.om-supply-header h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.om-supply-header h2 span {
+    color: #16875f;
+}
+
+.om-supply-header p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* CARDS */
+
+.om-supply-card {
+    height: 100%;
+    background: #f5f8f5;
+    border: 1px solid #e6ece7;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+/* IMAGE */
+
+.om-supply-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.om-supply-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENT */
+
+.om-supply-content {
+    padding: 22px;
+}
+
+.om-supply-number {
+    color: #16875f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.om-supply-content h3 {
+    color: #19372b;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.om-supply-content p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .om-supply-section {
+        padding: 45px 0;
+    }
+
+    .om-supply-header {
+        margin-bottom: 25px;
+    }
+
+    .om-supply-image {
+        height: 200px;
+    }
+
+    .om-supply-content {
+        padding: 20px;
+    }
+
+}
+/* =========================================
+   SECTION 06: MAINTENANCE APPROACH
+========================================= */
+
+.om-maintenance-section {
+    padding: 60px 0;
+    background: #f5f8f5;
+}
+
+/* HEADER */
+
+.om-maintenance-header {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.om-maintenance-header h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.om-maintenance-header h2 span {
+    color: #16875f;
+}
+
+.om-maintenance-header p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* CARDS */
+
+.om-maintenance-card {
+    height: 100%;
+    padding: 25px 22px;
+    background: #ffffff;
+    border: 1px solid #e5ece6;
+    border-radius: 7px;
+}
+
+.om-maintenance-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf4ee;
+    color: #16875f;
+    border-radius: 6px;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.om-maintenance-card > span {
+    display: block;
+    color: #16875f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.om-maintenance-card h3 {
+    color: #19372b;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.om-maintenance-card p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .om-maintenance-section {
+        padding: 45px 0;
+    }
+
+    .om-maintenance-header {
+        margin-bottom: 25px;
+    }
+
+    .om-maintenance-card {
+        padding: 22px 20px;
+    }
+
+}
+/* =========================================
+   SECTION 07: CONNECT WITH US
+========================================= */
+
+.om-contact-section {
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+.om-contact-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+    background: #19372b;
+    border-radius: 8px;
+}
+
+.om-contact-box span {
+    color: #8bd5ad;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.om-contact-box h2 {
+    color: #ffffff;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.om-contact-box p {
+    max-width: 550px;
+    color: #c5d5ca;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.om-contact-btn {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 23px;
+    background: #16875f;
+    color: #ffffff;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.om-contact-btn:hover {
+    background: #ffffff;
+    color: #19372b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .om-contact-section {
+        padding: 45px 0;
+    }
+
+    .om-contact-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 25px;
+    }
+
+    .om-contact-btn {
+        width: 100%;
+    }
+
+}

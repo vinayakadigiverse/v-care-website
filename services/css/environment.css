@@ -1,0 +1,1258 @@
+/* =========================================
+   SECTION 01: ENVIRONMENTAL TESTING HERO
+========================================= */
+
+.env-hero {
+    position: relative;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background: url('assets/environmental-hero.jpg') center center/cover no-repeat;
+    overflow: hidden;
+}
+
+.env-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 35, 27, 0.92) 0%,
+        rgba(15, 35, 27, 0.78) 55%,
+        rgba(15, 35, 27, 0.35) 100%
+    );
+}
+
+.env-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.env-hero-content {
+    max-width: 750px;
+    padding: 85px 0;
+}
+
+.env-hero-label {
+    display: inline-block;
+    color: #8bd5ad;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.env-hero-content h1 {
+    color: #ffffff;
+    font-size: clamp(36px, 5vw, 62px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.env-hero-content h1 span {
+    color: #8bd5ad;
+}
+
+.env-hero-content p {
+    max-width: 590px;
+    color: #d5dfd9;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.env-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.env-btn-primary,
+.env-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 23px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.env-btn-primary {
+    background: #16875f;
+    color: #ffffff;
+}
+
+.env-btn-primary:hover {
+    background: #ffffff;
+    color: #19372b;
+}
+
+.env-btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: #ffffff;
+}
+
+.env-btn-outline:hover {
+    background: #ffffff;
+    color: #19372b;
+    border-color: #ffffff;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .env-hero {
+        min-height: 520px;
+        background-position: 65% center;
+    }
+
+    .env-hero-overlay {
+        background: rgba(15, 35, 27, 0.80);
+    }
+
+    .env-hero-content {
+        padding: 70px 0;
+    }
+
+    .env-hero-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .env-hero-content h1 {
+        font-size: 37px;
+    }
+
+    .env-hero-content p {
+        font-size: 14px;
+    }
+
+    .env-hero-buttons {
+        flex-direction: column;
+    }
+
+    .env-btn-primary,
+    .env-btn-outline {
+        width: 100%;
+    }
+
+}
+/* =========================================
+   SECTION 02: WHAT WE ASSESS
+========================================= */
+
+.env-assessment-section {
+    padding: 60px 0;
+    background: #f5f8f5;
+}
+
+
+/* HEADER */
+
+.env-assessment-header {
+    max-width: 720px;
+    margin-bottom: 35px;
+}
+
+.env-section-label {
+    color: #16875f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.env-assessment-header h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.env-assessment-header h2 span {
+    color: #16875f;
+}
+
+.env-assessment-header p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* CARDS */
+
+.env-assessment-card {
+    height: 100%;
+    padding: 25px 22px;
+    background: #ffffff;
+    border: 1px solid #e5ece6;
+    border-radius: 7px;
+}
+
+
+/* ICON */
+
+.env-assessment-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf4ee;
+    color: #16875f;
+    font-size: 20px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+
+/* CONTENT */
+
+.env-assessment-number {
+    display: block;
+    color: #16875f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.env-assessment-card h3 {
+    color: #19372b;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.env-assessment-card p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+
+/* LIST */
+
+.env-assessment-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.env-assessment-card ul li {
+    position: relative;
+    padding-left: 14px;
+    color: #394b40;
+    font-size: 12px;
+}
+
+.env-assessment-card ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 5px;
+    height: 5px;
+    background: #16875f;
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .env-assessment-section {
+        padding: 45px 0;
+    }
+
+    .env-assessment-header {
+        margin-bottom: 25px;
+    }
+
+    .env-assessment-card {
+        padding: 22px 20px;
+    }
+
+}
+/* =========================================
+   SECTION 03: AIR QUALITY MONITORING
+========================================= */
+
+.env-air-section {
+    padding: 55px 0;
+    background: #ffffff;
+}
+
+
+/* IMAGE */
+
+.env-air-image {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.env-air-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CONTENT */
+
+.env-air-content {
+    padding-left: 15px;
+}
+
+.env-air-content h2 {
+    color: #19372b;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.env-air-content h2 span {
+    color: #16875f;
+}
+
+.env-air-content > p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* MONITORING TYPES */
+
+.env-air-types {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.env-air-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.env-air-icon {
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf4ee;
+    color: #16875f;
+    font-size: 19px;
+    border-radius: 6px;
+}
+
+.env-air-item h3 {
+    color: #19372b;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.env-air-item p {
+    color: #68766d;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .env-air-content {
+        padding-left: 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .env-air-section {
+        padding: 45px 0;
+    }
+
+    .env-air-image img {
+        height: 300px;
+    }
+
+    .env-air-content h2 {
+        font-size: 30px;
+    }
+
+}
+/* =========================================
+   SECTION 04: WATER & WASTEWATER TESTING
+========================================= */
+
+.water-testing-section {
+    padding: 85px 0;
+    background: #101a19;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.water-header {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.water-label {
+    display: inline-block;
+    color: #8ad9b0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.water-header h2 {
+    font-size: clamp(34px, 4vw, 58px);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.water-header h2 span {
+    color: #82d7a7;
+}
+
+.water-header p {
+    color: #b6c5c0;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+
+/* GRID */
+
+.water-testing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+/* CARDS */
+
+.water-test-card {
+    padding: 28px;
+    background: #192523;
+    border: 1px solid rgba(140, 220, 180, 0.13);
+    border-radius: 16px;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.water-test-card:hover {
+    background: #20332e;
+    border-color: rgba(140, 220, 180, 0.4);
+}
+
+.water-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.water-number {
+    font-size: 12px;
+    color: #8ad9b0;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.water-card-top i {
+    font-size: 25px;
+    color: #8ad9b0;
+}
+
+.water-test-card h3 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.water-test-card p {
+    font-size: 14px;
+    color: #b2c2bc;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* TAGS */
+
+.water-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.water-tags span {
+    font-size: 11px;
+    color: #a6d8be;
+    background: rgba(120, 200, 160, 0.08);
+    border: 1px solid rgba(120, 200, 160, 0.17);
+    padding: 7px 11px;
+    border-radius: 30px;
+}
+
+
+/* BOTTOM INFO */
+
+.water-bottom-info {
+    margin-top: 35px;
+    padding: 30px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border-radius: 15px;
+    background: rgba(125, 210, 160, 0.06);
+    border: 1px solid rgba(125, 210, 160, 0.15);
+}
+
+.water-bottom-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: rgba(130, 215, 167, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.water-bottom-icon i {
+    font-size: 23px;
+    color: #8ad9b0;
+}
+
+.water-bottom-info h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.water-bottom-info p {
+    color: #b6c5c0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .water-testing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .water-testing-section {
+        padding: 65px 0;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .water-testing-section {
+        padding: 50px 0;
+    }
+
+    .water-header {
+        margin-bottom: 35px;
+    }
+
+    .water-testing-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .water-test-card {
+        padding: 24px;
+    }
+
+    .water-bottom-info {
+        padding: 22px;
+        flex-direction: column;
+    }
+
+    .water-bottom-info h4 {
+        font-size: 18px;
+    }
+
+}
+/* =========================================
+   SECTION 05: SOIL TESTING & ANALYSIS
+========================================= */
+
+.soil-testing-section {
+    padding: 70px 0;
+    background: #f5f7f3;
+}
+
+.soil-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #527c60;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.soil-testing-section h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #1b2921;
+    margin-bottom: 20px;
+}
+
+.soil-testing-section h2 span {
+    color: #638d70;
+}
+
+.soil-description {
+    color: #66736b;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* LIST */
+
+.soil-test-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.soil-test-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.soil-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5eee6;
+    border-radius: 12px;
+    color: #50785c;
+    font-size: 21px;
+}
+
+.soil-test-item h4 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #25362b;
+    margin-bottom: 6px;
+}
+
+.soil-test-item p {
+    font-size: 14px;
+    color: #69776e;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* VISUAL */
+
+.soil-visual {
+    position: relative;
+    height: 480px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.soil-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.soil-visual-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+    background: linear-gradient(
+        to top,
+        rgba(12, 25, 17, 0.9),
+        rgba(12, 25, 17, 0.1) 80%
+    );
+}
+
+.soil-visual-overlay span {
+    color: #b3e2bf;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.soil-visual-overlay h3 {
+    font-size: 30px;
+    color: #ffffff;
+    font-weight: 700;
+    line-height: 1.3;
+    max-width: 400px;
+    margin-bottom: 12px;
+}
+
+.soil-visual-overlay p {
+    color: #d0d9d1;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 400px;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .soil-testing-section {
+        padding: 50px 0;
+    }
+
+    .soil-visual {
+        height: 350px;
+    }
+
+    .soil-visual-overlay {
+        padding: 25px;
+    }
+
+    .soil-visual-overlay h3 {
+        font-size: 25px;
+    }
+
+}
+/* =========================================
+   SECTION 06: TESTING PROCESS
+========================================= */
+
+.testing-process-section {
+    padding: 80px 0;
+    background: #101918;
+    color: #ffffff;
+}
+
+.testing-process-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 55px;
+}
+
+.process-label {
+    color: #8ed3a6;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    display: inline-block;
+}
+
+.testing-process-header h2 {
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.testing-process-header h2 span {
+    color: #8ed3a6;
+}
+
+.testing-process-header p {
+    color: #b2c0bb;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* GRID */
+
+.testing-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+/* CARD */
+
+.testing-process-card {
+    background: #192321;
+    border: 1px solid #2a3b35;
+    border-radius: 16px;
+    padding: 28px 25px;
+    position: relative;
+}
+
+.process-step-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.process-step-top span {
+    font-size: 14px;
+    color: #8ed3a6;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.process-step-top i {
+    font-size: 24px;
+    color: #8ed3a6;
+}
+
+.process-line {
+    height: 1px;
+    width: 100%;
+    background: #354b41;
+    margin: 25px 0;
+}
+
+.testing-process-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.testing-process-card p {
+    color: #b2c0bb;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.process-bottom-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #9ed9b2;
+    padding: 9px 13px;
+    border-radius: 30px;
+    background: #22352d;
+}
+
+.process-bottom-tag i {
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .testing-process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .testing-process-section {
+        padding: 55px 0;
+    }
+
+    .testing-process-header {
+        margin-bottom: 35px;
+    }
+
+    .testing-process-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}
+/* =========================================
+   SECTION 07: UNDERSTANDING YOUR REPORTS
+========================================= */
+
+.environment-report-section {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.report-label {
+    display: inline-block;
+    color: #648b70;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+}
+
+.environment-report-section h2 {
+    font-size: clamp(32px, 4vw, 47px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #203127;
+    margin-bottom: 20px;
+}
+
+.environment-report-section h2 span {
+    color: #648b70;
+}
+
+.report-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #69766d;
+    margin-bottom: 28px;
+}
+
+
+/* FEATURES */
+
+.report-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.report-feature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #34483a;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.report-feature i {
+    font-size: 19px;
+    color: #638b70;
+}
+
+
+/* PREVIEW */
+
+.report-preview {
+    position: relative;
+    background: #f4f7f3;
+    border: 1px solid #e1e9e2;
+    border-radius: 20px;
+    padding: 35px;
+    overflow: hidden;
+}
+
+.report-preview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #dce5dd;
+}
+
+.report-preview-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #78917d;
+    font-weight: 700;
+}
+
+.report-preview-header h4 {
+    font-size: 22px;
+    color: #26382c;
+    font-weight: 700;
+    margin: 10px 0 0;
+}
+
+.report-preview-header > i {
+    font-size: 38px;
+    color: #62876d;
+}
+
+
+/* REPORT DATA */
+
+.report-preview-body {
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.report-data-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: #607066;
+}
+
+.report-data-line {
+    flex: 1;
+    height: 1px;
+    border-bottom: 1px dashed #c5d2c7;
+}
+
+.report-data-row > span:last-child {
+    color: #334739;
+    font-weight: 600;
+}
+
+
+/* FOOTER */
+
+.report-preview-footer {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: #e5eee6;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.report-footer-icon {
+    width: 42px;
+    height: 42px;
+    background: #d2e4d5;
+    color: #527b5d;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+}
+
+.report-preview-footer strong {
+    font-size: 14px;
+    color: #2b4032;
+}
+
+.report-preview-footer p {
+    font-size: 12px;
+    color: #64766a;
+    line-height: 1.7;
+    margin: 7px 0 0;
+}
+
+
+/* SIDE MARK */
+
+.report-side-mark {
+    position: absolute;
+    top: 50%;
+    right: -25px;
+    transform: rotate(90deg) translateX(-50%);
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: rgba(88, 126, 99, 0.12);
+    font-weight: 800;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .environment-report-section {
+        padding: 50px 0;
+    }
+
+    .report-preview {
+        padding: 22px;
+    }
+
+    .report-preview-header h4 {
+        font-size: 18px;
+    }
+
+    .report-data-row {
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .report-preview-footer {
+        padding: 15px;
+    }
+
+}
+/* =========================================
+   SECTION 09: CONNECT WITH US
+========================================= */
+
+.env-connect-section {
+    padding: 55px 0;
+    background: #f4f7f3;
+}
+
+.env-connect-box {
+    background: #1c3025;
+    border-radius: 20px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.env-connect-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.env-connect-content > span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #a1d7ad;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.env-connect-content h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.env-connect-content p {
+    font-size: 14px;
+    color: #c0d0c4;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+
+/* BUTTON */
+
+.env-connect-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    background: #a6d8b0;
+    color: #1b3024;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.env-connect-btn:hover {
+    background: #ffffff;
+    color: #1b3024;
+}
+
+.env-connect-btn i {
+    font-size: 16px;
+}
+
+
+/* ICON */
+
+.env-connect-icon {
+    width: 180px;
+    height: 180px;
+    flex-shrink: 0;
+    border: 1px solid rgba(180, 225, 190, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(166, 216, 176, 0.6);
+    font-size: 70px;
+    position: relative;
+}
+
+.env-connect-icon::before {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 1px solid rgba(180, 225, 190, 0.15);
+    border-radius: 50%;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .env-connect-section {
+        padding: 40px 0;
+    }
+
+    .env-connect-box {
+        padding: 30px 25px;
+    }
+
+    .env-connect-icon {
+        display: none;
+    }
+
+}
+#earth-container {
+    width: 180px;
+    height: 180px;
+}
+
+.env-connect-icon {
+    width: 180px;
+    height: 180px;
+    border: none;
+}

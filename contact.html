@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+     <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- =========================================
+     SECTION 01: CONTACT PAGE
+========================================= -->
+
+<section class="contact-main-section">
+
+    <div class="container">
+
+        <div class="contact-main-grid">
+
+            <!-- LEFT: CONTACT INFORMATION -->
+            <div class="contact-info-panel">
+
+                <span class="contact-label">CONTACT V-CARE</span>
+
+                <h1>
+                    Let's Discuss
+                    <span>Your Requirements.</span>
+                </h1>
+
+                <p class="contact-description">
+                    Have a project, environmental requirement or technical
+                    query? Reach out to our team and we will connect with you.
+                </p>
+
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="contact-detail-list">
+
+                    <div class="contact-detail-item">
+
+                        <div class="contact-detail-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+
+                        <div>
+                            <span>Email Us</span>
+                            <a href="mailto:your-email@gmail.com">
+                                your-email@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-detail-item">
+
+                        <div class="contact-detail-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+
+                        <div>
+                            <span>Call Us</span>
+                            <a href="tel:+910000000000">
+                                +91 00000 00000
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-detail-item">
+
+                        <div class="contact-detail-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+
+                        <div>
+                            <span>Our Location</span>
+                            <p>India</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICES -->
+
+                <div class="contact-services-box">
+
+                    <span>HOW WE CAN HELP</span>
+
+                    <div class="contact-services-list">
+                        <span>ETP / STP Projects</span>
+                        <span>Environmental Consultancy</span>
+                        <span>Compliance & Approvals</span>
+                        <span>Operation & Maintenance</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: CONTACT FORM -->
+            <div class="contact-form-panel">
+
+                <div class="contact-form-header">
+
+                    <span>GET IN TOUCH</span>
+
+                    <h2>Send Us an Inquiry</h2>
+
+                    <p>Fill out the form below and share your requirements.</p>
+
+                </div>
+
+
+                <form id="contactForm">
+
+                    <div class="contact-form-row">
+
+                        <div class="contact-form-group">
+
+                            <label for="contactName">Full Name *</label>
+
+                            <input type="text"
+                                   id="contactName"
+                                   placeholder="Enter your name"
+                                   required>
+
+                        </div>
+
+
+                        <div class="contact-form-group">
+
+                            <label for="contactEmail">Email Address *</label>
+
+                            <input type="email"
+                                   id="contactEmail"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-form-row">
+
+                        <div class="contact-form-group">
+
+                            <label for="contactPhone">Phone Number</label>
+
+                            <input type="tel"
+                                   id="contactPhone"
+                                   placeholder="Enter your phone number">
+
+                        </div>
+
+
+                        <div class="contact-form-group">
+
+                            <label for="contactService">Service Required *</label>
+
+                            <select id="contactService" required>
+
+                                <option value="" disabled selected>Select a service</option>
+                                <option>ETP / STP Construction</option>
+                                <option>Plant Operation & Maintenance</option>
+                                <option>Environmental Consultancy & Testing</option>
+                                <option>Environmental Clearances & Approvals</option>
+                                <option>Environmental Audits</option>
+                                <option>Pollution NOC / CTE / CTO</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-form-group">
+
+                        <label for="contactSubject">Subject</label>
+
+                        <input type="text"
+                               id="contactSubject"
+                               placeholder="Inquiry subject">
+
+                    </div>
+
+
+                    <div class="contact-form-group">
+
+                        <label for="contactMessage">Your Message *</label>
+
+                        <textarea id="contactMessage"
+                                  rows="5"
+                                  placeholder="Tell us about your requirements..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="contact-submit-btn">
+
+                        Send Inquiry
+
+                        <i class="bi bi-arrow-up-right"></i>
+
+                    </button>
+
+
+                    <p class="contact-form-note">
+                        Your inquiry will be prepared in your email application.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<script>
+    /* =========================================
+   CONTACT FORM - EMAIL
+========================================= */
+
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("contactName").value.trim();
+    const email = document.getElementById("contactEmail").value.trim();
+    const phone = document.getElementById("contactPhone").value.trim();
+    const service = document.getElementById("contactService").value;
+    const subject = document.getElementById("contactSubject").value.trim();
+    const message = document.getElementById("contactMessage").value.trim();
+
+    const recipient = "your-email@gmail.com";
+
+    const emailSubject = subject || `Inquiry - ${service}`;
+
+    const emailBody = `
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Service: ${service}
+
+Message:
+${message}
+    `;
+
+    const gmailURL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(recipient)}&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+
+    window.open(gmailURL, "_blank");
+
+});
+</script>
+<link rel="stylesheet" href="contact.css">
+</body>
+</html>
