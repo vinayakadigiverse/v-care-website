@@ -350,6 +350,9 @@ body {
         margin-top: 0;
     }
 }
+.navbar .dropdown-toggle::after {
+    display: none !important;
+}
 /* =========================================
    CONSULTATION BUTTON
 ========================================= */
