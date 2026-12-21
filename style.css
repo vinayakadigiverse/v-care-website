@@ -13,9 +13,9 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: sora;
     background: #f3f7f1;
-    color: #202820;
+    color: #142B45;
 }
 
 /* =========================================
@@ -201,7 +201,7 @@ body {
         margin: 5px 0 10px;
         padding: 8px;
 
-        background: rgba(0,0,0,0.18);
+        background: rgba(200, 37, 37, 0.18);
         border: 1px solid rgba(255,255,255,0.08);
         border-radius: 8px;
     }
@@ -248,7 +248,7 @@ body {
     width: 100%;
     padding: 15px 0;
 
-    background: rgba(10, 55, 43, 0.78);
+    background: #142B45;
 
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
@@ -312,7 +312,7 @@ body {
 ========================================= */
 
 .services-dropdown {
-    background: rgba(12, 49, 39, 0.96);
+    background: #142B45;
 
     backdrop-filter: blur(20px);
 
@@ -340,7 +340,7 @@ body {
 }
 
 .services-dropdown .dropdown-item:hover {
-    background: #16875f;
+    background: #F28C28;
     color: #ffffff;
     padding-left: 20px;
 }
@@ -366,7 +366,7 @@ body {
 
     color: #ffffff;
 
-    background: #16875f;
+    background: #F28C28;
 
     padding: 13px 20px;
 
@@ -379,8 +379,8 @@ body {
 }
 
 .consultation-btn:hover {
-    background: #ffffff;
-    color: #07553d;
+    background: #F3F5F7;
+    color: #142B45;
 }
 /* =========================================
    NAVIGATION: SUBTLE GLASS PILL EFFECT
@@ -542,7 +542,7 @@ body {
 }
 
 .hero-section .hero-content h1 span {
-    background: linear-gradient(90deg, #08b879, #008db5);
+    background: linear-gradient(90deg, #F28C28, #142B45);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -679,7 +679,7 @@ body {
 
 .services-label {
     display: block;
-    color: #16875f;
+    color: #142B45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -696,7 +696,7 @@ body {
 }
 
 .services-heading h2 span {
-    color: #16875f;
+    color: #F28C28;
 }
 
 .services-intro-text {
@@ -704,7 +704,7 @@ body {
 }
 
 .services-intro-text p {
-    color: #68776d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin-bottom: 12px;
@@ -785,7 +785,7 @@ body {
     background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(10px);
     border-radius: 50%;
-    color: #16875f;
+    color: #142B45;
     font-size: 12px;
     font-weight: 700;
 }
@@ -813,7 +813,7 @@ body {
 
 .service-number {
     display: block;
-    color: #16875f;
+    color: #142B45;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -821,7 +821,7 @@ body {
 }
 
 .service-card-content h3 {
-    color: #18392c;
+    color: #142B45;
     font-size: clamp(19px, 2vw, 24px);
     font-weight: 700;
     line-height: 1.3;
@@ -830,7 +830,7 @@ body {
 }
 
 .service-card:hover .service-card-content h3 {
-    color: #16875f;
+    color: #F28C28;
 }
 
 .service-card-content p {
@@ -849,7 +849,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    color: #18392c;
+    color: #142B45;
     font-size: 12px;
     font-weight: 700;
     text-decoration: none;
@@ -862,20 +862,20 @@ body {
     justify-content: center;
     width: 30px;
     height: 30px;
-    background: #edf5ef;
+    background: #F3F5F7;
     border-radius: 50%;
-    color: #16875f;
+    color: #142B45;
     font-size: 15px;
     transition: all 0.3s ease;
 }
 
 .service-link:hover {
-    color: #16875f;
+    color: #F28C28;
 }
 
 .service-link:hover i {
-    background: #16875f;
-    color: #ffffff;
+    background: #F28C28;
+    color: #F3F5F7;
     transform: rotate(45deg);
 }
 
@@ -982,7 +982,7 @@ body {
     position: relative;
     width: 100%;
     padding: 110px 0;
-    background: #ffffff;
+    background: #F3F5F7;
     overflow: hidden;
 }
 
@@ -1043,7 +1043,7 @@ body {
 
 .why-image-caption span {
     display: block;
-    color: #8de6b8;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -1100,7 +1100,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #16875f;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -1110,7 +1110,7 @@ body {
 .why-eyebrow span {
     width: 25px;
     height: 2px;
-    background: #16875f;
+    background: #142B45;
 }
 
 /* Heading */
@@ -1125,13 +1125,13 @@ body {
 }
 
 .why-content h2 span {
-    color: #16875f;
+    color: #F28C28;
 }
 
 /* Description */
 
 .why-description {
-    color: #718078;
+    color: #000;
     font-size: 14px;
     line-height: 1.9;
     margin-bottom: 35px;
@@ -1172,29 +1172,29 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf6ef;
+    background: #e5ebf1;
     border-radius: 9px;
-    color: #16875f;
+    color: #142B45;
     font-size: 20px;
     transition: all 0.3s ease;
 }
 
 .why-item:hover .why-icon {
-    background: #16875f;
+    background: #F28C28;
     color: #ffffff;
 }
 
 /* Benefit Text */
 
 .why-item-content h3 {
-    color: #18392c;
+    color: #142B45;
     font-size: 15px;
     font-weight: 700;
     margin-bottom: 6px;
 }
 
 .why-item-content p {
-    color: #7a8780;
+    color: #142B45;
     font-size: 12px;
     line-height: 1.7;
     margin: 0;
@@ -1203,14 +1203,14 @@ body {
 /* Benefit Number */
 
 .why-number {
-    color: #b6c6bb;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     transition: color 0.3s ease;
 }
 
 .why-item:hover .why-number {
-    color: #16875f;
+    color: #F28C28;
 }
 
 /* =========================================
@@ -1343,7 +1343,7 @@ body {
     position: relative;
     width: 100%;
     padding: 110px 0;
-    background: #f3f7f1;
+    background: #F3F5F7;
     overflow: hidden;
 }
 
@@ -1360,7 +1360,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #16875f;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -1370,11 +1370,11 @@ body {
 .process-eyebrow span {
     width: 25px;
     height: 2px;
-    background: #16875f;
+    background: #142B45;
 }
 
 .process-header h2 {
-    color: #18392c;
+    color: #142B45;
     font-size: clamp(35px, 4vw, 55px);
     font-weight: 800;
     line-height: 1.15;
@@ -1383,12 +1383,12 @@ body {
 }
 
 .process-header h2 span {
-    color: #16875f;
+    color: #F28C28;
 }
 
 .process-header p {
     max-width: 550px;
-    color: #718078;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
@@ -1420,7 +1420,7 @@ body {
 
 .process-card:hover {
     transform: translateY(-7px);
-    border-color: rgba(22, 135, 95, 0.4);
+    border-color: #F28C28;
     box-shadow: 0 18px 40px rgba(24, 57, 44, 0.08);
 }
 
@@ -1436,7 +1436,7 @@ body {
 }
 
 .process-number {
-    color: #16875f;
+    color: #142B45;
     font-size: 35px;
     font-weight: 800;
     letter-spacing: -1px;
@@ -1448,15 +1448,15 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf6ef;
+    background: #F3F5F7;
     border-radius: 10px;
-    color: #16875f;
+    color: #142B45;
     font-size: 23px;
     transition: all 0.3s ease;
 }
 
 .process-card:hover .process-icon {
-    background: #16875f;
+    background: #F28C28;
     color: #ffffff;
 }
 
@@ -1468,7 +1468,7 @@ body {
 .process-line {
     width: 100%;
     height: 2px;
-    background: #16875f;
+    background: #F28C28;
     margin-bottom: 25px;
 }
 
@@ -1486,7 +1486,7 @@ body {
 
 .process-label {
     display: block;
-    color: #16875f;
+    color: #142B45;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -1494,7 +1494,7 @@ body {
 }
 
 .process-content h3 {
-    color: #18392c;
+    color: #142B45;
     font-size: 19px;
     font-weight: 700;
     line-height: 1.35;
@@ -1502,7 +1502,7 @@ body {
 }
 
 .process-content p {
-    color: #718078;
+    color: #000;
     font-size: 12px;
     line-height: 1.8;
     margin: 0;
@@ -1584,7 +1584,7 @@ body {
     position: relative;
     width: 100%;
     padding: 110px 0;
-    background: #123d2e;
+    background: #F3F5F7;
     overflow: hidden;
 }
 
@@ -1604,7 +1604,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #8de6b8;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -1614,11 +1614,11 @@ body {
 .showcase-eyebrow span {
     width: 25px;
     height: 2px;
-    background: #8de6b8;
+    background: #142B45;
 }
 
 .showcase-header h2 {
-    color: #ffffff;
+    color: #142B45;
     font-size: clamp(35px, 4vw, 55px);
     font-weight: 800;
     line-height: 1.15;
@@ -1627,12 +1627,12 @@ body {
 }
 
 .showcase-header h2 span {
-    color: #8de6b8;
+    color: #F28C28;
 }
 
 .showcase-header > p {
     max-width: 350px;
-    color: rgba(255, 255, 255, 0.65);
+    color: #000;
     font-size: 14px;
     line-height: 1.9;
     margin: 0 0 5px;
@@ -1648,7 +1648,7 @@ body {
     aspect-ratio: 16 / 9;
     overflow: hidden;
     border-radius: 12px;
-    background: #071f17;
+    background: #142B45;
     border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
@@ -1674,7 +1674,7 @@ body {
 }
 
 .showcase-bottom span {
-    color: #8de6b8;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -1764,7 +1764,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #16875f;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -1774,11 +1774,11 @@ body {
 .reviews-eyebrow span {
     width: 25px;
     height: 2px;
-    background: #16875f;
+    background: #142B45;
 }
 
 .reviews-header h2 {
-    color: #173d30;
+    color: #142B45;
     font-size: clamp(34px, 4vw, 52px);
     font-weight: 800;
     line-height: 1.15;
@@ -1787,13 +1787,13 @@ body {
 }
 
 .reviews-header h2 span {
-    color: #16875f;
+    color: #F28C28;
 }
 
 .reviews-header p {
     max-width: 550px;
     margin: 0 auto;
-    color: #68776e;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
 }
@@ -1863,7 +1863,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #16875f;
+    color: #142B45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -1873,7 +1873,7 @@ body {
 .contact-eyebrow span {
     width: 25px;
     height: 2px;
-    background: #16875f;
+    background: #142B45;
 }
 
 .contact-info h2 {
@@ -1886,11 +1886,11 @@ body {
 }
 
 .contact-info h2 span {
-    color: #16875f;
+    color: #F28C28;
 }
 
 .contact-description {
-    color: #718078;
+    color: #000;
     font-size: 15px;
     line-height: 1.9;
     margin-bottom: 40px;
@@ -1917,15 +1917,15 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf6ef;
-    color: #16875f;
+    background: #F3F5F7;
+    color: #142B45;
     border-radius: 12px;
     font-size: 20px;
 }
 
 .contact-detail span {
     display: block;
-    color: #89958e;
+    color: #142B45;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -1933,7 +1933,7 @@ body {
 }
 
 .contact-detail h5 {
-    color: #234536;
+    color: #142B45;
     font-size: 15px;
     font-weight: 600;
     margin: 0;
@@ -1943,7 +1943,7 @@ body {
 /* RIGHT CONTACT FORM */
 
 .contact-form-card {
-    background: #f5f8f4;
+    background: #F3F5F7;
     border: 1px solid #e7eee7;
     border-radius: 18px;
     padding: 45px;
@@ -1954,14 +1954,14 @@ body {
 }
 
 .form-heading h3 {
-    color: #173d30;
+    color: #142B45;
     font-size: 25px;
     font-weight: 750;
     margin-bottom: 9px;
 }
 
 .form-heading p {
-    color: #78877e;
+    color: #142B45;
     font-size: 13px;
     margin: 0;
 }
@@ -1980,7 +1980,7 @@ body {
 
 .form-group label {
     display: block;
-    color: #294b3a;
+    color: #142B45;
     font-size: 12px;
     font-weight: 650;
     margin-bottom: 9px;
@@ -1994,7 +1994,7 @@ body {
     border: 1px solid #dfe8df;
     border-radius: 8px;
     background: #ffffff;
-    color: #234536;
+    color: #142B45;
     font-family: inherit;
     font-size: 13px;
     outline: none;
@@ -2037,7 +2037,7 @@ body {
     gap: 12px;
     border: none;
     border-radius: 8px;
-    background: #176c4e;
+    background: #F28C28;
     color: #ffffff;
     font-size: 13px;
     font-weight: 700;
@@ -2046,7 +2046,7 @@ body {
 }
 
 .contact-submit-btn:hover {
-    background: #10563d;
+    background: #142B45;
 }
 
 .form-note {
@@ -2054,13 +2054,13 @@ body {
     align-items: center;
     justify-content: center;
     gap: 7px;
-    color: #89958e;
+    color: #000;
     font-size: 11px;
     margin: 17px 0 0;
 }
 
 .form-note i {
-    color: #16875f;
+    color: #142B45;
     font-size: 14px;
 }
 
@@ -2286,8 +2286,8 @@ body {
 
 .main-footer {
     width: 100%;
-    background: #192b23;
-    color: #ffffff;
+    background: #142B45;
+    color: #F3F5F7;
     padding: 75px 0 0;
     position: relative;
 }
@@ -2322,7 +2322,7 @@ body {
 }
 
 .footer-description {
-    color: #b4c1b8;
+    color: #fff;
     font-size: 13px;
     line-height: 1.9;
     margin-bottom: 25px;
@@ -2343,7 +2343,7 @@ body {
     align-items: center;
     justify-content: center;
 
-    color: #b6c9bb;
+    color: #fff;
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid rgba(170, 202, 180, 0.35);
     border-radius: 7px;
@@ -2357,14 +2357,14 @@ body {
 
 .footer-socials a:hover {
     color: #ffffff;
-    background: #16875f;
-    border-color: #16875f;
+    background: #142B45;
+    border-color: #F28C28;
 }
 
 /* FOOTER COLUMNS */
 
 .footer-column h4 {
-    color: #a8c2ae;
+    color: #fff;
     font-size: 12px;
     font-weight: 750;
     letter-spacing: 2px;
@@ -2383,7 +2383,7 @@ body {
 }
 
 .footer-column ul li a {
-    color: #c4cec7;
+    color: #F3F5F7;
     font-size: 13px;
     line-height: 1.6;
     text-decoration: none;
@@ -2391,7 +2391,7 @@ body {
 }
 
 .footer-column ul li a:hover {
-    color: #83d7a5;
+    color: #F28C28;
 }
 
 /* CONTACT INFORMATION */
@@ -2404,14 +2404,14 @@ body {
 }
 
 .footer-contact-item i {
-    color: #82c99c;
+    color: #fff;
     font-size: 15px;
     margin-top: 2px;
 }
 
 .footer-contact-item p,
 .footer-contact-item a {
-    color: #c4cec7;
+    color: #F3F5F7;
     font-size: 13px;
     line-height: 1.7;
     text-decoration: none;
@@ -2420,7 +2420,7 @@ body {
 }
 
 .footer-contact-item a:hover {
-    color: #83d7a5;
+    color: #F28C28;
 }
 
 /* FOOTER BOTTOM */
@@ -2449,14 +2449,14 @@ body {
 }
 
 .footer-legal a {
-    color: #b9c6bd;
+    color: #F3F5F7;
     font-size: 12px;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .footer-legal a:hover {
-    color: #83d7a5;
+    color: #F28C28;
 }
 
 /* BACK TO TOP */
@@ -2471,7 +2471,7 @@ body {
     justify-content: center;
 
     color: #ffffff;
-    background: #176c4e;
+    background: #F28C28;
     border-radius: 6px;
 
     font-size: 15px;
@@ -2481,7 +2481,7 @@ body {
 }
 
 .back-to-top:hover {
-    background: #16875f;
+    background: #142B45;
 }
 
 /* =========================================

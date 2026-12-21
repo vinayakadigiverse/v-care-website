@@ -16,8 +16,8 @@
     inset: 0;
     background: linear-gradient(
         90deg,
-        rgba(15, 35, 27, 0.92) 0%,
-        rgba(15, 35, 27, 0.78) 55%,
+        rgba(145, 199, 178, 0.92) 0%,
+        rgba(93, 142, 122, 0.78) 55%,
         rgba(15, 35, 27, 0.35) 100%
     );
 }
@@ -34,7 +34,7 @@
 
 .env-hero-label {
     display: inline-block;
-    color: #8bd5ad;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -50,12 +50,12 @@
 }
 
 .env-hero-content h1 span {
-    color: #8bd5ad;
+    color: #f28c28;
 }
 
 .env-hero-content p {
     max-width: 590px;
-    color: #d5dfd9;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
     margin-bottom: 30px;
@@ -82,23 +82,24 @@
 }
 
 .env-btn-primary {
-    background: #16875f;
+    background: #f28c28;
     color: #ffffff;
 }
 
 .env-btn-primary:hover {
-    background: #ffffff;
-    color: #19372b;
+    background: #142b45;
+    color: #ffffff;
 }
 
 .env-btn-outline {
     border: 1px solid rgba(255, 255, 255, 0.6);
-    color: #ffffff;
+    color: #f3f5f7;
+    background-color: #142b45;
 }
 
 .env-btn-outline:hover {
-    background: #ffffff;
-    color: #19372b;
+    background: #f28c28;
+    color: #f3f5f7;
     border-color: #ffffff;
 }
 
@@ -151,7 +152,7 @@
 
 .env-assessment-section {
     padding: 60px 0;
-    background: #f5f8f5;
+    background: #f3f5f7;
 }
 
 
@@ -163,14 +164,14 @@
 }
 
 .env-section-label {
-    color: #16875f;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .env-assessment-header h2 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(28px, 3.5vw, 40px);
     font-weight: 700;
     line-height: 1.3;
@@ -178,11 +179,11 @@
 }
 
 .env-assessment-header h2 span {
-    color: #16875f;
+    color: #f28c28;
 }
 
 .env-assessment-header p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
@@ -208,8 +209,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #eaf4ee;
-    color: #16875f;
+    background: #f3f5f7;
+    color: #f28c28;
     font-size: 20px;
     border-radius: 6px;
     margin-bottom: 18px;
@@ -220,7 +221,7 @@
 
 .env-assessment-number {
     display: block;
-    color: #16875f;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -228,14 +229,14 @@
 }
 
 .env-assessment-card h3 {
-    color: #19372b;
+    color: #142b45;
     font-size: 19px;
     font-weight: 700;
     margin-bottom: 10px;
 }
 
 .env-assessment-card p {
-    color: #68766d;
+    color: #000;
     font-size: 13px;
     line-height: 1.7;
     margin-bottom: 18px;
@@ -256,7 +257,7 @@
 .env-assessment-card ul li {
     position: relative;
     padding-left: 14px;
-    color: #394b40;
+    color: #142b45;
     font-size: 12px;
 }
 
@@ -267,7 +268,7 @@
     top: 6px;
     width: 5px;
     height: 5px;
-    background: #16875f;
+    background: #142b45;
     border-radius: 50%;
 }
 
@@ -323,7 +324,7 @@
 }
 
 .env-air-content h2 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(28px, 3.5vw, 40px);
     font-weight: 700;
     line-height: 1.3;
@@ -331,11 +332,11 @@
 }
 
 .env-air-content h2 span {
-    color: #16875f;
+    color: #f28c28;
 }
 
 .env-air-content > p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin-bottom: 25px;
@@ -363,21 +364,21 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #eaf4ee;
-    color: #16875f;
+    background: #f3f5f7;
+    color: #f28c28;
     font-size: 19px;
     border-radius: 6px;
 }
 
 .env-air-item h3 {
-    color: #19372b;
+    color: #142b45;
     font-size: 16px;
     font-weight: 700;
     margin-bottom: 6px;
 }
 
 .env-air-item p {
-    color: #68766d;
+    color: #000;
     font-size: 13px;
     line-height: 1.7;
     margin: 0;
@@ -417,8 +418,8 @@
 
 .water-testing-section {
     padding: 85px 0;
-    background: #101a19;
-    color: #ffffff;
+    background: #f3f5f7;
+    color: #142b45;
     overflow: hidden;
 }
 
@@ -429,7 +430,7 @@
 
 .water-label {
     display: inline-block;
-    color: #8ad9b0;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -444,11 +445,11 @@
 }
 
 .water-header h2 span {
-    color: #82d7a7;
+    color: #f28c28;
 }
 
 .water-header p {
-    color: #b6c5c0;
+    color: #000;
     font-size: 16px;
     line-height: 1.8;
     max-width: 550px;
@@ -468,14 +469,14 @@
 
 .water-test-card {
     padding: 28px;
-    background: #192523;
+    background: #142b45;
     border: 1px solid rgba(140, 220, 180, 0.13);
     border-radius: 16px;
     transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 .water-test-card:hover {
-    background: #20332e;
+    background: #0a1c34;
     border-color: rgba(140, 220, 180, 0.4);
 }
 
@@ -488,14 +489,14 @@
 
 .water-number {
     font-size: 12px;
-    color: #8ad9b0;
+    color: #f3f5f7;
     letter-spacing: 2px;
     font-weight: 700;
 }
 
 .water-card-top i {
     font-size: 25px;
-    color: #8ad9b0;
+    color: #f28c28;
 }
 
 .water-test-card h3 {
@@ -507,7 +508,7 @@
 
 .water-test-card p {
     font-size: 14px;
-    color: #b2c2bc;
+    color: #f3f5f7;
     line-height: 1.8;
     margin-bottom: 25px;
 }
@@ -523,7 +524,7 @@
 
 .water-tags span {
     font-size: 11px;
-    color: #a6d8be;
+    color: #f3f5f7;
     background: rgba(120, 200, 160, 0.08);
     border: 1px solid rgba(120, 200, 160, 0.17);
     padding: 7px 11px;
@@ -540,7 +541,7 @@
     align-items: flex-start;
     gap: 20px;
     border-radius: 15px;
-    background: rgba(125, 210, 160, 0.06);
+    background: #142b45;
     border: 1px solid rgba(125, 210, 160, 0.15);
 }
 
@@ -549,7 +550,7 @@
     height: 55px;
     flex-shrink: 0;
     border-radius: 12px;
-    background: rgba(130, 215, 167, 0.12);
+    background: #f3f5f7;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -557,7 +558,7 @@
 
 .water-bottom-icon i {
     font-size: 23px;
-    color: #8ad9b0;
+    color: #f28c28;
 }
 
 .water-bottom-info h4 {
@@ -567,7 +568,7 @@
 }
 
 .water-bottom-info p {
-    color: #b6c5c0;
+    color: #fff;
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
@@ -625,14 +626,14 @@
 
 .soil-testing-section {
     padding: 70px 0;
-    background: #f5f7f3;
+    background: #f3f5f7;
 }
 
 .soil-label {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
-    color: #527c60;
+    color: #142b45;
     display: inline-block;
     margin-bottom: 18px;
 }
@@ -641,16 +642,16 @@
     font-size: clamp(32px, 4vw, 48px);
     font-weight: 700;
     line-height: 1.2;
-    color: #1b2921;
+    color: #142b45;
     margin-bottom: 20px;
 }
 
 .soil-testing-section h2 span {
-    color: #638d70;
+    color: #f28c28;
 }
 
 .soil-description {
-    color: #66736b;
+    color: #142b45;
     font-size: 15px;
     line-height: 1.8;
     margin-bottom: 30px;
@@ -678,22 +679,22 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #e5eee6;
+    background: #fff;
     border-radius: 12px;
-    color: #50785c;
+    color: #f28c28;
     font-size: 21px;
 }
 
 .soil-test-item h4 {
     font-size: 17px;
     font-weight: 600;
-    color: #25362b;
+    color: #142b45;
     margin-bottom: 6px;
 }
 
 .soil-test-item p {
     font-size: 14px;
-    color: #69776e;
+    color: #000;
     line-height: 1.7;
     margin: 0;
 }
@@ -729,7 +730,7 @@
 }
 
 .soil-visual-overlay span {
-    color: #b3e2bf;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -781,8 +782,8 @@
 
 .testing-process-section {
     padding: 80px 0;
-    background: #101918;
-    color: #ffffff;
+    background: #f2f5f7;
+    color: #142b45;
 }
 
 .testing-process-header {
@@ -792,7 +793,7 @@
 }
 
 .process-label {
-    color: #8ed3a6;
+    color: #142b45;
     font-size: 12px;
     letter-spacing: 3px;
     font-weight: 700;
@@ -808,11 +809,11 @@
 }
 
 .testing-process-header h2 span {
-    color: #8ed3a6;
+    color: #f28c28;
 }
 
 .testing-process-header p {
-    color: #b2c0bb;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
 }
@@ -830,7 +831,7 @@
 /* CARD */
 
 .testing-process-card {
-    background: #192321;
+    background: #142b45;
     border: 1px solid #2a3b35;
     border-radius: 16px;
     padding: 28px 25px;
@@ -845,20 +846,20 @@
 
 .process-step-top span {
     font-size: 14px;
-    color: #8ed3a6;
+    color: #f3f5f7;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .process-step-top i {
     font-size: 24px;
-    color: #8ed3a6;
+    color: #f28c28;
 }
 
 .process-line {
     height: 1px;
     width: 100%;
-    background: #354b41;
+    background: #f28c28;
     margin: 25px 0;
 }
 
@@ -870,7 +871,7 @@
 }
 
 .testing-process-card p {
-    color: #b2c0bb;
+    color: #fff;
     font-size: 14px;
     line-height: 1.8;
     margin-bottom: 25px;
@@ -881,10 +882,10 @@
     align-items: center;
     gap: 8px;
     font-size: 12px;
-    color: #9ed9b2;
+    color: #000;
     padding: 9px 13px;
     border-radius: 30px;
-    background: #22352d;
+    background: #f2f5f7;
 }
 
 .process-bottom-tag i {
@@ -929,7 +930,7 @@
 
 .report-label {
     display: inline-block;
-    color: #648b70;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -940,18 +941,18 @@
     font-size: clamp(32px, 4vw, 47px);
     font-weight: 700;
     line-height: 1.2;
-    color: #203127;
+    color: #142b45;
     margin-bottom: 20px;
 }
 
 .environment-report-section h2 span {
-    color: #648b70;
+    color: #f28c28;
 }
 
 .report-description {
     font-size: 15px;
     line-height: 1.8;
-    color: #69766d;
+    color: #000;
     margin-bottom: 28px;
 }
 
@@ -968,14 +969,14 @@
     display: flex;
     align-items: center;
     gap: 13px;
-    color: #34483a;
+    color: #142b45;
     font-size: 14px;
     font-weight: 500;
 }
 
 .report-feature i {
     font-size: 19px;
-    color: #638b70;
+    color: #f28c28;
 }
 
 
@@ -983,7 +984,7 @@
 
 .report-preview {
     position: relative;
-    background: #f4f7f3;
+    background: #f3f5f7;
     border: 1px solid #e1e9e2;
     border-radius: 20px;
     padding: 35px;
@@ -1002,20 +1003,20 @@
 .report-preview-label {
     font-size: 10px;
     letter-spacing: 2px;
-    color: #78917d;
+    color: #142b45;
     font-weight: 700;
 }
 
 .report-preview-header h4 {
     font-size: 22px;
-    color: #26382c;
+    color: #142b45;
     font-weight: 700;
     margin: 10px 0 0;
 }
 
 .report-preview-header > i {
     font-size: 38px;
-    color: #62876d;
+    color: #f28c28;
 }
 
 
@@ -1033,7 +1034,7 @@
     align-items: center;
     gap: 12px;
     font-size: 12px;
-    color: #607066;
+    color: #142b45;
 }
 
 .report-data-line {
@@ -1043,7 +1044,7 @@
 }
 
 .report-data-row > span:last-child {
-    color: #334739;
+    color: #142b45;
     font-weight: 600;
 }
 
@@ -1054,7 +1055,7 @@
     display: flex;
     align-items: flex-start;
     gap: 15px;
-    background: #e5eee6;
+    background: #142b45;
     padding: 20px;
     border-radius: 12px;
 }
@@ -1062,8 +1063,8 @@
 .report-footer-icon {
     width: 42px;
     height: 42px;
-    background: #d2e4d5;
-    color: #527b5d;
+    background: #f3f5f7;
+    color: #f28c28;
     border-radius: 10px;
     display: flex;
     align-items: center;
@@ -1074,12 +1075,12 @@
 
 .report-preview-footer strong {
     font-size: 14px;
-    color: #2b4032;
+    color: #f3f5f7;
 }
 
 .report-preview-footer p {
     font-size: 12px;
-    color: #64766a;
+    color: #fff;
     line-height: 1.7;
     margin: 7px 0 0;
 }
@@ -1094,7 +1095,7 @@
     transform: rotate(90deg) translateX(-50%);
     font-size: 10px;
     letter-spacing: 5px;
-    color: rgba(88, 126, 99, 0.12);
+    color: #000;
     font-weight: 800;
 }
 
@@ -1131,11 +1132,11 @@
 
 .env-connect-section {
     padding: 55px 0;
-    background: #f4f7f3;
+    background: #f3f5f7;
 }
 
 .env-connect-box {
-    background: #1c3025;
+    background: #142b45;
     border-radius: 20px;
     padding: 50px;
     display: flex;
@@ -1156,7 +1157,7 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 3px;
-    color: #a1d7ad;
+    color: #f3f5f7;
     margin-bottom: 15px;
     display: inline-block;
 }
@@ -1171,7 +1172,7 @@
 
 .env-connect-content p {
     font-size: 14px;
-    color: #c0d0c4;
+    color: #fff;
     line-height: 1.8;
     max-width: 550px;
     margin-bottom: 25px;
@@ -1185,8 +1186,8 @@
     align-items: center;
     gap: 12px;
     padding: 14px 24px;
-    background: #a6d8b0;
-    color: #1b3024;
+    background: #f28c28;
+    color: #f3f5f7;
     text-decoration: none;
     border-radius: 8px;
     font-size: 14px;
@@ -1195,8 +1196,8 @@
 }
 
 .env-connect-btn:hover {
-    background: #ffffff;
-    color: #1b3024;
+    background: #f3f5f7;
+    color: #142b45;
 }
 
 .env-connect-btn i {

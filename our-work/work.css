@@ -7,7 +7,7 @@
     min-height: 90vh;
     display: flex;
     align-items: center;
-    background: #142c23;
+    background: #142b45;
     color: white;
     overflow: hidden;
 }
@@ -30,9 +30,9 @@
     z-index: 1;
     background: linear-gradient(
         90deg,
-        rgba(12, 35, 26, 0.92) 0%,
-        rgba(12, 35, 26, 0.75) 45%,
-        rgba(12, 35, 26, 0.25) 100%
+        rgba(20, 43, 69, 0.92) 0%,
+        rgba(20, 43, 69, 0.75) 45%,
+        rgba(20, 43, 69, 0.25) 100%
     );
 }
 
@@ -49,7 +49,7 @@
 
 .work-hero-label {
     display: inline-block;
-    color: #a8c8b2;
+    color: #fff;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -66,7 +66,7 @@
 
 .work-hero-content h1 span {
     display: block;
-    color: #a8c8b2;
+    color: #f28c28;
 }
 
 .work-hero-content > p {
@@ -89,8 +89,8 @@
     align-items: center;
     gap: 12px;
     padding: 16px 25px;
-    background: #a8c8b2;
-    color: #183d31;
+    background: #f28c28;
+    color: #142b45;
     text-decoration: none;
     border-radius: 5px;
     font-weight: 600;
@@ -99,7 +99,7 @@
 
 .work-hero-btn:hover {
     background: white;
-    color: #183d31;
+    color: #142b45;
 }
 
 .work-hero-link {
@@ -113,7 +113,7 @@
 }
 
 .work-hero-link:hover {
-    color: #a8c8b2;
+    color: #f28c28;
 }
 
 .work-hero-bottom {
@@ -121,7 +121,7 @@
     gap: 70px;
     margin-top: 100px;
     padding-top: 25px;
-    border-top: 1px solid rgba(255,255,255,0.2);
+    border-top: 1px solid #fff;
 }
 
 .work-hero-bottom-item {
@@ -132,7 +132,7 @@
 
 .work-hero-bottom-item span {
     font-size: 13px;
-    color: #a8c8b2;
+    color: #fff;
     font-weight: 700;
 }
 
@@ -159,8 +159,8 @@
     .work-hero-overlay {
         background: linear-gradient(
             90deg,
-            rgba(12, 35, 26, 0.92),
-            rgba(12, 35, 26, 0.65)
+            rgba(20, 43, 69, 0.92),
+            rgba(20, 43, 69, 0.65)
         );
     }
 
@@ -213,6 +213,8 @@
         margin-top: 50px;
     }
 }
+
+
 /* =========================================
    SECTION 02: FEATURED PROJECT
 ========================================= */
@@ -234,22 +236,22 @@
     font-size: 12px;
     letter-spacing: 2px;
     font-weight: 700;
-    color: #43846b;
+    color: #142b45;
 }
 
 .featured-project-header h2 {
     font-size: clamp(32px, 4vw, 48px);
     font-weight: 700;
-    color: #183d31;
+    color: #142b45;
     margin-top: 15px;
 }
 
 .featured-project-header h2 span {
-    color: #6d9e82;
+    color: #f28c28;
 }
 
 .featured-project-index {
-    color: #8a9990;
+    color: #000;
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 1.5px;
@@ -276,7 +278,7 @@
     aspect-ratio: 16 / 10;
     object-fit: cover;
     display: block;
-    background: #183d31;
+    background: #142b45;
     border-radius: 8px;
 }
 
@@ -291,11 +293,11 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #74837a;
+    color: #000;
 }
 
 .featured-project-video-caption i {
-    color: #43846b;
+    color: #f28c28;
     margin-right: 6px;
 }
 
@@ -306,7 +308,7 @@
 }
 
 .featured-project-category {
-    color: #43846b;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -315,27 +317,27 @@
 .featured-project-details h3 {
     font-size: clamp(28px, 3vw, 38px);
     font-weight: 700;
-    color: #183d31;
+    color: #142b45;
     line-height: 1.3;
     margin: 20px 0;
 }
 
 .featured-project-details h3 span {
     display: block;
-    color: #6d9e82;
+    color: #f28c28;
 }
 
 .featured-project-description {
     font-size: 14px;
     line-height: 1.9;
-    color: #6c7b72;
+    color: #000;
     margin-bottom: 30px;
 }
 
 /* META */
 
 .featured-project-meta {
-    border-top: 1px solid #e0e7e2;
+    border-top: 1px solid #f3f5f7;
 }
 
 .featured-project-meta div {
@@ -343,18 +345,18 @@
     flex-direction: column;
     gap: 8px;
     padding: 18px 0;
-    border-bottom: 1px solid #e0e7e2;
+    border-bottom: 1px solid #f3f5f7;
 }
 
 .featured-project-meta span {
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #8a9990;
+    color: #000;
 }
 
 .featured-project-meta strong {
-    color: #183d31;
+    color: #142b45;
     font-size: 15px;
     font-weight: 600;
 }
@@ -368,7 +370,7 @@
 .featured-project-highlights h4 {
     font-size: 17px;
     font-weight: 600;
-    color: #183d31;
+    color: #142b45;
     margin-bottom: 20px;
 }
 
@@ -384,12 +386,12 @@
     gap: 12px;
     font-size: 13px;
     line-height: 1.8;
-    color: #6c7b72;
+    color: #000;
     margin-bottom: 12px;
 }
 
 .featured-project-highlights li i {
-    color: #43846b;
+    color: #f28c28;
     font-size: 17px;
     flex-shrink: 0;
 }
@@ -433,13 +435,15 @@
         font-size: 9px;
     }
 }
+
+
 /* =========================================
    SECTION 03: PROJECT PORTFOLIO
 ========================================= */
 
 .project-portfolio-section {
     padding: 100px 0;
-    background: #f4f7f4;
+    background: #f3f5f7;
 }
 
 .project-portfolio-header {
@@ -454,25 +458,25 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #43846b;
+    color: #142b45;
 }
 
 .project-portfolio-header h2 {
     font-size: clamp(32px, 4vw, 48px);
     font-weight: 700;
-    color: #183d31;
+    color: #142b45;
     margin-top: 15px;
 }
 
 .project-portfolio-header h2 span {
-    color: #6d9e82;
+    color: #f28c28;
 }
 
 .project-portfolio-header > p {
     max-width: 420px;
     font-size: 14px;
     line-height: 1.9;
-    color: #68776e;
+    color: #000;
     margin: 0;
 }
 
@@ -486,9 +490,9 @@
 }
 
 .project-filter-btn {
-    border: 1px solid #d8e2db;
+    border: 1px solid #f3f5f7;
     background: transparent;
-    color: #52655a;
+    color: #000;
     padding: 11px 18px;
     border-radius: 30px;
     font-size: 13px;
@@ -499,9 +503,9 @@
 
 .project-filter-btn:hover,
 .project-filter-btn.active {
-    background: #183d31;
+    background: #142b45;
     color: white;
-    border-color: #183d31;
+    border-color: #142b45;
 }
 
 /* GRID */
@@ -527,7 +531,7 @@
     position: relative;
     overflow: hidden;
     border-radius: 8px;
-    background: #183d31;
+    background: #142b45;
 }
 
 .portfolio-project-video video {
@@ -535,15 +539,15 @@
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    background: #183d31;
+    background: #142b45;
 }
 
 .portfolio-project-tag {
     position: absolute;
     top: 15px;
     left: 15px;
-    background: #a8c8b2;
-    color: #183d31;
+    background: #f28c28;
+    color: #142b45;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -569,23 +573,23 @@
     font-size: 10px;
     letter-spacing: 1.5px;
     font-weight: 700;
-    color: #8a9990;
+    color: #000;
 }
 
 .portfolio-project-top i {
-    color: #43846b;
+    color: #f28c28;
     font-size: 18px;
 }
 
 .portfolio-project-info h3 {
     font-size: 20px;
     font-weight: 600;
-    color: #183d31;
+    color: #142b45;
     margin-bottom: 10px;
 }
 
 .portfolio-project-info p {
-    color: #718078;
+    color: #000;
     font-size: 13px;
     line-height: 1.8;
     margin: 0;
@@ -600,11 +604,11 @@
     gap: 20px;
     margin-top: 50px;
     padding-top: 25px;
-    border-top: 1px solid #dce5de;
+    border-top: 1px solid #f3f5f7;
 }
 
 .project-portfolio-footer > span {
-    color: #43846b;
+    color: #f28c28;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -616,7 +620,7 @@
 }
 
 .project-portfolio-footer p {
-    color: #829087;
+    color: #000;
     font-size: 12px;
     margin: 0;
 }
@@ -671,13 +675,15 @@
         align-items: flex-start;
     }
 }
+
+
 /* =========================================
    SECTION 04: PROJECT SPOTLIGHT
 ========================================= */
 
 .project-spotlight-section {
     padding: 100px 0;
-    background: #f5f7f4;
+    background: #f3f5f7;
     overflow: hidden;
 }
 
@@ -691,7 +697,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #56866a;
+    color: #142b45;
     margin-bottom: 15px;
 }
 
@@ -699,20 +705,19 @@
     font-size: clamp(32px, 4vw, 52px);
     font-weight: 700;
     line-height: 1.15;
-    color: #173c2c;
+    color: #142b45;
     margin-bottom: 20px;
 }
 
 .project-spotlight-header h2 span {
-    color: #78a987;
+    color: #f28c28;
 }
 
 .project-spotlight-header p {
-    color: #68776d;
+    color: #000;
     line-height: 1.8;
     font-size: 16px;
 }
-
 
 /* LAYOUT */
 
@@ -724,13 +729,12 @@
     overflow: hidden;
 }
 
-
 /* VIDEO */
 
 .spotlight-video-wrap {
     position: relative;
     min-height: 550px;
-    background: #142c21;
+    background: #142b45;
 }
 
 .spotlight-video-wrap video {
@@ -756,7 +760,6 @@
     pointer-events: none;
 }
 
-
 /* STORY */
 
 .spotlight-story {
@@ -770,7 +773,7 @@
     font-size: 11px;
     letter-spacing: 1.5px;
     font-weight: 700;
-    color: #78a987;
+    color: #142b;
     margin-bottom: 15px;
 }
 
@@ -778,10 +781,9 @@
     font-size: 30px;
     line-height: 1.3;
     font-weight: 700;
-    color: #173c2c;
+    color: #142b45;
     margin-bottom: 35px;
 }
-
 
 /* STORY ITEMS */
 
@@ -789,54 +791,50 @@
     display: flex;
     gap: 18px;
     padding: 22px 0;
-    border-top: 1px solid #e6ece7;
+    border-top: 1px solid #f3f5f7;
 }
 
 .spotlight-number {
     font-size: 13px;
     font-weight: 700;
-    color: #78a987;
+    color: #000;
     min-width: 30px;
 }
 
 .spotlight-story-item h4 {
     font-size: 16px;
     font-weight: 700;
-    color: #173c2c;
+    color: #142b45;
     margin-bottom: 10px;
 }
 
 .spotlight-story-item p {
     font-size: 14px;
     line-height: 1.8;
-    color: #69776e;
+    color: #000;
     margin: 0;
 }
-
 
 /* FOOTER */
 
 .spotlight-story-footer {
     margin-top: auto;
     padding-top: 25px;
-    border-top: 1px solid #e6ece7;
+    border-top: 1px solid #f3f5f7;
 }
 
 .spotlight-story-footer span {
     font-size: 11px;
     letter-spacing: 1.5px;
     font-weight: 700;
-    color: #56866a;
+    color: #000;
 }
 
 .spotlight-story-footer i {
     margin-right: 8px;
 }
 
-
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* RESPONSIVE */
 
 @media (max-width: 991px) {
 
@@ -854,7 +852,6 @@
     }
 
 }
-
 
 @media (max-width: 576px) {
 
@@ -897,12 +894,14 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 05: OUR WORK IN NUMBERS
 ========================================= */
 
 .work-stats-section {
-    background: #153c2c;
+    background: #142b45;
     padding: 85px 0;
     overflow: hidden;
 }
@@ -912,7 +911,7 @@
 }
 
 .work-stats-label {
-    color: #9dc6a9;
+    color: #fff;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -928,9 +927,8 @@
 }
 
 .work-stats-header h2 span {
-    color: #9dc6a9;
+    color: #f28c28;
 }
-
 
 /* GRID */
 
@@ -941,7 +939,6 @@
     border-radius: 18px;
     overflow: hidden;
 }
-
 
 /* CARD */
 
@@ -969,13 +966,13 @@
 
 .work-stat-top > span {
     font-size: 11px;
-    color: rgba(255,255,255,0.45);
+    color: #fff;
     letter-spacing: 1px;
 }
 
 .work-stat-top i {
     font-size: 22px;
-    color: #9dc6a9;
+    color: #f28c28;
 }
 
 .work-stat-card h3 {
@@ -994,14 +991,11 @@
 .work-stat-line {
     width: 35px;
     height: 3px;
-    background: #9dc6a9;
+    background: #f28c28;
     margin-top: 25px;
 }
 
-
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* RESPONSIVE */
 
 @media (max-width: 991px) {
 
@@ -1019,7 +1013,6 @@
     }
 
 }
-
 
 @media (max-width: 576px) {
 
@@ -1049,13 +1042,15 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 06: PROJECT EXECUTION
 ========================================= */
 
 .project-execution-section {
     padding: 90px 0;
-    background: #ffffff;
+    background: #f3f5f7;
     overflow: hidden;
 }
 
@@ -1065,7 +1060,7 @@
 }
 
 .execution-label {
-    color: #56866a;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -1077,20 +1072,19 @@
     font-size: clamp(32px, 4vw, 50px);
     font-weight: 700;
     line-height: 1.2;
-    color: #173c2c;
+    color: #142b45;
     margin-bottom: 18px;
 }
 
 .execution-header h2 span {
-    color: #78a987;
+    color: #f28c28;
 }
 
 .execution-header p {
-    color: #68776d;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
 }
-
 
 /* TIMELINE */
 
@@ -1099,7 +1093,6 @@
     grid-template-columns: repeat(5, 1fr);
     position: relative;
 }
-
 
 /* CONNECTING LINE */
 
@@ -1110,9 +1103,8 @@
     left: 8%;
     right: 8%;
     height: 1px;
-    background: #dce7df;
+    background: #f28c28;
 }
-
 
 /* STEP */
 
@@ -1133,24 +1125,24 @@
 .execution-step-top > span {
     font-size: 12px;
     font-weight: 700;
-    color: #8c9d91;
+    color: #000;
 }
 
 .execution-icon {
     width: 55px;
     height: 55px;
     border-radius: 50%;
-    background: #edf4ef;
-    border: 1px solid #dce7df;
+    background: #f3f5f7;
+    border: 1px solid #f3f5f7;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #3c7555;
+    color: #f28c28;
     font-size: 20px;
 }
 
 .execution-step h3 {
-    color: #173c2c;
+    color: #142b45;
     font-size: 19px;
     font-weight: 700;
     margin-bottom: 14px;
@@ -1159,14 +1151,11 @@
 .execution-step p {
     font-size: 14px;
     line-height: 1.8;
-    color: #68776d;
+    color: #000;
     margin: 0;
 }
 
-
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* RESPONSIVE */
 
 @media (max-width: 991px) {
 
@@ -1185,7 +1174,6 @@
 
 }
 
-
 @media (max-width: 576px) {
 
     .project-execution-section {
@@ -1203,7 +1191,7 @@
 
     .execution-step {
         padding: 20px;
-        border: 1px solid #e6ece7;
+        border: 1px solid #f3f5f7;
         border-radius: 14px;
     }
 
@@ -1220,18 +1208,20 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 07: PROJECT CTA
 ========================================= */
 
 .work-cta-section {
     padding: 85px 0;
-    background: #f3f6f3;
+    background: #f3f5f7;
     overflow: hidden;
 }
 
 .work-cta-box {
-    background: #173c2c;
+    background: #142b45;
     border-radius: 24px;
     padding: 65px;
     display: grid;
@@ -1241,7 +1231,6 @@
     position: relative;
 }
 
-
 /* CONTENT */
 
 .work-cta-content {
@@ -1250,7 +1239,7 @@
 }
 
 .work-cta-label {
-    color: #9dc6a9;
+    color: #fff;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -1267,7 +1256,7 @@
 }
 
 .work-cta-content h2 span {
-    color: #9dc6a9;
+    color: #f28c28;
 }
 
 .work-cta-content p {
@@ -1278,7 +1267,6 @@
     margin-bottom: 30px;
 }
 
-
 /* BUTTON */
 
 .work-cta-btn {
@@ -1286,8 +1274,8 @@
     align-items: center;
     gap: 12px;
     padding: 15px 24px;
-    background: #a4c9ae;
-    color: #173c2c;
+    background: #f28c28;
+    color: #142b45;
     text-decoration: none;
     font-size: 14px;
     font-weight: 700;
@@ -1297,13 +1285,12 @@
 
 .work-cta-btn:hover {
     background: #ffffff;
-    color: #173c2c;
+    color: #142b45;
 }
 
 .work-cta-btn i {
     font-size: 17px;
 }
-
 
 /* VISUAL */
 
@@ -1322,12 +1309,12 @@
 .work-cta-icon {
     width: 80px;
     height: 80px;
-    border: 1px solid rgba(157,198,169,0.5);
+    border: 1px solid rgba(242,140,40,0.5);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #9dc6a9;
+    color: #f28c28;
     font-size: 30px;
     margin-bottom: 20px;
 }
@@ -1335,7 +1322,7 @@
 .work-cta-visual > span {
     font-size: 11px;
     letter-spacing: 3px;
-    color: #9dc6a9;
+    color: #fff;
     font-weight: 700;
 }
 
@@ -1347,7 +1334,6 @@
     margin-top: 15px;
     margin-bottom: 0;
 }
-
 
 /* DECORATIVE CIRCLE */
 
@@ -1363,10 +1349,7 @@
     pointer-events: none;
 }
 
-
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* RESPONSIVE */
 
 @media (max-width: 991px) {
 
@@ -1383,7 +1366,6 @@
     }
 
 }
-
 
 @media (max-width: 576px) {
 

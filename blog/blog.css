@@ -16,7 +16,7 @@
 }
 
 .blog-main-label {
-    color: #56866a;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -27,13 +27,13 @@
 .blog-main-header h1 {
     font-size: clamp(35px, 4vw, 50px);
     font-weight: 700;
-    color: #173c2c;
+    color: #142b45;
     margin-bottom: 15px;
 }
 
 .blog-main-header p {
     max-width: 650px;
-    color: #68776d;
+    color: #000000;
     font-size: 15px;
     line-height: 1.8;
     margin: 0;
@@ -50,9 +50,9 @@
 }
 
 .blog-topic-btn {
-    border: 1px solid #dce5de;
-    background: #ffffff;
-    color: #52665a;
+    border: 1px solid #f3f5f7;
+    background: #f3f5f7;
+    color: #142b45;
     padding: 10px 18px;
     border-radius: 30px;
     font-size: 13px;
@@ -63,9 +63,9 @@
 
 .blog-topic-btn:hover,
 .blog-topic-btn.active {
-    background: #173c2c;
+    background: #142b45;
     color: #ffffff;
-    border-color: #173c2c;
+    border-color: #142b45;
 }
 
 
@@ -82,7 +82,7 @@
 
 .blog-main-card {
     min-width: 0;
-    border: 1px solid #e8ede9;
+    border: 1px solid #f3f5f7;
     border-radius: 14px;
     overflow: hidden;
     background: #ffffff;
@@ -91,7 +91,7 @@
 
 .blog-main-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 30px rgba(23, 60, 44, 0.08);
+    box-shadow: 0 12px 30px rgba(20, 43, 69, 0.08);
 }
 
 .blog-main-card img {
@@ -106,7 +106,7 @@
 }
 
 .blog-card-topic {
-    color: #56866a;
+    color: #142b45;
     font-size: 10px;
     letter-spacing: 1.5px;
     font-weight: 700;
@@ -116,20 +116,20 @@
     font-size: 20px;
     line-height: 1.5;
     font-weight: 700;
-    color: #173c2c;
+    color: #142b45;
     margin: 14px 0;
 }
 
 .blog-main-card-content p {
     font-size: 14px;
     line-height: 1.8;
-    color: #68776d;
+    color: #000000;
     margin-bottom: 20px;
 }
 
 .blog-read-link {
     text-decoration: none;
-    color: #173c2c;
+    color: #f28c28;
     font-size: 13px;
     font-weight: 700;
     display: inline-flex;
@@ -138,7 +138,7 @@
 }
 
 .blog-read-link:hover {
-    color: #56866a;
+    color: #f28c28;
 }
 
 
@@ -195,6 +195,8 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 02: DYNAMIC BLOG ARTICLE VIEW
 ========================================= */
@@ -210,7 +212,7 @@
     gap: 10px;
     background: none;
     border: none;
-    color: #56866a;
+    color: #f28c28;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
@@ -218,7 +220,7 @@
 }
 
 .blog-back-btn:hover {
-    color: #173c2c;
+    color: #142b45;
 }
 
 .blog-article-content {
@@ -231,7 +233,7 @@
 }
 
 .blog-article-category {
-    color: #56866a;
+    color: #f28c28;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -239,14 +241,14 @@
 
 .blog-article-header h1 {
     font-size: clamp(32px, 5vw, 52px);
-    color: #173c2c;
+    color: #142b45;
     line-height: 1.25;
     font-weight: 700;
     margin: 20px 0;
 }
 
 .blog-article-meta {
-    color: #78877d;
+    color: #142b45;
     font-size: 14px;
 }
 
@@ -264,24 +266,25 @@
 }
 
 .blog-article-body {
-    color: #4e6155;
+    color: #000000;
     font-size: 16px;
     line-height: 1.9;
 }
 
 .blog-article-body h2 {
-    color: #173c2c;
+    color: #142b45;
     font-size: 28px;
     margin: 35px 0 15px;
 }
 
 .blog-article-body h3 {
-    color: #173c2c;
+    color: #142b45;
     font-size: 22px;
     margin: 25px 0 12px;
 }
 
 .blog-article-body p {
+    color: #000000;
     margin-bottom: 20px;
 }
 
@@ -325,13 +328,15 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 03: BLOG CTA
 ========================================= */
 
 .blog-cta-section {
     padding: 55px 0;
-    background: #173c2c;
+    background: #142b45;
 }
 
 .blog-cta-content {
@@ -343,7 +348,7 @@
 
 .blog-cta-label {
     display: block;
-    color: #9dc6a9;
+    color: #fff;
     font-size: 11px;
     letter-spacing: 2px;
     font-weight: 700;
@@ -358,7 +363,7 @@
 }
 
 .blog-cta-content p {
-    color: rgba(255,255,255,0.7);
+    color: rgba(255, 255, 255, 0.7);
     font-size: 14px;
     line-height: 1.8;
     max-width: 650px;
@@ -371,8 +376,8 @@
     align-items: center;
     gap: 12px;
     padding: 15px 22px;
-    background: #a4c9ae;
-    color: #173c2c;
+    background: #f28c28;
+    color: #142b45;
     text-decoration: none;
     border-radius: 8px;
     font-size: 14px;
@@ -381,8 +386,8 @@
 }
 
 .blog-cta-btn:hover {
-    background: #ffffff;
-    color: #173c2c;
+    background: #f3f5f7;
+    color: #142b45;
 }
 
 

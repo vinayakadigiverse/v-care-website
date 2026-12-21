@@ -1,21 +1,19 @@
-
 /* =========================================
    SECTION 01: POLLUTION HERO
 ========================================= */
 
 .pollution-hero-section {
-    background: #f4f7f3;
+    background: #F2F5F8;
     padding: 100px 0 70px;
     overflow: hidden;
 }
 
 .pollution-hero-wrapper {
-    background: #183c2c;
+    background: #142B45;
     border-radius: 22px;
     padding: 40px 45px 0;
     overflow: hidden;
 }
-
 
 /* TOP */
 
@@ -33,15 +31,14 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #a8cfb4;
+    color: #fff;
 }
 
 .pollution-hero-index {
     font-size: 10px;
     letter-spacing: 1.5px;
-    color: #9db9a6;
+    color: #fff;
 }
-
 
 /* CONTENT */
 
@@ -53,7 +50,6 @@
     padding: 65px 0;
 }
 
-
 /* LEFT */
 
 .pollution-hero-left h1 {
@@ -61,20 +57,20 @@
     line-height: 1.12;
     font-weight: 700;
     letter-spacing: -2px;
-    color: #ffffff;
+    color: #FFFFFF;
     margin-bottom: 25px;
 }
 
 .pollution-hero-left h1 span {
     display: block;
-    color: #a9cfb5;
+    color: #F28C28;
 }
 
 .pollution-hero-left p {
     max-width: 600px;
     font-size: 16px;
     line-height: 1.9;
-    color: #c4d5c9;
+    color: #fff;
     margin-bottom: 35px;
 }
 
@@ -89,8 +85,8 @@
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background: #b5d4bd;
-    color: #183c2c;
+    background: #F28C28;
+    color: #142B45;
     padding: 15px 22px;
     border-radius: 6px;
     text-decoration: none;
@@ -100,24 +96,23 @@
 }
 
 .pollution-hero-btn:hover {
-    background: #ffffff;
-    color: #183c2c;
+    background: #f3f5f7;
+    color: #142b45;
 }
 
 .pollution-hero-link {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 14px;
     font-weight: 500;
     text-decoration: none;
 }
 
 .pollution-hero-link:hover {
-    color: #b5d4bd;
+    color: #F28C28;
 }
-
 
 /* RIGHT VISUAL */
 
@@ -151,7 +146,7 @@
     z-index: 2;
     width: 100%;
     max-width: 370px;
-    background: #f5f8f4;
+    background: #F2F5F8;
     padding: 30px;
     border-radius: 16px;
     box-shadow: 0 25px 60px rgba(0,0,0,0.2);
@@ -168,24 +163,24 @@
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #63816d;
+    color: #142b45;
 }
 
 .pollution-visual-card-top i {
     font-size: 22px;
-    color: #48765a;
+    color: #f28c28;
 }
 
 .pollution-visual-icon {
     width: 65px;
     height: 65px;
-    background: #e1ece3;
+    background: #f3f5f7;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 12px;
     font-size: 28px;
-    color: #376449;
+    color: #f28c28;
     margin: 30px 0;
 }
 
@@ -193,28 +188,27 @@
     font-size: 27px;
     font-weight: 700;
     line-height: 1.3;
-    color: #183c2c;
+    color: #142B45;
     margin-bottom: 15px;
 }
 
 .pollution-visual-card h3 span {
     display: block;
-    color: #56836a;
+    color: #f28c28;
 }
 
 .pollution-visual-card p {
     font-size: 13px;
     line-height: 1.8;
-    color: #6c786f;
+    color: #000;
     margin: 0;
 }
 
 .pollution-visual-divider {
     height: 1px;
-    background: #dce5dc;
+    background: #f28c28;
     margin: 25px 0;
 }
-
 
 /* APPROVAL LIST */
 
@@ -230,17 +224,16 @@
     gap: 12px;
     font-size: 13px;
     font-weight: 500;
-    color: #345440;
+    color: #142B45;
 }
 
 .pollution-dot {
     width: 8px;
     height: 8px;
-    background: #619477;
+    background: #F28C28;
     border-radius: 50%;
     flex-shrink: 0;
 }
-
 
 /* VISUAL TAG */
 
@@ -249,8 +242,8 @@
     bottom: 0;
     right: 0;
     transform: translate(10px, 25px);
-    background: #b5d4bd;
-    color: #183c2c;
+    background: #F28C28;
+    color: #142B45;
     padding: 13px 18px;
     display: flex;
     align-items: center;
@@ -261,7 +254,6 @@
     letter-spacing: 1px;
     z-index: 3;
 }
-
 
 /* BOTTOM STRIP */
 
@@ -276,7 +268,7 @@
     align-items: center;
     gap: 15px;
     padding: 25px 15px;
-    color: #dce9df;
+    color: #DCE3EA;
     font-size: 13px;
     font-weight: 500;
 }
@@ -286,15 +278,12 @@
 }
 
 .pollution-bottom-number {
-    color: #a8cfb4;
+    color: #F28C28;
     font-size: 12px;
     font-weight: 700;
 }
 
-
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* RESPONSIVE */
 
 @media (max-width: 991px) {
 
@@ -320,7 +309,6 @@
     }
 
 }
-
 
 @media (max-width: 767px) {
 
@@ -406,15 +394,15 @@
 
 }
 
+
 /* =========================================
    SECTION 02: UNDERSTANDING CONSENTS
 ========================================= */
 
 .pollution-understanding-section {
     padding: 100px 0;
-    background: #ffffff;
+    background: #FFFFFF;
 }
-
 
 /* HEADER */
 
@@ -428,7 +416,7 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #54896b;
+    color: #142b45;
     margin-bottom: 18px;
 }
 
@@ -436,28 +424,27 @@
     font-size: clamp(34px, 4vw, 48px);
     line-height: 1.25;
     font-weight: 700;
-    color: #183c2c;
+    color: #142B45;
     margin-bottom: 20px;
 }
 
 .pollution-understanding-header h2 span {
     display: block;
-    color: #54896b;
+    color: #f28c28;
 }
 
 .pollution-understanding-header p {
     font-size: 15px;
     line-height: 1.8;
-    color: #68766d;
+    color: #000;
     max-width: 700px;
     margin: 0;
 }
 
-
 /* CONSENT ROW */
 
 .pollution-consent-list {
-    border-top: 1px solid #e4ebe4;
+    border-top: 1px solid #142b45;
 }
 
 .pollution-consent-row {
@@ -466,21 +453,20 @@
     gap: 35px;
     align-items: center;
     padding: 38px 25px;
-    border-bottom: 1px solid #e4ebe4;
+    border-bottom: 1px solid #f3f5f7;
     transition: 0.3s ease;
 }
 
 .pollution-consent-row:hover {
-    background: #f7faf7;
+    background: #dee5eb;
 }
-
 
 /* CODE */
 
 .pollution-consent-code span {
     display: block;
     font-size: 11px;
-    color: #779583;
+    color: #142B45;
     font-weight: 600;
     margin-bottom: 10px;
 }
@@ -488,7 +474,7 @@
 .pollution-consent-code h3 {
     font-size: 40px;
     font-weight: 700;
-    color: #183c2c;
+    color: #142B45;
     margin-bottom: 8px;
 }
 
@@ -497,32 +483,30 @@
     font-size: 10px;
     letter-spacing: 1.2px;
     font-weight: 700;
-    color: #54896b;
+    color: #142b45;
 }
-
 
 /* DESCRIPTION */
 
 .pollution-consent-description h4 {
     font-size: 18px;
     font-weight: 700;
-    color: #234333;
+    color: #142B45;
     margin-bottom: 12px;
 }
 
 .pollution-consent-description p {
     font-size: 14px;
     line-height: 1.8;
-    color: #68766d;
+    color: #000;
     margin: 0;
 }
-
 
 /* PURPOSE */
 
 .pollution-consent-purpose {
     padding-left: 25px;
-    border-left: 2px solid #dce8de;
+    border-left: 2px solid #f28c28;
 }
 
 .pollution-consent-purpose span {
@@ -530,17 +514,16 @@
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #54896b;
+    color: #142b45;
     margin-bottom: 12px;
 }
 
 .pollution-consent-purpose p {
     font-size: 13px;
     line-height: 1.8;
-    color: #52665a;
+    color: #000;
     margin: 0;
 }
-
 
 /* NOTE */
 
@@ -549,13 +532,13 @@
     align-items: flex-start;
     gap: 14px;
     padding: 22px;
-    background: #f3f7f3;
+    background: #142b45;
     border-radius: 10px;
     margin-top: 30px;
 }
 
 .pollution-consent-note i {
-    color: #54896b;
+    color: #f28c28;
     font-size: 18px;
     margin-top: 2px;
     flex-shrink: 0;
@@ -564,10 +547,9 @@
 .pollution-consent-note p {
     font-size: 13px;
     line-height: 1.8;
-    color: #52665a;
+    color: #fff;
     margin: 0;
 }
-
 
 /* RESPONSIVE */
 
@@ -622,13 +604,15 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 03: VIDEO
 ========================================= */
 
 .pollution-video-section {
     padding: 90px 0;
-    background: #183c2c;
+    background: #142B45;
     overflow: hidden;
 }
 
@@ -639,12 +623,11 @@
     align-items: center;
 }
 
-
 /* CONTENT */
 
 .pollution-video-label {
     display: inline-block;
-    color: #a8cfb4;
+    color: #fff;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -655,22 +638,21 @@
     font-size: clamp(36px, 4vw, 50px);
     font-weight: 700;
     line-height: 1.25;
-    color: #ffffff;
+    color: #FFFFFF;
     margin-bottom: 22px;
 }
 
 .pollution-video-content h2 span {
     display: block;
-    color: #a8cfb4;
+    color: #F28C28;
 }
 
 .pollution-video-content > p {
     font-size: 15px;
     line-height: 1.9;
-    color: #c5d7cb;
+    color: #fff;
     margin-bottom: 30px;
 }
-
 
 /* POINTS */
 
@@ -684,7 +666,7 @@
     display: flex;
     align-items: center;
     gap: 15px;
-    color: #e1ece4;
+    color: #E1EAF1;
     font-size: 14px;
 }
 
@@ -694,14 +676,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255,255,255,0.08);
+    background: #f3f5f7;
     border: 1px solid rgba(255,255,255,0.12);
     border-radius: 8px;
-    color: #a8cfb4;
+    color: #F28C28;
     font-size: 18px;
     flex-shrink: 0;
 }
-
 
 /* VIDEO */
 
@@ -709,7 +690,7 @@
     position: relative;
     border-radius: 15px;
     overflow: hidden;
-    background: #102a20;
+    background: #0E2033;
     border: 1px solid rgba(255,255,255,0.15);
 }
 
@@ -725,8 +706,8 @@
     align-items: center;
     gap: 12px;
     padding: 18px 22px;
-    background: #214936;
-    color: #b5d4bd;
+    background: #f3f5f7;
+    color: #000;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -734,8 +715,8 @@
 
 .pollution-video-caption i {
     font-size: 20px;
+    color: #f28c28;
 }
-
 
 /* RESPONSIVE */
 
@@ -772,13 +753,15 @@
     }
 
 }
+
+
 /* =========================================
    SECTION 04: TYPES OF POLLUTION CONSENTS
 ========================================= */
 
 .pollution-types-section {
     padding: 100px 0;
-    background: #f5f7f5;
+    background: #F2F5F8;
 }
 
 .pollution-types-header {
@@ -790,7 +773,7 @@
 }
 
 .pollution-types-label {
-    color: #43846b;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -799,31 +782,31 @@
 .pollution-types-header h2 {
     font-size: clamp(30px, 4vw, 48px);
     font-weight: 700;
-    color: #183d31;
+    color: #142B45;
     margin-top: 15px;
     max-width: 600px;
 }
 
 .pollution-types-header h2 span {
-    color: #6d9e82;
+    color: #F28C28;
 }
 
 .pollution-types-header > p {
     max-width: 400px;
-    color: #64736b;
+    color: #000;
     line-height: 1.8;
     margin: 0;
 }
 
 .pollution-types-table {
-    border-top: 1px solid #d9e1dc;
+    border-top: 1px solid #142B45;
 }
 
 .pollution-types-table-head {
     display: grid;
     grid-template-columns: 1.1fr 1fr 1fr;
     padding: 20px 25px;
-    color: #708079;
+    color: #142b45;
     font-size: 11px;
     letter-spacing: 1.5px;
     font-weight: 700;
@@ -835,12 +818,12 @@
     gap: 25px;
     align-items: center;
     padding: 30px 25px;
-    border-top: 1px solid #d9e1dc;
+    border-top: 1px solid #142b45;
     transition: background 0.3s ease;
 }
 
 .pollution-type-row:hover {
-    background: #eaf0eb;
+    background: #E7EEF4;
 }
 
 .pollution-type-name {
@@ -851,13 +834,13 @@
 
 .pollution-type-number {
     font-size: 13px;
-    color: #6d9e82;
+    color: #000;
     font-weight: 700;
 }
 
 .pollution-type-name h3 {
     font-size: 19px;
-    color: #183d31;
+    color: #142B45;
     font-weight: 600;
     margin: 0 0 6px;
 }
@@ -865,14 +848,14 @@
 .pollution-type-name small {
     font-size: 10px;
     letter-spacing: 1.5px;
-    color: #8b9991;
+    color: #000;
 }
 
 .pollution-type-info p,
 .pollution-type-support p {
     font-size: 14px;
     line-height: 1.8;
-    color: #65736b;
+    color: #000;
     margin: 0;
 }
 
@@ -882,12 +865,12 @@
     align-items: flex-start;
     padding: 20px 25px;
     margin-top: 25px;
-    background: #e8eee9;
+    background: #142b45;
     border-radius: 8px;
 }
 
 .pollution-types-note i {
-    color: #43846b;
+    color: #f28c28;
     font-size: 18px;
 }
 
@@ -895,7 +878,7 @@
     margin: 0;
     font-size: 13px;
     line-height: 1.7;
-    color: #53645a;
+    color: #fff;
 }
 
 /* RESPONSIVE */
@@ -919,6 +902,7 @@
     .pollution-type-support {
         grid-column: 2;
     }
+
 }
 
 @media (max-width: 576px) {
@@ -951,7 +935,7 @@
     .pollution-type-support {
         grid-column: auto;
         padding-top: 15px;
-        border-top: 1px dashed #d0dbd3;
+        border-top: 1px dashed #DCE3EA;
     }
 
     .pollution-type-name h3 {
@@ -961,14 +945,17 @@
     .pollution-types-note {
         padding: 18px;
     }
+
 }
+
+
 /* =========================================
    SECTION 05: OUR CONSENT SERVICES
 ========================================= */
 
 .pollution-service-list-section {
     padding: 100px 0;
-    background: #ffffff;
+    background: #FFFFFF;
 }
 
 .pollution-service-list-header {
@@ -980,28 +967,28 @@
     font-size: 12px;
     letter-spacing: 2px;
     font-weight: 700;
-    color: #43846b;
+    color: #142b45;
 }
 
 .pollution-service-list-header h2 {
     font-size: clamp(30px, 4vw, 48px);
     font-weight: 700;
-    color: #183d31;
+    color: #142B45;
     margin: 18px 0;
 }
 
 .pollution-service-list-header h2 span {
-    color: #6d9e82;
+    color: #F28C28;
 }
 
 .pollution-service-list-header p {
     font-size: 15px;
     line-height: 1.9;
-    color: #68776e;
+    color: #000;
 }
 
 .pollution-service-list {
-    border-top: 1px solid #e0e7e2;
+    border-top: 1px solid #142B45;
 }
 
 .pollution-service-list-item {
@@ -1010,36 +997,36 @@
     gap: 25px;
     align-items: center;
     padding: 30px 15px;
-    border-bottom: 1px solid #e0e7e2;
+    border-bottom: 1px solid #142b45;
     transition: 0.3s ease;
 }
 
 .pollution-service-list-item:hover {
-    background: #f5f8f5;
+    background: #F2F5F8;
     padding-left: 25px;
 }
 
 .pollution-service-list-icon {
     width: 60px;
     height: 60px;
-    background: #edf3ee;
+    background: #f3f5f7;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #43846b;
+    color: #f28c28;
     font-size: 24px;
 }
 
 .pollution-service-list-content h3 {
     font-size: 20px;
     font-weight: 600;
-    color: #183d31;
+    color: #142B45;
     margin-bottom: 10px;
 }
 
 .pollution-service-list-content p {
-    color: #718078;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     max-width: 700px;
@@ -1048,7 +1035,7 @@
 
 .pollution-service-list-no {
     font-size: 13px;
-    color: #9aaba0;
+    color: #000;
     font-weight: 700;
     text-align: right;
 }
@@ -1088,15 +1075,18 @@
     .pollution-service-list-content p {
         font-size: 13px;
     }
+
 }
+
+
 /* =========================================
    SECTION 06: APPROVAL PROCESS
 ========================================= */
 
 .pollution-process-section {
     padding: 100px 0;
-    background: #183d31;
-    color: #ffffff;
+    background: #142B45;
+    color: #FFFFFF;
 }
 
 .pollution-process-layout {
@@ -1114,7 +1104,7 @@
 .pollution-process-label {
     font-size: 12px;
     letter-spacing: 2px;
-    color: #a4c5ad;
+    color: #fff;
     font-weight: 700;
 }
 
@@ -1125,11 +1115,11 @@
 }
 
 .pollution-process-intro h2 span {
-    color: #a4c5ad;
+    color: #F28C28;
 }
 
 .pollution-process-intro p {
-    color: #c2d0c6;
+    color: #C5D3DF;
     line-height: 1.9;
     font-size: 15px;
     margin-bottom: 30px;
@@ -1141,16 +1131,16 @@
     gap: 12px;
     text-decoration: none;
     padding: 15px 22px;
-    background: #a4c5ad;
-    color: #183d31;
+    background: #F28C28;
+    color: #142B45;
     font-weight: 600;
     border-radius: 6px;
     transition: 0.3s ease;
 }
 
 .pollution-process-btn:hover {
-    background: #ffffff;
-    color: #183d31;
+    background: #FFFFFF;
+    color: #142B45;
 }
 
 .pollution-process-timeline {
@@ -1187,10 +1177,10 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #a4c5ad;
+    border: 1px solid #F28C28;
     border-radius: 50%;
-    background: #183d31;
-    color: #a4c5ad;
+    background: #142B45;
+    color: #F28C28;
     font-size: 13px;
     font-weight: 700;
 }
@@ -1202,7 +1192,7 @@
 }
 
 .pollution-process-step p {
-    color: #c2d0c6;
+    color: #fff;
     line-height: 1.8;
     font-size: 14px;
     margin: 0;
@@ -1220,6 +1210,7 @@
     .pollution-process-intro {
         position: static;
     }
+
 }
 
 @media (max-width: 576px) {
@@ -1250,14 +1241,17 @@
     .pollution-process-step p {
         font-size: 13px;
     }
+
 }
+
+
 /* =========================================
    SECTION 07: REQUIRED DOCUMENTS
 ========================================= */
 
 .pollution-documents-section {
     padding: 100px 0;
-    background: #f4f7f4;
+    background: #F2F5F8;
 }
 
 .pollution-documents-header {
@@ -1266,7 +1260,7 @@
 }
 
 .pollution-documents-header > span {
-    color: #43846b;
+    color: #142b45;
     font-size: 12px;
     letter-spacing: 2px;
     font-weight: 700;
@@ -1275,16 +1269,16 @@
 .pollution-documents-header h2 {
     font-size: clamp(30px, 4vw, 46px);
     font-weight: 700;
-    color: #183d31;
+    color: #142B45;
     margin: 18px 0;
 }
 
 .pollution-documents-header h2 span {
-    color: #6d9e82;
+    color: #F28C28;
 }
 
 .pollution-documents-header p {
-    color: #68776e;
+    color: #000;
     line-height: 1.8;
 }
 
@@ -1304,18 +1298,18 @@
     display: flex;
     gap: 18px;
     padding: 23px 0;
-    border-bottom: 1px solid #dce5de;
+    border-bottom: 1px solid #142b45;
 }
 
 .pollution-document-item > i {
-    color: #43846b;
+    color: #f28c28;
     font-size: 21px;
     flex-shrink: 0;
 }
 
 .pollution-document-item h4 {
     font-size: 17px;
-    color: #183d31;
+    color: #142B45;
     font-weight: 600;
     margin: 0 0 8px;
 }
@@ -1323,15 +1317,15 @@
 .pollution-document-item p {
     font-size: 13px;
     line-height: 1.8;
-    color: #75837a;
+    color: #000;
     margin: 0;
 }
 
 .pollution-documents-visual {
-    background: #183d31;
+    background: #142B45;
     padding: 35px;
     border-radius: 12px;
-    color: white;
+    color: #FFFFFF;
 }
 
 .pollution-documents-visual-top {
@@ -1345,13 +1339,13 @@
 .pollution-documents-visual-top span {
     letter-spacing: 2px;
     font-size: 11px;
-    color: #a4c5ad;
+    color: #fff;
     font-weight: 700;
 }
 
 .pollution-documents-visual-top i {
     font-size: 28px;
-    color: #a4c5ad;
+    color: #F28C28;
 }
 
 .pollution-documents-visual-main {
@@ -1370,7 +1364,7 @@
 
 .pollution-documents-file > i {
     font-size: 26px;
-    color: #a4c5ad;
+    color: #F28C28;
 }
 
 .pollution-documents-file strong {
@@ -1380,7 +1374,7 @@
 }
 
 .pollution-documents-file small {
-    color: #c2d0c6;
+    color: #f3f5f7;
     font-size: 12px;
 }
 
@@ -1388,18 +1382,18 @@
     display: flex;
     gap: 12px;
     padding: 20px;
-    background: rgba(164,197,173,0.1);
+    background: rgba(242,140,40,0.1);
     border-radius: 8px;
 }
 
 .pollution-documents-visual-bottom i {
-    color: #a4c5ad;
+    color: #F28C28;
     font-size: 18px;
     flex-shrink: 0;
 }
 
 .pollution-documents-visual-bottom p {
-    color: #c2d0c6;
+    color: #fff;
     font-size: 13px;
     line-height: 1.8;
     margin: 0;
@@ -1413,6 +1407,7 @@
         grid-template-columns: 1fr;
         gap: 35px;
     }
+
 }
 
 @media (max-width: 576px) {
@@ -1432,14 +1427,17 @@
     .pollution-document-item h4 {
         font-size: 15px;
     }
+
 }
+
+
 /* =========================================
    SECTION 08: APPLICATION CHALLENGES
 ========================================= */
 
 .pollution-challenges-section {
     padding: 100px 0;
-    background: #ffffff;
+    background: #FFFFFF;
 }
 
 .pollution-challenges-heading {
@@ -1450,18 +1448,18 @@
     font-size: 12px;
     letter-spacing: 2px;
     font-weight: 700;
-    color: #43846b;
+    color: #142b45;
 }
 
 .pollution-challenges-heading h2 {
     font-size: clamp(30px, 4vw, 46px);
     font-weight: 700;
-    color: #183d31;
+    color: #142B45;
     margin-top: 18px;
 }
 
 .pollution-challenges-heading h2 span {
-    color: #6d9e82;
+    color: #F28C28;
 }
 
 .pollution-challenges-grid {
@@ -1472,38 +1470,38 @@
 }
 
 .pollution-challenges-problems {
-    border-top: 1px solid #e0e7e2;
+    border-top: 1px solid #142b45;
 }
 
 .pollution-challenge-item {
     display: flex;
     gap: 25px;
     padding: 28px 10px;
-    border-bottom: 1px solid #e0e7e2;
+    border-bottom: 1px solid #142b45;
 }
 
 .pollution-challenge-item > span {
     font-size: 13px;
     font-weight: 700;
-    color: #6d9e82;
+    color: #F28C28;
 }
 
 .pollution-challenge-item h3 {
     font-size: 18px;
     font-weight: 600;
-    color: #183d31;
+    color: #142B45;
     margin-bottom: 10px;
 }
 
 .pollution-challenge-item p {
-    color: #718078;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
 }
 
 .pollution-challenges-solutions {
-    background: #f1f5f1;
+    background: #F2F5F8;
     padding: 40px;
     border-radius: 12px;
 }
@@ -1518,8 +1516,8 @@
 .pollution-challenges-solutions-title i {
     width: 48px;
     height: 48px;
-    background: #183d31;
-    color: #a4c5ad;
+    background: #142B45;
+    color: #F28C28;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1529,7 +1527,7 @@
 
 .pollution-challenges-solutions-title h3 {
     font-size: 22px;
-    color: #183d31;
+    color: #142B45;
     font-weight: 700;
     margin: 0;
 }
@@ -1539,17 +1537,17 @@
     align-items: flex-start;
     gap: 15px;
     padding: 18px 0;
-    border-bottom: 1px solid #dce5de;
+    border-bottom: 1px solid #000;
 }
 
 .pollution-challenge-solution i {
-    color: #43846b;
+    color: #F28C28;
     font-size: 18px;
 }
 
 .pollution-challenge-solution p {
     font-size: 14px;
-    color: #596a60;
+    color: #000;
     line-height: 1.8;
     margin: 0;
 }
@@ -1558,8 +1556,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #183d31;
-    color: white;
+    background: #f28c28;
+    color: #FFFFFF;
     padding: 17px 20px;
     margin-top: 30px;
     border-radius: 6px;
@@ -1569,8 +1567,8 @@
 }
 
 .pollution-challenges-contact:hover {
-    background: #43846b;
-    color: white;
+    background: #142b45;
+    color: #FFFFFF;
 }
 
 /* RESPONSIVE */
@@ -1581,6 +1579,7 @@
         grid-template-columns: 1fr;
         gap: 35px;
     }
+
 }
 
 @media (max-width: 576px) {
@@ -1614,14 +1613,17 @@
     .pollution-challenges-solutions-title h3 {
         font-size: 19px;
     }
+
 }
+
+
 /* =========================================
    SECTION 09: CONNECT WITH US
 ========================================= */
 
 .pollution-connect-section {
     padding: 80px 0;
-    background: #f4f7f4;
+    background: #F2F5F8;
 }
 
 .pollution-connect-box {
@@ -1630,7 +1632,7 @@
     justify-content: space-between;
     gap: 50px;
     padding: 65px;
-    background: #0c2114;
+    background: #142B45;
     border-radius: 14px;
     overflow: hidden;
 }
@@ -1640,14 +1642,14 @@
 }
 
 .pollution-connect-content > span {
-    color: #a4c5ad;
+    color: #fff;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .pollution-connect-content h2 {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: clamp(30px, 4vw, 45px);
     font-weight: 700;
     margin: 20px 0;
@@ -1655,11 +1657,11 @@
 }
 
 .pollution-connect-content h2 span {
-    color: #a4c5ad;
+    color: #F28C28;
 }
 
 .pollution-connect-content p {
-    color: #c2d0c6;
+    color: #fff;
     font-size: 15px;
     line-height: 1.9;
     margin-bottom: 30px;
@@ -1669,8 +1671,8 @@
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background: #a4c5ad;
-    color: #183d31;
+    background: #F28C28;
+    color: #142B45;
     text-decoration: none;
     font-weight: 600;
     padding: 16px 25px;
@@ -1679,21 +1681,21 @@
 }
 
 .pollution-connect-btn:hover {
-    background: white;
-    color: #183d31;
+    background: #FFFFFF;
+    color: #142B45;
 }
 
 .pollution-connect-icon {
     width: 240px;
     height: 240px;
     flex-shrink: 0;
-    border: 1px solid rgba(164,197,173,0.3);
+    border: 1px solid #f28c28;
     border-radius: 50%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: #a4c5ad;
+    color: #F28C28;
 }
 
 .pollution-connect-icon i {
@@ -1705,17 +1707,19 @@
     font-size: 12px;
     letter-spacing: 3px;
     font-weight: 700;
+    color: #fff;
 }
 
 .pollution-connect-icon-line {
     width: 40px;
     height: 1px;
-    background: #a4c5ad;
+    background: #F28C28;
     margin: 15px 0;
 }
 
 .pollution-connect-icon small {
     font-size: 10px;
+    color: #fff;
     letter-spacing: 1.5px;
 }
 
@@ -1731,6 +1735,7 @@
         width: 190px;
         height: 190px;
     }
+
 }
 
 @media (max-width: 576px) {
@@ -1763,4 +1768,5 @@
     .pollution-connect-icon i {
         font-size: 40px;
     }
+
 }

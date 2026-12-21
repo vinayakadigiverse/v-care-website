@@ -10,7 +10,7 @@
 
 .wastewater-label {
     display: inline-block;
-    color: #16875f;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -18,7 +18,7 @@
 }
 
 .wastewater-hero h1 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(38px, 5vw, 60px);
     font-weight: 750;
     line-height: 1.15;
@@ -27,7 +27,7 @@
 
 .wastewater-hero h1 span {
     display: block;
-    color: #16875f;
+    color: #f29c28;
 }
 
 .wastewater-hero p {
@@ -50,7 +50,7 @@
     align-items: center;
     gap: 12px;
     padding: 15px 23px;
-    background: #16875f;
+    background: #f28c28;
     color: #fff;
     border-radius: 5px;
     font-size: 13px;
@@ -60,7 +60,7 @@
 }
 
 .wastewater-btn:hover {
-    background: #116b4a;
+    background: #142b45;
     color: #fff;
 }
 
@@ -68,14 +68,14 @@
     display: inline-flex;
     align-items: center;
     gap: 9px;
-    color: #19372b;
+    color: #142b45;
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
 }
 
 .wastewater-link:hover {
-    color: #16875f;
+    color: #f28c28;
 }
 
 .wastewater-hero-image {
@@ -148,7 +148,7 @@
 
 .solutions-heading > span {
     display: inline-block;
-    color: #16875f;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -156,7 +156,7 @@
 }
 
 .solutions-heading h2 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(30px, 4vw, 43px);
     font-weight: 700;
     line-height: 1.2;
@@ -164,7 +164,7 @@
 }
 
 .solutions-heading h2 span {
-    color: #16875f;
+    color: #f29c28;
 }
 
 .solutions-heading p {
@@ -219,7 +219,7 @@
     align-items: center;
     justify-content: center;
     background: #ffffff;
-    color: #16875f;
+    color: #f28c28;
     border-radius: 5px;
     font-size: 13px;
     font-weight: 700;
@@ -232,14 +232,14 @@
 }
 
 .solution-category {
-    color: #16875f;
+    color: #142b45;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
 }
 
 .solution-content h3 {
-    color: #19372b;
+    color: #142b45;
     font-size: 22px;
     font-weight: 700;
     margin: 12px 0;
@@ -271,7 +271,7 @@
 }
 
 .solution-features i {
-    color: #16875f;
+    color: #f28c28;
     font-size: 14px;
 }
 
@@ -316,7 +316,7 @@
     margin-top: 8px;
     border: none;
     background: transparent;
-    color: #16875f;
+    color: #f28c28;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -327,7 +327,7 @@
 }
 
 .show-more-btn:hover {
-    color: #116b4a;
+    color: #142b45;
 }
 /* =========================================
    SECTION 03: INSIDE THE TREATMENT PLANT
@@ -344,14 +344,14 @@
 }
 
 .components-heading > span {
-    color: #16875f;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .components-heading h2 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(30px, 4vw, 43px);
     font-weight: 700;
     line-height: 1.2;
@@ -359,7 +359,7 @@
 }
 
 .components-heading h2 span {
-    color: #16875f;
+    color: #f29c28;
 }
 
 .components-heading p {
@@ -389,9 +389,9 @@
 }
 
 .plant-tabs .nav-link.active {
-    color: #16875f;
+    color: #f28c28;
     background: transparent;
-    border-bottom-color: #16875f;
+    border-bottom-color: #f28c28;
 }
 
 /* COMPONENT CARDS */
@@ -408,7 +408,7 @@
 }
 
 .component-card:hover {
-    border-color: #16875f;
+    border-color: #f28c28;
 }
 
 .component-card > span {
@@ -422,13 +422,13 @@
 
 .component-card > i {
     display: block;
-    color: #16875f;
+    color: #f28c28;
     font-size: 28px;
     margin-bottom: 22px;
 }
 
 .component-card h4 {
-    color: #19372b;
+    color: #142b45;
     font-size: 17px;
     font-weight: 700;
     margin-bottom: 10px;
@@ -486,14 +486,14 @@
 }
 
 .treatment-video-heading > span {
-    color: #16875f;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .treatment-video-heading h2 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(30px, 4vw, 43px);
     font-weight: 700;
     line-height: 1.2;
@@ -501,7 +501,7 @@
 }
 
 .treatment-video-heading h2 span {
-    color: #16875f;
+    color: #f29c28;
 }
 
 .treatment-video-heading p {
@@ -533,14 +533,14 @@
 }
 
 .process-label {
-    color: #16875f;
+    color: #f28c28;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
 }
 
 .treatment-process-content h3 {
-    color: #19372b;
+    color: #142b45;
     font-size: 25px;
     font-weight: 700;
     line-height: 1.3;
@@ -565,13 +565,13 @@
 }
 
 .process-step > span {
-    color: #16875f;
+    color: #f28c28;
     font-size: 13px;
     font-weight: 700;
 }
 
 .process-step h5 {
-    color: #19372b;
+    color: #142b45;
     font-size: 14px;
     font-weight: 700;
     margin-bottom: 5px;
@@ -636,14 +636,14 @@
 }
 
 .capabilities-heading > span {
-    color: #16875f;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .capabilities-heading h2 {
-    color: #19372b;
+    color: #142b45;
     font-size: clamp(30px, 4vw, 43px);
     font-weight: 700;
     line-height: 1.2;
@@ -651,7 +651,7 @@
 }
 
 .capabilities-heading h2 span {
-    color: #16875f;
+    color: #f29c28;
 }
 
 .capabilities-heading p {
@@ -674,7 +674,7 @@
 }
 
 .capability-card:hover {
-    border-color: #16875f;
+    border-color: #f28c28;
     transform: translateY(-4px);
 }
 
@@ -684,8 +684,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #eaf4ed;
-    color: #16875f;
+    background: #edf1f6;
+    color: #f28c28;
     border-radius: 7px;
     margin-bottom: 22px;
 }
@@ -704,7 +704,7 @@
 }
 
 .capability-card h4 {
-    color: #19372b;
+    color: #142b45;
     font-size: 17px;
     font-weight: 700;
     margin-bottom: 11px;
@@ -750,12 +750,12 @@
     justify-content: space-between;
     gap: 30px;
     padding: 55px 50px;
-    background: #19372b;
+    background: #142b45;
     border-radius: 10px;
 }
 
 .etp-contact-box span {
-    color: #8bd5ad;
+    color: #f29c28;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -782,7 +782,7 @@
     align-items: center;
     gap: 12px;
     padding: 15px 23px;
-    background: #16875f;
+    background: #f28c28;
     color: #ffffff;
     border-radius: 5px;
     font-size: 13px;
@@ -793,7 +793,7 @@
 
 .etp-contact-btn:hover {
     background: #ffffff;
-    color: #19372b;
+    color: #142b45;
 }
 
 /* TABLET & MOBILE */

@@ -13,7 +13,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
-    color: #648b70;
+    color: #142b45;
     margin-bottom: 22px;
 }
 
@@ -21,19 +21,19 @@
     font-size: clamp(38px, 5vw, 65px);
     line-height: 1.12;
     font-weight: 750;
-    color: #1d3024;
+    color: #142b45;
     margin-bottom: 24px;
 }
 
 .approval-hero h1 span {
-    color: #62896c;
+    color: #f29c28;
 }
 
 .approval-hero-description {
     max-width: 600px;
     font-size: 16px;
     line-height: 1.8;
-    color: #66746a;
+    color: #000;
     margin-bottom: 30px;
 }
 
@@ -62,24 +62,24 @@
 }
 
 .approval-primary-btn {
-    background: #244b34;
+    background: #f28c28;
     color: #ffffff;
 }
 
 .approval-primary-btn:hover {
-    background: #173523;
+    background: #142b45;
     color: #ffffff;
 }
 
 .approval-secondary-btn {
     border: 1px solid #c8d6cb;
-    color: #284533;
-    background: transparent;
+    color: #fff;
+    background: #142b45;
 }
 
 .approval-secondary-btn:hover {
-    background: #e3ece3;
-    color: #244b34;
+    background: #f28c28;
+    color: #fff;
 }
 
 .approval-primary-btn i {
@@ -94,13 +94,13 @@
     align-items: center;
     gap: 10px;
     margin-top: 30px;
-    color: #708077;
+    color: #142b45;
     font-size: 12px;
 }
 
 .approval-hero-note i {
     font-size: 18px;
-    color: #62896c;
+    color: #142b45;
 }
 
 
@@ -138,7 +138,7 @@
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #b5dfbe;
+    color: #142b45;
     display: inline-block;
     margin-bottom: 15px;
 }
@@ -173,12 +173,12 @@
 .approval-floating-icon {
     width: 48px;
     height: 48px;
-    background: #e6f0e6;
+    background: #f3f5f7;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #50775c;
+    color: #f28c28;
     font-size: 22px;
     flex-shrink: 0;
 }
@@ -187,13 +187,13 @@
     font-size: 10px;
     letter-spacing: 1.5px;
     font-weight: 700;
-    color: #7b8a7e;
+    color: #000;
 }
 
 .approval-floating-card h4 {
     font-size: 14px;
     font-weight: 600;
-    color: #2c4032;
+    color: #000;
     margin: 6px 0 0;
 }
 
@@ -269,7 +269,7 @@
 
 .approval-types-section {
     padding: 75px 0;
-    background: #ffffff;
+    background: #f3f5f7;
 }
 
 
@@ -285,7 +285,7 @@
 
 .approval-types-label {
     display: inline-block;
-    color: #648b70;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -296,17 +296,17 @@
     font-size: clamp(32px, 4vw, 48px);
     line-height: 1.2;
     font-weight: 700;
-    color: #203127;
+    color: #142b45;
     margin: 0;
 }
 
 .approval-types-header h2 span {
-    color: #648b70;
+    color: #f28c28;
 }
 
 .approval-types-header > p {
     max-width: 400px;
-    color: #69766d;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
     margin: 0 0 5px;
@@ -328,12 +328,12 @@
     padding: 30px;
     border: 1px solid #e3eae3;
     border-radius: 16px;
-    background: #f7f9f6;
+    background: #142b45;
     transition: 0.3s ease;
 }
 
 .approval-type-card:hover {
-    background: #edf3ed;
+    background: #081e38;
     border-color: #c8d9ca;
 }
 
@@ -345,7 +345,7 @@
 }
 
 .approval-type-number {
-    color: #648b70;
+    color: #fff;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -353,19 +353,19 @@
 
 .approval-type-top i {
     font-size: 25px;
-    color: #648b70;
+    color: #f28c28;
 }
 
 .approval-type-card h3 {
     font-size: 23px;
     font-weight: 650;
-    color: #26382c;
+    color: #fff;
     margin-bottom: 15px;
 }
 
 .approval-type-card p {
     font-size: 14px;
-    color: #69766d;
+    color: #fff;
     line-height: 1.8;
     margin-bottom: 25px;
 }
@@ -377,18 +377,18 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-top: 1px solid #dfe7df;
+    border-top: 1px solid #f28c28;
     padding-top: 17px;
 }
 
 .approval-type-footer span {
-    color: #64816b;
+    color: #fff;
     font-size: 12px;
     font-weight: 600;
 }
 
 .approval-type-footer i {
-    color: #648b70;
+    color: #142b45;
     font-size: 17px;
 }
 
@@ -401,20 +401,20 @@
     align-items: flex-start;
     gap: 12px;
     padding: 18px 22px;
-    background: #eef4ee;
+    background: #142b45;
     border-radius: 10px;
 }
 
 .approval-types-note i {
     font-size: 18px;
-    color: #648b70;
+    color: #f28c28;
     flex-shrink: 0;
 }
 
 .approval-types-note p {
     font-size: 13px;
     line-height: 1.7;
-    color: #5e7063;
+    color: #fff;
     margin: 0;
 }
 
@@ -463,7 +463,7 @@
 
 .approval-services-section {
     padding: 80px 0;
-    background: #f3f7f2;
+    background: #f3f5f7;
 }
 
 
@@ -479,7 +479,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
-    color: #648b70;
+    color: #142b45;
     margin-bottom: 18px;
 }
 
@@ -487,18 +487,18 @@
     font-size: clamp(32px, 4vw, 48px);
     line-height: 1.2;
     font-weight: 700;
-    color: #203127;
+    color: #142b45;
     margin-bottom: 18px;
 }
 
 .approval-services-heading h2 span {
-    color: #648b70;
+    color: #f28c28;
 }
 
 .approval-services-heading p {
     font-size: 15px;
     line-height: 1.8;
-    color: #69766d;
+    color: #000;
     max-width: 650px;
     margin: 0;
 }
@@ -516,7 +516,7 @@
 /* MAIN PANEL */
 
 .approval-services-main {
-    background: #1e3427;
+    background: #142b45;
     padding: 40px;
     border-radius: 18px;
     display: flex;
@@ -531,8 +531,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #2b4935;
-    color: #a7d8b1;
+    background: #f3f5f7;
+    color: #f28c28;
     font-size: 27px;
     margin-bottom: 30px;
 }
@@ -541,7 +541,7 @@
     font-size: 11px;
     letter-spacing: 2px;
     font-weight: 700;
-    color: #a7d8b1;
+    color: #fff;
     margin-bottom: 18px;
 }
 
@@ -556,7 +556,7 @@
 .approval-services-main > p {
     font-size: 14px;
     line-height: 1.9;
-    color: #c1d0c4;
+    color: #fff;
     margin-bottom: 30px;
 }
 
@@ -565,17 +565,17 @@
     align-items: center;
     gap: 12px;
     padding-top: 22px;
-    border-top: 1px solid rgba(255,255,255,0.12);
+    border-top: 1px solid #f28c28;
 }
 
 .approval-services-main-bottom i {
-    color: #a7d8b1;
+    color: #f28c28;
     font-size: 20px;
 }
 
 .approval-services-main-bottom span {
     font-size: 13px;
-    color: #d5e3d7;
+    color: #fff;
 }
 
 
@@ -587,7 +587,7 @@
     background: #ffffff;
     border-radius: 18px;
     padding: 10px 28px;
-    border: 1px solid #e4ebe4;
+    border: 1px solid #f28c28;
 }
 
 .approval-service-item {
@@ -596,7 +596,7 @@
     align-items: flex-start;
     gap: 18px;
     padding: 25px 0;
-    border-bottom: 1px solid #e8eee8;
+    border-bottom: 1px solid #f28c28;
 }
 
 .approval-service-item:last-child {
@@ -606,27 +606,27 @@
 .approval-service-index {
     font-size: 12px;
     font-weight: 700;
-    color: #648b70;
+    color: #000;
     padding-top: 3px;
 }
 
 .approval-service-content h4 {
     font-size: 17px;
     font-weight: 650;
-    color: #293b2e;
+    color: #000;
     margin-bottom: 8px;
 }
 
 .approval-service-content p {
     font-size: 13px;
     line-height: 1.8;
-    color: #718077;
+    color: #000;
     margin: 0;
 }
 
 .approval-service-icon {
     font-size: 21px;
-    color: #648b70;
+    color: #f28c28;
 }
 
 
@@ -689,8 +689,8 @@
 
 .approval-process-section {
     padding: 80px 0;
-    background: #1c3025;
-    color: #ffffff;
+    background: #f3f5f7;
+    color: #142b45;
 }
 
 
@@ -703,7 +703,7 @@
 
 .approval-process-label {
     display: inline-block;
-    color: #a4d5ae;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -718,13 +718,13 @@
 }
 
 .approval-process-header h2 span {
-    color: #a4d5ae;
+    color: #f28c28;
 }
 
 .approval-process-header p {
     font-size: 15px;
     line-height: 1.8;
-    color: #c1d0c4;
+    color: #000;
     max-width: 650px;
     margin: 0;
 }
@@ -746,13 +746,13 @@
     padding: 25px;
     border: 1px solid rgba(255,255,255,0.12);
     border-radius: 15px;
-    background: rgba(255,255,255,0.035);
+    background: #142b45;
 }
 
 .approval-process-number {
     font-size: 12px;
     font-weight: 700;
-    color: #a4d5ae;
+    color: #fff;
     letter-spacing: 2px;
     margin-bottom: 25px;
 }
@@ -760,12 +760,12 @@
 .approval-process-icon {
     width: 52px;
     height: 52px;
-    background: #2c4635;
+    background: #f3f5f7;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #a4d5ae;
+    color: #f28c28;
     font-size: 22px;
     margin-bottom: 25px;
 }
@@ -781,7 +781,7 @@
 .approval-process-step p {
     font-size: 13px;
     line-height: 1.8;
-    color: #bdcbc1;
+    color: #fff;
     margin: 0;
 }
 
@@ -845,7 +845,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #55856a;
+    color: #142b45;
     margin-bottom: 18px;
 }
 
@@ -853,14 +853,14 @@
     font-size: clamp(32px, 4vw, 48px);
     font-weight: 700;
     line-height: 1.2;
-    color: #183c2c;
+    color: #142b45;
     margin-bottom: 20px;
 }
 
 .approval-documents-header p {
     font-size: 16px;
     line-height: 1.8;
-    color: #65736b;
+    color: #000;
     margin: 0;
 }
 
@@ -879,7 +879,7 @@
 
 .approval-documents-info {
     background: #ffffff;
-    border: 1px solid #e4eae4;
+    border: 1px solid #000;
     padding: 40px;
     border-radius: 18px;
 }
@@ -890,7 +890,7 @@
     align-items: center;
     gap: 20px;
     padding-bottom: 25px;
-    border-bottom: 1px solid #e7ece7;
+    border-bottom: 1px solid #f28c28;
     margin-bottom: 10px;
 }
 
@@ -898,13 +898,13 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #6a9278;
+    color: #000;
 }
 
 .documents-info-top h3 {
     font-size: 23px;
     font-weight: 700;
-    color: #183c2c;
+    color: #142b45;
     margin: 0;
 }
 
@@ -915,7 +915,7 @@
     display: flex;
     gap: 22px;
     padding: 24px 0;
-    border-bottom: 1px solid #e9eee9;
+    border-bottom: 1px solid #f28c28;
 }
 
 .document-item:last-child {
@@ -930,8 +930,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf4ee;
-    color: #47785b;
+    background: #f3f5f7;
+    color: #f28c28;
     border-radius: 10px;
     font-size: 13px;
     font-weight: 700;
@@ -940,14 +940,14 @@
 .document-item h4 {
     font-size: 17px;
     font-weight: 700;
-    color: #234333;
+    color: #142b45;
     margin-bottom: 8px;
 }
 
 .document-item p {
     font-size: 14px;
     line-height: 1.7;
-    color: #69766d;
+    color: #000;
     margin: 0;
 }
 
@@ -959,12 +959,7 @@
     min-height: 100%;
     border-radius: 18px;
     overflow: hidden;
-    background:
-        linear-gradient(
-            145deg,
-            rgba(17, 48, 35, 0.96),
-            rgba(31, 75, 53, 0.94)
-        );
+    background: #142b45;
 
     display: flex;
     align-items: flex-end;
@@ -1003,7 +998,7 @@
     padding: 8px 12px;
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 5px;
-    color: #c4ddc9;
+    color: #fff;
     font-size: 11px;
     letter-spacing: 1.5px;
     font-weight: 700;
@@ -1019,7 +1014,7 @@
 }
 
 .documents-visual-content > p {
-    color: #d1dfd5;
+    color: #fff;
     font-size: 15px;
     line-height: 1.8;
     max-width: 430px;
@@ -1034,7 +1029,7 @@
     align-items: center;
     gap: 18px;
     padding-top: 25px;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-top: 1px solid #f28c28;
 }
 
 .documents-visual-icon {
@@ -1044,9 +1039,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255, 255, 255, 0.1);
+    background: #f3f5f7;
     border-radius: 12px;
-    color: #d0e6d4;
+    color: #f28c28;
     font-size: 24px;
 }
 
@@ -1060,7 +1055,7 @@
 .documents-visual-bottom span {
     display: block;
     font-size: 13px;
-    color: #c3d7c8;
+    color: #fff;
 }
 
 
@@ -1072,12 +1067,12 @@
     gap: 12px;
     margin-top: 30px;
     padding: 18px 22px;
-    background: #eaf0e9;
+    background: #142b45;
     border-radius: 10px;
 }
 
 .approval-documents-note i {
-    color: #47785b;
+    color: #f28c28;
     font-size: 18px;
     margin-top: 2px;
 }
@@ -1085,7 +1080,7 @@
 .approval-documents-note p {
     font-size: 13px;
     line-height: 1.7;
-    color: #52665a;
+    color: #fff;
     margin: 0;
 }
 
@@ -1161,7 +1156,7 @@
 
 .approval-industries-section {
     padding: 100px 0;
-    background: #ffffff;
+    background: #f3f5f7;
 }
 
 
@@ -1180,7 +1175,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #55856a;
+    color: #142b45;
     margin-bottom: 18px;
 }
 
@@ -1188,7 +1183,7 @@
     font-size: clamp(32px, 4vw, 46px);
     font-weight: 700;
     line-height: 1.2;
-    color: #183c2c;
+    color: #142b45;
     margin: 0;
 }
 
@@ -1196,7 +1191,7 @@
     max-width: 450px;
     font-size: 15px;
     line-height: 1.8;
-    color: #69776d;
+    color: #000;
     margin: 0;
 }
 
@@ -1204,7 +1199,7 @@
 /* INDUSTRY LIST */
 
 .approval-industries-list {
-    border-top: 1px solid #e5ebe5;
+    border-top: 1px solid #142b45;
 }
 
 .approval-industry-item {
@@ -1213,7 +1208,7 @@
     align-items: center;
     gap: 25px;
     padding: 28px 20px;
-    border-bottom: 1px solid #e5ebe5;
+    border-bottom: 1px solid #142b45;
     transition: background 0.25s ease;
 }
 
@@ -1227,7 +1222,7 @@
 .approval-industry-number {
     font-size: 14px;
     font-weight: 700;
-    color: #73917d;
+    color: #142b45;
 }
 
 
@@ -1236,12 +1231,12 @@
 .approval-industry-icon {
     width: 58px;
     height: 58px;
-    background: #edf4ee;
+    background: #142b45;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #427255;
+    color: #f28c28;
     font-size: 23px;
 }
 
@@ -1251,14 +1246,14 @@
 .approval-industry-content h3 {
     font-size: 19px;
     font-weight: 700;
-    color: #234333;
+    color: #000;
     margin-bottom: 8px;
 }
 
 .approval-industry-content p {
     font-size: 14px;
     line-height: 1.7;
-    color: #6b786f;
+    color: #000;
     margin: 0;
     max-width: 650px;
 }
@@ -1270,8 +1265,8 @@
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.3px;
-    color: #63826e;
-    background: #f0f5f0;
+    color: #000;
+    background: #fff;
     padding: 9px 13px;
     border-radius: 5px;
     white-space: nowrap;
@@ -1284,7 +1279,7 @@
     display: flex;
     align-items: center;
     gap: 20px;
-    background: #f3f7f3;
+    background: #142b45;
     padding: 25px 30px;
     border-radius: 12px;
     margin-top: 35px;
@@ -1298,15 +1293,15 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #1e4933;
-    color: #ffffff;
+    background: #f3f5f7;
+    color: #f28c28;
     font-size: 20px;
 }
 
 .approval-industries-footer p {
     font-size: 14px;
     line-height: 1.8;
-    color: #52665a;
+    color: #fff;
     margin: 0;
 }
 
@@ -1384,7 +1379,7 @@
 
 .regulatory-support-section {
     padding: 100px 0;
-    background: #183c2c;
+    background: #142b45;
 }
 
 
@@ -1405,7 +1400,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #b5d2bd;
+    color: #f3f5f7;
     margin-bottom: 20px;
 }
 
@@ -1420,7 +1415,7 @@
 .regulatory-support-description {
     font-size: 15px;
     line-height: 1.9;
-    color: #c7d8cc;
+    color: #fff;
     margin-bottom: 35px;
 }
 
@@ -1432,14 +1427,14 @@
     align-items: flex-start;
     gap: 18px;
     padding: 22px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    border: 1px solid #f3f5f7;
     border-radius: 12px;
     background: rgba(255, 255, 255, 0.05);
 }
 
 .regulatory-support-highlight > i {
     font-size: 25px;
-    color: #c3dfca;
+    color: #f28c28;
     flex-shrink: 0;
 }
 
@@ -1453,7 +1448,7 @@
 .regulatory-support-highlight p {
     font-size: 13px;
     line-height: 1.8;
-    color: #c4d6ca;
+    color: #fff;
     margin: 0;
 }
 
@@ -1475,7 +1470,7 @@
     align-items: center;
     gap: 15px;
     padding-bottom: 22px;
-    border-bottom: 1px solid #e7ece7;
+    border-bottom: 1px solid #f28c28;
     margin-bottom: 5px;
 }
 
@@ -1483,13 +1478,13 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #345b42;
+    color: #142b45;
 }
 
 .regulatory-support-list-header span:last-child {
     font-size: 10px;
     font-weight: 700;
-    color: #779282;
+    color: #142b45;
 }
 
 
@@ -1500,7 +1495,7 @@
     align-items: flex-start;
     gap: 20px;
     padding: 25px 0;
-    border-bottom: 1px solid #e8ede8;
+    border-bottom: 1px solid #f28c28;
 }
 
 .regulatory-support-item:last-child {
@@ -1515,8 +1510,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf4ee;
-    color: #447354;
+    background: #f3f5f7;
+    color: #f28c28;
     border-radius: 10px;
     font-size: 20px;
 }
@@ -1524,14 +1519,14 @@
 .regulatory-support-item-content h3 {
     font-size: 17px;
     font-weight: 700;
-    color: #234333;
+    color: #142b45;
     margin-bottom: 8px;
 }
 
 .regulatory-support-item-content p {
     font-size: 13px;
     line-height: 1.8;
-    color: #69776d;
+    color: #000;
     margin: 0;
 }
 
@@ -1608,7 +1603,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: #55856a;
+    color: #142b45;
     margin-bottom: 15px;
 }
 
@@ -1616,14 +1611,14 @@
     font-size: clamp(30px, 3.5vw, 42px);
     font-weight: 700;
     line-height: 1.25;
-    color: #183c2c;
+    color: #142b45;
     margin-bottom: 15px;
 }
 
 .approval-connect-text p {
     font-size: 15px;
     line-height: 1.8;
-    color: #68766d;
+    color: #000;
     margin: 0;
 }
 
@@ -1635,8 +1630,8 @@
     align-items: center;
     gap: 12px;
     padding: 15px 24px;
-    background: #1c4932;
-    color: #ffffff;
+    background: #f28c28;
+    color: #fff;
     text-decoration: none;
     border-radius: 7px;
     font-size: 14px;
@@ -1646,7 +1641,7 @@
 }
 
 .approval-connect-btn:hover {
-    background: #326548;
+    background: #142b45;
     color: #ffffff;
 }
 
@@ -1687,3 +1682,4 @@
     }
 
 }
+
