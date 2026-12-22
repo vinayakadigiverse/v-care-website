@@ -78,42 +78,67 @@ const changingText = document.getElementById("changing-text");
 const changingTitle = document.getElementById("hero-title");
 const changingDescription = document.getElementById("changing-description");
 
+/* =========================================
+   HERO SLIDER DATA - 6 V-CARE SERVICES
+========================================= */
+
 const slidesData = [
 
+    /* SERVICE 01 */
     {
         label: "WASTEWATER TREATMENT",
         heading: "Advanced",
-        title: "ETP & STP Solutions",
+        title: "ETP & STP Construction",
         ending: "for Industries",
-        description: "Advanced wastewater treatment plant design, construction and installation."
+        description: "Expert design, engineering and construction of efficient Effluent and Sewage Treatment Plants tailored to industrial wastewater management needs."
     },
 
+    /* SERVICE 02 */
+    {
+        label: "PLANT MANAGEMENT",
+        heading: "Reliable",
+        title: "Operation & Maintenance",
+        ending: "for Peak Performance",
+        description: "Professional treatment plant operation, preventive maintenance and technical support to ensure reliable performance and long-term operational efficiency."
+    },
+
+    /* SERVICE 03 */
     {
         label: "ENVIRONMENTAL CONSULTANCY",
         heading: "Expert",
-        title: "Environmental Consultancy",
+        title: "Consultancy & Laboratory Testing",
+        ending: "for Industries",
+        description: "Comprehensive environmental consultancy and laboratory testing services to evaluate environmental parameters and support informed industrial decisions."
+    },
+
+    /* SERVICE 04 */
+    {
+        label: "ENVIRONMENTAL APPROVALS",
+        heading: "Seamless",
+        title: "Environmental Clearances",
+        ending: "& Approvals",
+        description: "Professional assistance with environmental clearances, statutory permissions and regulatory approvals to help industries meet applicable requirements."
+    },
+
+    /* SERVICE 05 */
+    {
+        label: "ENVIRONMENTAL ASSESSMENT",
+        heading: "Comprehensive",
+        title: "Environmental Audits",
+        ending: "for Responsible Operations",
+        description: "Detailed environmental audits to assess industrial practices, identify compliance gaps and recommend practical improvements for sustainable operations."
+    },
+
+    /* SERVICE 06 */
+    {
+        label: "POLLUTION CONTROL",
+        heading: "Pollution",
+        title: "NOC / CTE / CTO Assistance",
         ending: "for Your Business",
-        description: "Professional environmental approvals, audits and industrial compliance."
-    },
-
-    {
-        label: "WATER TREATMENT",
-        heading: "Sustainable",
-        title: "Water Treatment Solutions",
-        ending: "for a Better Future",
-        description: "Innovative water purification and wastewater management solutions for industries."
-    },
-
-    {
-        label: "INDUSTRIAL COMPLIANCE",
-        heading: "Complete",
-        title: "Industrial Compliance",
-        ending: "Made Simple",
-        description: "Reliable environmental monitoring, laboratory testing and regulatory support."
+        description: "Reliable assistance with Pollution NOC, Consent to Establish and Consent to Operate applications, documentation and regulatory coordination."
     }
 
 ];
-
 let currentSlide = 0;
 let sliderInterval;
 

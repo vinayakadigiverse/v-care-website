@@ -5,9 +5,10 @@
 .env-hero {
     position: relative;
     min-height: 580px;
+    margin-top: 90px;
     display: flex;
     align-items: center;
-    background: url('assets/environmental-hero.jpg') center center/cover no-repeat;
+    background: url('/assets/images/laboratory.png') center center/cover no-repeat;
     overflow: hidden;
 }
 

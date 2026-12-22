@@ -153,22 +153,32 @@
 <!-- =========================================
      SECTION 02: ANIMATED HERO SECTION
 ========================================= -->
+<!-- =========================================
+     SECTION 01: HERO SLIDER - 6 SERVICES
+========================================= -->
 
 <section class="hero-section" id="home">
 
     <!-- Background Images -->
     <div class="hero-background active"
-         style="background-image: url('assets/hero-etp.jpg');"></div>
+         style="background-image: url('assets/images/etp.png');"></div>
 
     <div class="hero-background"
-         style="background-image: url('assets/hero-environment.jpg');"></div>
+         style="background-image: url('assets/images/o&m.png');"></div>
 
     <div class="hero-background"
-         style="background-image: url('assets/hero-water.jpg');"></div>
+         style="background-image: url('assets/images/laboratory.png');"></div>
 
     <div class="hero-background"
-         style="background-image: url('assets/hero-industrial.jpg');"></div>
+         style="background-image: url('assets/images/environment\ approvals.png');"></div>
 
+    <div class="hero-background"
+         style="background-image: url('assets/images/audits.png');"></div>
+
+    <div class="hero-background"
+         style="background-image: url('assets/images/pollution.png');"></div>
+
+    <!-- Overlay -->
     <div class="hero-overlay"></div>
 
     <div class="container hero-container">
@@ -187,20 +197,12 @@
 
             <p id="changing-description">
                 Advanced wastewater treatment plant design,
-                construction and installation.
+                construction and installation for industries.
             </p>
 
-           
-
         </div>
 
-        <!-- Slide Indicators -->
-        <div class="hero-indicators">
-            <span class="indicator active"></span>
-            <span class="indicator"></span>
-            <span class="indicator"></span>
-            <span class="indicator"></span>
-        </div>
+        
 
     </div>
 
@@ -353,7 +355,7 @@
             <div class="service-card">
 
                 <div class="service-image">
-                    <img src="assets/service-stp-etp.jpg"
+                    <img src="assets/images/etp.png"
                          alt="STP and ETP Annual Maintenance">
 
                     <span class="service-image-number">01</span>
@@ -389,7 +391,7 @@
             <div class="service-card">
 
                 <div class="service-image">
-                    <img src="assets/service-pollution-noc.jpg"
+                    <img src="assets/images/o&m.png"
                          alt="PLANT OPERATION AND MAINTENANCE">
 
                     <span class="service-image-number">02</span>
@@ -422,7 +424,7 @@
             <div class="service-card">
 
                 <div class="service-image">
-                    <img src="assets/service-industrial-consultancy.jpg"
+                    <img src="assets/images/laboratory.png"
                          alt="Industrial Consultancy">
 
                     <span class="service-image-number">03</span>
@@ -455,7 +457,7 @@
             <div class="service-card">
 
                 <div class="service-image">
-                    <img src="assets/service-environmental-audits.jpg"
+                    <img src="assets/images/environment approvals.png"
                          alt="Environmental Audits">
 
                     <span class="service-image-number">04</span>
@@ -490,7 +492,7 @@
             <div class="service-card">
 
                 <div class="service-image">
-                    <img src="assets/service-documentation.jpg"
+                    <img src="assets/images/audits.png"
                          alt="Government Compliance Documentation">
 
                     <span class="service-image-number">05</span>
@@ -525,7 +527,7 @@
             <div class="service-card">
 
                 <div class="service-image">
-                    <img src="assets/service-documentation.jpg"
+                    <img src="assets/images/pollution.png"
                          alt="Government Compliance Documentation">
 
                     <span class="service-image-number">06</span>
@@ -576,7 +578,7 @@
             <!-- LEFT: FEATURE IMAGE -->
             <div class="why-image">
 
-                <img src="assets/why-choose-us.jpg"
+                <img src="assets/images/why-choose-us.png"
                      alt="Environmental engineering and industrial treatment facility">
 
                 <div class="why-image-overlay"></div>
@@ -940,12 +942,14 @@
 
             <video
                 controls
+                autoplay
+                muted
                 playsinline
                 preload="metadata"
                 poster="assets/showcase-poster.jpg">
 
                 <source
-                    src="assets/showcase-video.mp4"
+                    src="assets/videos/our-work-home page.mp4"
                     type="video/mp4">
 
                 Your browser does not support HTML5 video.
@@ -1304,12 +1308,12 @@
                 <h4>Quick Links</h4>
 
                 <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#projects">Our Projects</a></li>
-                    <li><a href="#showcase">Videos</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="/about/about.html">About</a></li>
+                    <li><a href="./index.html#services">Services</a></li>
+                    <li><a href="./our-work/our-work.html">Our Work</a></li>
+                    <li><a href="./blog/blog.html">Blog</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
                 </ul>
 
             </div>
@@ -1321,12 +1325,13 @@
                 <h4>Our Services</h4>
 
                 <ul>
-                    <li><a href="#services">Environmental Clearances & Approvals</a></li>
-                    <li><a href="#services">Pollution NOC / CTE / CTO Assistance</a></li>
-                    <li><a href="#services">Environmental Audits</a></li>
-                    <li><a href="#services">Government Compliance Documentation</a></li>
-                    <li><a href="#services">Industrial Consultancy</a></li>
-                    <li><a href="#services">STP / ETP Annual Maintenance</a></li>
+                    <li><a href="./services/html/STP.html">ETP &amp; STP Construction</a></li>
+<li><a href="./services/html/O&M.html">Plant Operation &amp; Maintenance</a></li>
+<li><a href="./services/html/EnvironmentalConsultancy.html">Environmental Consultancy &amp; Laboratory Testing</a></li>
+<li><a href="./services/html/EnvironmentalClearances&Approvals.html">Environmental Clearances &amp; Approvals</a></li>
+<li><a href="./services/html/EnvironmentalAudits.html">Environmental Audits</a></li>
+<li><a href="./services/html/Pollution.html">Pollution NOC / CTE / CTO Assistance</a></li>
+
                 </ul>
 
             </div>
@@ -1339,7 +1344,7 @@
 
                 <div class="footer-contact-item">
                     <i class="bi bi-geo-alt"></i>
-                    <p>Indore, Madhya Pradesh - 453331</p>
+                    <p>Indore, Madhya Pradesh - 453331,INDIA</p>
                 </div>
 
                 <div class="footer-contact-item">
