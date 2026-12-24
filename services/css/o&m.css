@@ -34,7 +34,7 @@
 
 .om-hero-label {
     display: inline-block;
-    color: #f29c28;
+    color: #f28c28;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
@@ -50,7 +50,7 @@
 }
 
 .om-hero-content h1 span {
-    color: #f29c28;
+    color: #f28c28;
 }
 
 .om-hero-content p {
@@ -98,7 +98,7 @@
 
 .om-btn-outline:hover {
     background: #142b45;
-    color: #142b45;
+    color: #fff;
     border-color: #142b45;
 }
 

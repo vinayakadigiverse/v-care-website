@@ -3,9 +3,9 @@
 ========================================= */
 
 .env-hero {
-    position: relative;
-    min-height: 580px;
-    margin-top: 90px;
+   position: relative;
+   margin-top: 30px;
+    min-height: 620px;
     display: flex;
     align-items: center;
     background: url('/assets/images/laboratory.png') center center/cover no-repeat;
@@ -13,13 +13,13 @@
 }
 
 .env-hero-overlay {
-    position: absolute;
+     position: absolute;
     inset: 0;
     background: linear-gradient(
         90deg,
-        rgba(70, 131, 196, 0.92) 0%,
-        rgba(91, 133, 150, 0.78) 55%,
-        rgba(37, 60, 78, 0.35) 100%
+        rgba(20, 43, 69, 0.92) 0%,
+        rgba(20, 43, 69, 0.78) 50%,
+        rgba(20, 43, 69, 0.35) 100%
     );
 }
 
@@ -29,25 +29,25 @@
 }
 
 .env-hero-content {
-    max-width: 750px;
-    padding: 85px 0;
+    max-width: 720px;
+    padding: 100px 0;
 }
 
 .env-hero-label {
     display: inline-block;
-    color: #142b45;
-    font-size: 17px;
+    color: #f28c28;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 2.5px;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 .env-hero-content h1 {
-    color: #ffffff;
-    font-size: clamp(36px, 5vw, 62px);
+   color: #ffffff;
+    font-size: clamp(38px, 5vw, 65px);
     font-weight: 700;
     line-height: 1.15;
-    margin-bottom: 22px;
+    margin-bottom: 25px;
 }
 
 .env-hero-content h1 span {
@@ -55,11 +55,11 @@
 }
 
 .env-hero-content p {
-    max-width: 590px;
-    color: #000;
-    font-size: 15px;
+     max-width: 580px;
+    color: #d5dfd9;
+    font-size: 16px;
     line-height: 1.8;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
 }
 
 .env-hero-buttons {
