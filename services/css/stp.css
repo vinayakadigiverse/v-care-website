@@ -218,7 +218,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #ffffff;
+    background: #142b45;
     color: #f28c28;
     border-radius: 5px;
     font-size: 13px;
@@ -332,7 +332,14 @@
 /* =========================================
    SECTION 03: INSIDE THE TREATMENT PLANT
 ========================================= */
+.component-card {
+    transition: all 0.3s ease;
+}
 
+.component-card:hover {
+    transform: translateY(-10px);
+    border-color: #f28c28;
+}
 .plant-components-section {
     padding: 95px 0;
     background: #f3f7f1;
@@ -363,7 +370,7 @@
 }
 
 .components-heading p {
-    color: #68756c;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
 }
@@ -379,7 +386,7 @@
 
 .plant-tabs .nav-link {
     padding: 13px 22px;
-    color: #68756c;
+    color: #000;
     background: transparent;
     border: none;
     border-bottom: 3px solid transparent;
@@ -390,7 +397,7 @@
 
 .plant-tabs .nav-link.active {
     color: #f28c28;
-    background: transparent;
+    background: #142b45;
     border-bottom-color: #f28c28;
 }
 
@@ -415,15 +422,25 @@
     position: absolute;
     top: 20px;
     right: 22px;
-    color: #c4d5c8;
+    color: #000;
     font-size: 13px;
     font-weight: 700;
 }
 
 .component-card > i {
-    display: block;
+     flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #142b45;
     color: #f28c28;
-    font-size: 28px;
+
+    border-radius: 8px;
+    font-size: 22px;
     margin-bottom: 22px;
 }
 
@@ -435,7 +452,7 @@
 }
 
 .component-card p {
-    color: #68756c;
+    color: #000;
     font-size: 12px;
     line-height: 1.8;
     margin: 0;
@@ -443,7 +460,7 @@
 
 .components-note {
     margin: 25px 0 0;
-    color: #7b887e;
+    color: #000;
     font-size: 12px;
     line-height: 1.7;
 }
@@ -505,7 +522,7 @@
 }
 
 .treatment-video-heading p {
-    color: #68756c;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
 }
@@ -533,7 +550,7 @@
 }
 
 .process-label {
-    color: #f28c28;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -548,7 +565,7 @@
 }
 
 .treatment-process-content > p {
-    color: #68756c;
+    color: #000;
     font-size: 13px;
     line-height: 1.8;
     margin-bottom: 22px;
@@ -565,7 +582,7 @@
 }
 
 .process-step > span {
-    color: #f28c28;
+    color: #142b45;
     font-size: 13px;
     font-weight: 700;
 }
@@ -578,14 +595,14 @@
 }
 
 .process-step p {
-    color: #68756c;
+    color: #000;
     font-size: 12px;
     line-height: 1.6;
     margin: 0;
 }
 
 .treatment-video-note {
-    color: #879188;
+    color: #000;
     font-size: 11px;
     margin-top: 22px;
 }
@@ -655,7 +672,7 @@
 }
 
 .capabilities-heading p {
-    color: #68756c;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
 }
@@ -684,7 +701,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf1f6;
+    background: #142b45;
     color: #f28c28;
     border-radius: 7px;
     margin-bottom: 22px;
@@ -698,7 +715,7 @@
     position: absolute;
     top: 28px;
     right: 25px;
-    color: #c4d5c8;
+    color: #142b45;
     font-size: 13px;
     font-weight: 700;
 }

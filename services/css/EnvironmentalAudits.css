@@ -369,7 +369,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f3f5f7;
+    background: #142b45;
     color: #f28c28;
     border-radius: 50%;
     font-size: 15px;
@@ -518,7 +518,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f3f5f7;
+    background: #142b45;
     color: #f28c28;
     border-radius: 12px;
     font-size: 22px;
@@ -917,6 +917,7 @@
 }
 
 .audit-compliance-sidebar-item i {
+    color: #fff;
     font-size: 17px;
     flex-shrink: 0;
 }
@@ -927,7 +928,7 @@
 }
 
 .audit-compliance-sidebar-item.active {
-    background: rgba(255, 255, 255, 0.1);
+    background:#f28c28;
     color: #ffffff;
 }
 
@@ -1019,7 +1020,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf4ee;
+    background: #142b45;
     border-radius: 10px;
     color: #f28c28;
     font-size: 20px;
@@ -1342,7 +1343,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f3f5f7;
+    background: #142b45;
     color: #f28c28;
     border-radius: 9px;
     font-size: 18px;
@@ -1367,6 +1368,7 @@
 }
 
 .audit-report-data-item > i {
+    
     color: #f28c28;
     font-size: 17px;
 }
@@ -1379,7 +1381,7 @@
     align-items: center;
     gap: 12px;
     padding: 20px;
-    background: #f3f5f7;
+    background: #142b45;
     margin-top: 25px;
     border-radius: 9px;
 }
@@ -1392,7 +1394,7 @@
 .audit-report-card-footer span {
     font-size: 12px;
     font-weight: 600;
-    color: #142b45;
+    color: #fff;
 }
 
 
@@ -1553,7 +1555,7 @@
     justify-content: center;
     font-size: 23px;
     color: #f28c28;
-    background-color: #f3f5f7;
+    background-color: #183453;
 }
 
 
@@ -1577,7 +1579,7 @@
     align-items: center;
     justify-content: center;
     color: #f28c28;
-    background-color: #f3f5f7;
+    background-color: #142b45;
     font-size: 13px;
     font-weight: 700;
 }

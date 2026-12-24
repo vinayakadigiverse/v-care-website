@@ -318,7 +318,7 @@
 }
 
 .who-we-are p {
-    color: #68756c;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
     margin-bottom: 15px;
@@ -351,7 +351,7 @@
     align-items: center;
     justify-content: center;
 
-    background: #edf6ef;
+    background: #142b45;
     color: #f28c28;
 
     border-radius: 8px;
@@ -429,7 +429,7 @@
 }
 
 .expertise-heading p {
-    color: #68756c;
+    color: #000;
     font-size: 15px;
     line-height: 1.7;
 }
@@ -452,10 +452,19 @@
 }
 
 .expertise-card i {
-    display: block;
+     flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    background: #142b45;
     color: #f28c28;
-    font-size: 30px;
-    margin-bottom: 22px;
+
+    border-radius: 8px;
+    font-size: 22px;
 }
 
 .expertise-card h4 {
@@ -467,7 +476,7 @@
 }
 
 .expertise-card p {
-    color: #68756c;
+    color: #000;
     font-size: 13px;
     line-height: 1.7;
     margin: 0;
@@ -522,7 +531,7 @@
 }
 
 .mv-heading p {
-    color: #68756c;
+    color: #000c;
     font-size: 15px;
     line-height: 1.7;
 }
@@ -541,7 +550,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #fff;
+    background: #142b45;
     color: #f28c28;
     border-radius: 8px;
     font-size: 25px;
@@ -643,9 +652,19 @@
 }
 
 .why-vcare-item i {
-    display: inline-flex;
+     flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #142b45;
     color: #f28c28;
-    font-size: 27px;
+
+    border-radius: 8px;
+    font-size: 22px;
     margin-bottom: 20px;
 }
 
@@ -717,7 +736,7 @@
 }
 
 .industries-heading p {
-    color: #68756c;
+    color: #000;
     font-size: 15px;
     line-height: 1.7;
 }
@@ -732,9 +751,19 @@
 }
 
 .industry-card i {
-    display: inline-flex;
+     flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #142b45;
     color: #f28c28;
-    font-size: 29px;
+
+    border-radius: 8px;
+    font-size: 22px;
     margin-bottom: 22px;
 }
 
@@ -746,7 +775,7 @@
 }
 
 .industry-card p {
-    color: #68756c;
+    color: #000;
     font-size: 13px;
     line-height: 1.7;
     margin: 0;
@@ -823,9 +852,19 @@
 }
 
 .approach-card i {
-    display: inline-flex;
+     flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #142b45;
     color: #f28c28;
-    font-size: 29px;
+
+    border-radius: 8px;
+    font-size: 22px;
     margin-bottom: 20px;
 }
 
@@ -865,7 +904,7 @@
 
 .about-cta {
     padding: 75px 0;
-    background: #f3f5f7;
+    background: #e1e5e8;
 }
 
 .about-cta-content {

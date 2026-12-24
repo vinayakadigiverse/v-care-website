@@ -32,85 +32,12 @@ document.querySelectorAll(".blog-topic-btn").forEach(button => {
 
 const blogs = {
 
-    "etp-guide": {
-        title: "Understanding Effluent Treatment Plants",
-        category: "Water Treatment",
-        date: "30 November 2026",
-        image: "assets/blog-01.jpg",
-        content: `
-            <h2>Introduction</h2>
-            <p>
-                Effluent Treatment Plants (ETPs) are designed to treat
-                industrial wastewater before it is discharged or reused.
-                Industrial processes generate wastewater containing
-                different contaminants that require appropriate treatment.
-            </p>
-
-            <h2>Why ETPs Are Important</h2>
-            <p>
-                ETPs help industries manage wastewater, reduce pollutant
-                loads and support environmental compliance.
-            </p>
-
-            <h2>How an ETP Works</h2>
-            <p>
-                Treatment generally involves a combination of physical,
-                chemical and biological processes depending on the
-                characteristics of the wastewater.
-            </p>
-        `
-    },
-
-    "compliance-guide": {
-        title: "Why Environmental Compliance Matters",
-        category: "Environmental Compliance",
-        date: "30 November 2026",
-        image: "assets/blog-02.jpg",
-        content: `
-            <h2>Introduction</h2>
-            <p>
-                Environmental compliance plays an important role in
-                responsible industrial operations. Industries must
-                understand and comply with applicable environmental
-                regulations and requirements.
-            </p>
-
-            <h2>Why Compliance Matters</h2>
-            <p>
-                Compliance helps organizations manage environmental risks,
-                maintain required approvals and operate responsibly.
-            </p>
-        `
-    },
-
-    "stp-guide": {
-        title: "How Sewage Treatment Plants Work",
-        category: "Water Treatment",
-        date: "30 November 2026",
-        image: "assets/blog-03.jpg",
-        content: `
-            <h2>Introduction</h2>
-            <p>
-                Sewage Treatment Plants (STPs) treat domestic sewage
-                to reduce contaminants and make the treated water
-                suitable for approved discharge or reuse applications.
-            </p>
-
-            <h2>Treatment Process</h2>
-            <p>
-                Sewage treatment commonly involves preliminary,
-                biological and final treatment processes.
-                The process depends on the plant design and
-                treated water requirements.
-            </p>
-        `
-    },
-
+    
     "industrial-wastewater": {
         title: "Managing Industrial Wastewater Effectively",
         category: "Industrial Solutions",
-        date: "30 November 2026",
-        image: "assets/blog-04.jpg",
+        date: "30 December 2026",
+        image: "/assets/images/blog2.jpg",
         content: `
             <h2>Introduction</h2>
             <p>
@@ -132,7 +59,7 @@ const blogs = {
         title: "Building More Sustainable Industrial Practices",
         category: "Sustainability",
         date: "30 November 2026",
-        image: "assets/blog-05.jpg",
+        image: "/assets/images/blog2 new.jpg",
         content: `
             <h2>Introduction</h2>
             <p>
@@ -154,19 +81,33 @@ const blogs = {
         title: "Understanding Industrial Water Testing",
         category: "Environmental Compliance",
         date: "30 November 2026",
-        image: "assets/blog-06.jpg",
+        image: "/assets/images/blog1.jpg",
         content: `
             <h2>Introduction</h2>
             <p>
                 Water testing helps assess water quality and determine
                 whether water meets the requirements of its intended use.
+
+                Industrial water testing is an essential process for evaluating water quality and ensuring it meets the required standards for industrial applications. It involves analysing various physical, chemical, and biological parameters to identify impurities, contaminants, and potential risks that may affect industrial operations.
+
+Water testing helps industries monitor water quality, maintain process efficiency, protect equipment from corrosion and scaling, and ensure compliance with environmental and regulatory standards. Regular testing also helps identify water treatment requirements, improve operational performance, and support safe and sustainable water management.
+
+Whether water is used for manufacturing, cooling systems, boilers, or wastewater treatment, accurate testing provides valuable insights into its suitability for the intended purpose.
             </p>
 
             <h2>Parameters Tested</h2>
             <p>
                 Depending on the testing requirements, analysis may
                 include pH, TDS, suspended solids, chemical parameters
-                and other relevant indicators.
+                and other relevant indicators.## Parameters Tested
+
+Our industrial water testing services cover a comprehensive range of physical, chemical, and biological parameters to provide accurate insights into water quality and its suitability for different industrial applications.
+
+Depending on specific industry requirements, our water quality analysis may include pH levels, Total Dissolved Solids (TDS), Total Suspended Solids (TSS), turbidity, hardness, alkalinity, chlorides, sulphates, dissolved oxygen, chemical oxygen demand (COD), biochemical oxygen demand (BOD), heavy metals, and microbiological parameters.
+
+These detailed water quality assessments help identify contamination, evaluate treatment efficiency, prevent equipment damage, and ensure compliance with applicable environmental and industrial water quality standards.
+
+We support industries with reliable industrial water testing, water quality analysis, and laboratory testing solutions to promote efficient operations, regulatory compliance, and sustainable water management.
             </p>
         `
     }

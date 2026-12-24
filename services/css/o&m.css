@@ -190,7 +190,7 @@
 }
 
 .om-video-content p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin-bottom: 22px;
@@ -278,7 +278,7 @@
 }
 
 .om-services-header p {
-    color: #66736b;
+    color: #000;
     font-size: 15px;
     line-height: 1.8;
     margin: 0;
@@ -312,7 +312,7 @@
 }
 
 .om-service-number {
-    color: #a1afa5;
+    color: #142b45;
     font-size: 13px;
     font-weight: 700;
 }
@@ -323,7 +323,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf1f6;
+    background: #142b45;
     border-radius: 8px;
     color: #f28c28;
     font-size: 23px;
@@ -340,7 +340,7 @@
 }
 
 .om-service-card p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin-bottom: 25px;
@@ -425,7 +425,7 @@
 }
 
 .om-process-header p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.7;
     margin: 0;
@@ -443,7 +443,7 @@
 }
 
 .om-process-number {
-    color: #f28c28;
+    color: #142b45;
     font-size: 12px;
     font-weight: 700;
     margin-bottom: 20px;
@@ -455,7 +455,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf1f6;
+    background: #142b45;
     color: #f28c28;
     border-radius: 5px;
     font-size: 20px;
@@ -470,7 +470,7 @@
 }
 
 .om-process-card p {
-    color: #68766d;
+    color: #000;
     font-size: 13px;
     line-height: 1.7;
     margin: 0;
@@ -539,7 +539,7 @@
 }
 
 .om-manpower-content > p {
-    color: #68766d;
+    color: #142b45;
     font-size: 14px;
     line-height: 1.8;
     margin-bottom: 25px;
@@ -560,7 +560,18 @@
 }
 
 .om-manpower-item > i {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #142b45;
     color: #f28c28;
+
+    border-radius: 8px;
     font-size: 22px;
     margin-top: 2px;
 }
@@ -573,7 +584,7 @@
 }
 
 .om-manpower-item p {
-    color: #68766d;
+    color: #000;
     font-size: 13px;
     line-height: 1.6;
     margin: 0;
@@ -630,7 +641,7 @@
 }
 
 .om-supply-header p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
@@ -668,7 +679,7 @@
 }
 
 .om-supply-number {
-    color: #f28c28;
+    color: #142b45;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -739,7 +750,7 @@
 }
 
 .om-maintenance-header p {
-    color: #68766d;
+    color: #000;
     font-size: 14px;
     line-height: 1.8;
     margin: 0;
@@ -762,7 +773,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #edf1f6;
+    background: #142b45;
     color: #f28c28;
     border-radius: 6px;
     font-size: 20px;
@@ -771,7 +782,7 @@
 
 .om-maintenance-card > span {
     display: block;
-    color: #f28c28;
+    color: #142b45;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
