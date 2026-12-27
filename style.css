@@ -387,8 +387,8 @@ body {
 }
 
 .consultation-btn:hover {
-    background: #F3F5F7;
-    color: #142B45;
+    background: #142b45;
+    color: #f3f5f7;
 }
 /* =========================================
    NAVIGATION: SUBTLE GLASS PILL EFFECT
@@ -866,15 +866,32 @@ body {
 }
 
 .brand-section .brand-caption {
-    font-size: 12px;
+    font-size: 19px;
     color: #142B45;
     margin-top: 15px;
 }
-
+.certification{
+    background-color: #142B45;
+    color: #f3f5f7;
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+    font-size: 27px;
+    border-radius: 5px;
+    
+}
 /* Brand Video Mobile */
 
 @media (max-width: 768px) {
-
+.certification{
+    background-color: #142B45;
+    color: #f3f5f7;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 20px;
+    
+}
     .brand-section {
         padding: 60px 0;
     }

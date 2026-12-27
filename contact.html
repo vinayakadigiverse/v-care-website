@@ -99,7 +99,7 @@
 
                         <li>
                             <a class="dropdown-item" href="./services/html/EnvironmentalConsultancy.html">
-                                Environmental Consultancy &<br> Laboratory Testing
+                               Laboratory Testing &<br> Environmental Solutions
                             </a>
                         </li>
 
@@ -260,7 +260,8 @@
                 </div>
 
 
-                <form id="contactForm">
+                <form action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+ <input type="hidden" name="access_key" value="c8684cc5-399a-44d4-92e0-1f9c6c615415">
 
                     <div class="contact-form-row">
 
@@ -269,6 +270,7 @@
                             <label for="contactName">Full Name *</label>
 
                             <input type="text"
+                            name="name"
                                    id="contactName"
                                    placeholder="Enter your name"
                                    required>
@@ -282,6 +284,7 @@
 
                             <input type="email"
                                    id="contactEmail"
+                                   name="email"
                                    placeholder="Enter your email"
                                    required>
 
@@ -297,6 +300,7 @@
                             <label for="contactPhone">Phone Number</label>
 
                             <input type="tel"
+                            name="number"
                                    id="contactPhone"
                                    placeholder="Enter your phone number">
 
@@ -355,13 +359,13 @@
                         <i class="bi bi-arrow-up-right"></i>
 
                     </button>
-
+</form>
 
                     <p class="contact-form-note">
                         Your inquiry will be prepared in your email application.
                     </p>
 
-                </form>
+                
 
             </div>
 
@@ -370,6 +374,115 @@
     </div>
 
 </section>
+<script>
+    // =========================================
+// V-CARE CONTACT FORM - WEB3FORMS + WHATSAPP
+// =========================================
+
+const contactForm = document.querySelector(".contact-form-panel form");
+
+contactForm.addEventListener("submit", async function (e) {
+
+    e.preventDefault();
+
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+    // Business WhatsApp Number
+    const whatsappNumber = "918815866625";
+
+    // Get Form Data
+    const name = document.getElementById("contactName").value.trim();
+    const phone = document.getElementById("contactPhone").value.trim();
+    const email = document.getElementById("contactEmail").value.trim();
+    const service = document.getElementById("contactService").value;
+    const message = document.getElementById("contactMessage").value.trim();
+
+    // Prepare WhatsApp Message
+    const enquiryMessage = `
+NEW WEBSITE ENQUIRY - V-CARE SERVICES
+
+Name: ${name}
+
+Phone: ${phone}
+
+Email: ${email}
+
+Service Required: ${service}
+
+Message:
+${message}
+
+--------------------------------
+Enquiry received from V-Care Website
+`;
+
+    // WhatsApp URL
+    const whatsappURL =
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiryMessage)}`;
+
+    // Open blank tab immediately to avoid popup blocking
+    const whatsappWindow = window.open("about:blank", "_blank");
+
+    // Disable Button
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = "Sending Enquiry...";
+
+    try {
+
+        // Submit to Web3Forms
+        const formData = new FormData(contactForm);
+
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+
+            // Open WhatsApp after successful email submission
+            if (whatsappWindow) {
+                whatsappWindow.location.href = whatsappURL;
+            }
+
+            alert("Your enquiry has been submitted successfully!");
+
+            contactForm.reset();
+
+        } else {
+
+            if (whatsappWindow) {
+                whatsappWindow.close();
+            }
+
+            alert("Email sending failed: " + result.message);
+
+        }
+
+    } catch (error) {
+
+        if (whatsappWindow) {
+            whatsappWindow.close();
+        }
+
+        alert("Something went wrong. Please try again.");
+
+        console.error(error);
+
+    } finally {
+
+        submitBtn.disabled = false;
+
+        submitBtn.innerHTML = `
+            Submit Enquiry
+            <i class="bi bi-arrow-up-right"></i>
+        `;
+
+    }
+
+});
+</script>
 <!-- =========================================
      SECTION 10: PREMIUM FOOTER
 ========================================= -->
@@ -405,8 +518,8 @@
                         <i class="bi bi-facebook"></i>
                     </a>
 
-                    <a href="#" aria-label="YouTube">
-                        <i class="bi bi-youtube"></i>
+                    <a href="https://wa.me/918815866625" aria-label="Whatsapp">
+                        <i class="bi bi-whatsapp"></i>
                     </a>
                 </div>
 
@@ -438,7 +551,7 @@
                 <ul>
                     <li><a href="/services/html/STP.html">ETP &amp; STP Construction</a></li>
 <li><a href="/services/html/O&M.html">Plant Operation &amp; Maintenance</a></li>
-<li><a href="/services/html/EnvironmentalConsultancy.html">Environmental Consultancy &amp; Laboratory Testing</a></li>
+<li><a href="/services/html/EnvironmentalConsultancy.html">Laboratory Testing &<br> Environmental Solutions</a></li>
 <li><a href="/services/html/EnvironmentalClearances&Approvals.html">Environmental Clearances &amp; Approvals</a></li>
 <li><a href="/services/html/EnvironmentalAudits.html">Environmental Audits</a></li>
 <li><a href="/services/html/Pollution.html">Pollution NOC / CTE / CTO Assistance</a></li>
@@ -504,42 +617,6 @@
 </footer>
 
 
-<script>
-    /* =========================================
-   CONTACT FORM - EMAIL
-========================================= */
-
-document.getElementById("contactForm").addEventListener("submit", function (e) {
-
-    e.preventDefault();
-
-    const name = document.getElementById("contactName").value.trim();
-    const email = document.getElementById("contactEmail").value.trim();
-    const phone = document.getElementById("contactPhone").value.trim();
-    const service = document.getElementById("contactService").value;
-    const subject = document.getElementById("contactSubject").value.trim();
-    const message = document.getElementById("contactMessage").value.trim();
-
-    const recipient = "your-email@gmail.com";
-
-    const emailSubject = subject || `Inquiry - ${service}`;
-
-    const emailBody = `
-Name: ${name}
-Email: ${email}
-Phone: ${phone}
-Service: ${service}
-
-Message:
-${message}
-    `;
-
-    const gmailURL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(recipient)}&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
-
-    window.open(gmailURL, "_blank");
-
-});
-</script>
 <link rel="stylesheet" href="contact.css">
 <script src="./script/service.js"></script>
 <script src="/script.js"></script>

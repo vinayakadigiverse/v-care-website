@@ -218,54 +218,113 @@ startHeroSlider();
 // =========================================
 // V-CARE CONTACT FORM - WHATSAPP & GMAIL
 // =========================================
+// =========================================
+// V-CARE CONTACT FORM - WEB3FORMS + WHATSAPP
+// =========================================
 
 const contactForm = document.querySelector(".contact-form-card form");
 
-contactForm.addEventListener("submit", function (e) {
+contactForm.addEventListener("submit", async function (e) {
+
     e.preventDefault();
 
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+    // Business WhatsApp Number
+    const whatsappNumber = "918815866625";
+
+    // Get Form Data
     const name = document.getElementById("contactName").value.trim();
     const phone = document.getElementById("contactPhone").value.trim();
     const email = document.getElementById("contactEmail").value.trim();
     const service = document.getElementById("contactService").value;
     const message = document.getElementById("contactMessage").value.trim();
 
-    // V-CARE BUSINESS DETAILS
-    const whatsappNumber = "+917083021583";
-    const businessEmail = "vinayakadigiverse@gmail.com";
-
+    // Prepare WhatsApp Message
     const enquiryMessage = `
 NEW WEBSITE ENQUIRY - V-CARE SERVICES
 
 Name: ${name}
+
 Phone: ${phone}
+
 Email: ${email}
+
 Service Required: ${service}
 
 Message:
 ${message}
+
+--------------------------------
+Enquiry received from V-Care Website
 `;
 
-    // WHATSAPP URL
+    // WhatsApp URL
     const whatsappURL =
-        `https://wa.me/${+917083021583}?text=${encodeURIComponent(enquiryMessage)}`;
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiryMessage)}`;
 
-    // GMAIL URL
-    const gmailURL =
-        `https://mail.google.com/mail/?view=cm&fs=1&to=${businessEmail}&su=${encodeURIComponent("New Website Enquiry - V-Care Services")}&body=${encodeURIComponent(enquiryMessage)}`;
+    // Open blank tab immediately to avoid popup blocking
+    const whatsappWindow = window.open("about:blank", "_blank");
 
-    // OPEN BOTH
-    const whatsappWindow = window.open(whatsappURL, "_blank");
+    // Disable Button
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = "Sending Enquiry...";
 
-    const gmailWindow = window.open(gmailURL, "_blank");
+    try {
 
-    if (!whatsappWindow || !gmailWindow) {
-        alert("Please allow pop-ups to open WhatsApp and Gmail.");
+        // Submit to Web3Forms
+        const formData = new FormData(contactForm);
+
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+
+            // Open WhatsApp after successful email submission
+            if (whatsappWindow) {
+                whatsappWindow.location.href = whatsappURL;
+            }
+
+            alert("Your enquiry has been submitted successfully!");
+
+            contactForm.reset();
+
+        } else {
+
+            if (whatsappWindow) {
+                whatsappWindow.close();
+            }
+
+            alert("Email sending failed: " + result.message);
+
+        }
+
+    } catch (error) {
+
+        if (whatsappWindow) {
+            whatsappWindow.close();
+        }
+
+        alert("Something went wrong. Please try again.");
+
+        console.error(error);
+
+    } finally {
+
+        submitBtn.disabled = false;
+
+        submitBtn.innerHTML = `
+            Submit Enquiry
+            <i class="bi bi-arrow-up-right"></i>
+        `;
+
     }
 
-    contactForm.reset();
 });
-
 // =========================================
 // SECTION 08: FAQ ACCORDION
 // =========================================

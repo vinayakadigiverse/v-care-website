@@ -36,7 +36,7 @@
 .env-hero-label {
     display: inline-block;
     color: #f28c28;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: 2.5px;
     margin-bottom: 22px;
@@ -166,7 +166,7 @@
 
 .env-section-label {
     color: #142b45;
-    font-size: 11px;
+    font-size: 17px;
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -432,7 +432,7 @@
 .water-label {
     display: inline-block;
     color: #142b45;
-    font-size: 12px;
+    font-size: 17px;
     font-weight: 700;
     letter-spacing: 3px;
     margin-bottom: 18px;
@@ -631,7 +631,7 @@
 }
 
 .soil-label {
-    font-size: 12px;
+    font-size: 17px;
     font-weight: 700;
     letter-spacing: 2.5px;
     color: #142b45;
@@ -795,7 +795,7 @@
 
 .process-label {
     color: #142b45;
-    font-size: 12px;
+    font-size: 17px;
     letter-spacing: 3px;
     font-weight: 700;
     margin-bottom: 18px;
@@ -933,7 +933,7 @@
 .report-label {
     display: inline-block;
     color: #142b45;
-    font-size: 12px;
+    font-size: 17px;
     font-weight: 700;
     letter-spacing: 2.5px;
     margin-bottom: 18px;
