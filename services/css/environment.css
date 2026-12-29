@@ -148,6 +148,208 @@
 
 }
 /* =========================================
+   SECTION: ENVIRONMENTAL MONITORING SERVICES
+========================================= */
+
+.monitoring-services-section {
+    background: #F3F5F7;
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+
+/* HEADER */
+
+.monitoring-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 55px;
+}
+
+.monitoring-subtitle {
+    display: inline-block;
+    color: #142B45;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.monitoring-header h2 {
+    color: #142B45;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.monitoring-header h2 span {
+    color: #F28C28;
+}
+
+.monitoring-header p {
+    color: #252525;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* SERVICES GRID */
+
+.monitoring-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.monitoring-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(20, 43, 69, 0.08);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.monitoring-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(20, 43, 69, 0.12);
+}
+
+
+/* IMAGE */
+
+.monitoring-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.monitoring-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.monitoring-card:hover .monitoring-image img {
+    transform: scale(1.06);
+}
+
+
+/* CARD CONTENT */
+
+.monitoring-card-content {
+    padding: 25px;
+    position: relative;
+}
+
+.monitoring-number {
+    display: inline-block;
+    color: #142b45;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.monitoring-card-content h3 {
+    color: #142B45;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.monitoring-card-content p {
+    color: #252525;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.monitoring-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.monitoring-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .monitoring-services-section {
+        padding: 80px 0;
+    }
+
+    .monitoring-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .monitoring-image {
+        height: 240px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+    .monitoring-services-section {
+        padding: 60px 0;
+    }
+
+    .monitoring-header {
+        margin-bottom: 35px;
+    }
+
+    .monitoring-header h2 {
+        font-size: 28px;
+    }
+
+    .monitoring-header p {
+        font-size: 14px;
+    }
+
+    .monitoring-services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .monitoring-image {
+        height: 230px;
+    }
+
+    .monitoring-card-content {
+        padding: 22px;
+    }
+
+    .monitoring-card-content h3 {
+        font-size: 19px;
+    }
+
+}
+/* =========================================
    SECTION 02: WHAT WE ASSESS
 ========================================= */
 

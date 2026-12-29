@@ -18,7 +18,45 @@
          <!-- =========================================
      SECTION 01: PREMIUM GLASS NAVIGATION
 ========================================= -->
+<style>
+    #font{
+        color: #000;
+        font-size: 17px;
+    }
+    #fonts{
+        color: #fff; 
+        font-size: 16px;
+    }
+    /* RESPONSIVE IMAGE */
 
+.responsive-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+    .responsive-image {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+}
+
+/* TABLET */
+
+@media (min-width: 577px) and (max-width: 991px) {
+    .responsive-image {
+        width: 100%;
+        height: auto;
+    }
+}
+</style>
 <nav class="navbar navbar-expand-lg glass-navbar fixed-top">
 
     <div class="container">
@@ -80,7 +118,7 @@
                        role="button"
                        data-bs-toggle="dropdown">
 
-                        Services
+                        Services <i class="bi bi-arrow-down"></i>
 
                     </a>
 
@@ -184,7 +222,7 @@
                         <span>Handled With Clarity.</span>
                     </h1>
 
-                    <p>
+                    <p id="fonts">
                         From Consent to Establish (CTE) to Consent to Operate
                         (CTO) and pollution-related NOCs, we assist industries
                         with application preparation, documentation and
@@ -199,7 +237,7 @@
                             <i class="bi bi-arrow-down"></i>
                         </a>
 
-                        <a href="contact.html"
+                        <a href="/contact.html"
                            class="pollution-hero-link">
                             Speak With Our Team
                             <i class="bi bi-arrow-up-right"></i>
@@ -231,7 +269,7 @@
                             <span>Documentation</span>
                         </h3>
 
-                        <p>
+                        <p id="font">
                             Application preparation, document review
                             and procedural assistance.
                         </p>
@@ -275,17 +313,17 @@
 
                 <div class="pollution-hero-bottom-item">
                     <span class="pollution-bottom-number">01</span>
-                    <span>Application Assistance</span>
+                    <span id="fonts">Application Assistance</span>
                 </div>
 
                 <div class="pollution-hero-bottom-item">
                     <span class="pollution-bottom-number">02</span>
-                    <span>Documentation Support</span>
+                    <span id="fonts">Documentation Support</span>
                 </div>
 
                 <div class="pollution-hero-bottom-item">
                     <span class="pollution-bottom-number">03</span>
-                    <span>Regulatory Coordination</span>
+                    <span id="fonts">Regulatory Coordination</span>
                 </div>
 
             </div>
@@ -315,7 +353,7 @@
                 <span>Different Environmental Approvals.</span>
             </h2>
 
-            <p>
+            <p id="font">
                 Environmental consents and permissions depend on the
                 nature of the industry, its activities and applicable
                 regulatory requirements.
@@ -340,7 +378,7 @@
                 <div class="pollution-consent-description">
                     <h4>Before Establishing Your Industrial Facility</h4>
 
-                    <p>
+                    <p id="font">
                         Consent to Establish is generally required before
                         setting up or undertaking activities that require
                         prior consent from the concerned pollution control
@@ -350,7 +388,7 @@
 
                 <div class="pollution-consent-purpose">
                     <span>FOCUS</span>
-                    <p>
+                    <p id="font">
                         Proposed facility, pollution control measures,
                         project details and applicable requirements.
                     </p>
@@ -371,7 +409,7 @@
                 <div class="pollution-consent-description">
                     <h4>Before Commencing Applicable Operations</h4>
 
-                    <p>
+                    <p id="font">
                         Consent to Operate is generally required before
                         operating a facility covered under applicable
                         consent regulations and conditions.
@@ -380,7 +418,7 @@
 
                 <div class="pollution-consent-purpose">
                     <span>FOCUS</span>
-                    <p>
+                    <p id="font">
                         Installed systems, operational readiness,
                         compliance conditions and supporting records.
                     </p>
@@ -401,7 +439,7 @@
                 <div class="pollution-consent-description">
                     <h4>Specific Environmental Permissions</h4>
 
-                    <p>
+                    <p id="font">
                         Certain industrial activities or projects may
                         require additional environmental permissions,
                         clearances or NOCs from relevant authorities.
@@ -410,7 +448,7 @@
 
                 <div class="pollution-consent-purpose">
                     <span>FOCUS</span>
-                    <p>
+                    <p id="font">
                         Activity-specific permissions, applicable
                         authority requirements and documentation.
                     </p>
@@ -427,7 +465,7 @@
 
             <i class="bi bi-info-circle"></i>
 
-            <p>
+            <p id="fonts">
                 The applicable consent type, application procedure and
                 requirements depend on the industry, project and relevant
                 regulatory authority.
@@ -460,7 +498,7 @@
                     <span>To Authorization.</span>
                 </h2>
 
-                <p>
+                <p id="fonts">
                     Understanding the pollution consent process helps
                     industries prepare the right documents, identify
                     applicable requirements and navigate the regulatory
@@ -492,10 +530,12 @@
             <!-- RIGHT VIDEO -->
             <div class="pollution-video-box">
 
-                <video controls autoplay muted loop playsinline>
+               <!-- <video controls autoplay muted loop playsinline>
                     <source src="assets/pollution-consent.mp4" type="video/mp4">
                     Your browser does not support video.
                 </video>
+                -->
+                <img src="/assets/images/pollution-consent.png"  class="responsive-image" alt="">
 
                 <div class="pollution-video-caption">
                     <i class="bi bi-play-circle"></i>
@@ -524,7 +564,7 @@
                 <h2>Which Consent Does <span>Your Industry Need?</span></h2>
             </div>
 
-            <p>
+            <p id="font">
                 Different industrial activities require different
                 pollution control permissions. We help identify the
                 applicable consent and guide you through the process.
@@ -550,14 +590,14 @@
                 </div>
 
                 <div class="pollution-type-info">
-                    <p>
+                    <p id="font">
                         Required before establishing or setting up
                         applicable industrial units.
                     </p>
                 </div>
 
                 <div class="pollution-type-support">
-                    <p>
+                    <p id="font">
                         Application preparation, documentation
                         and regulatory assistance.
                     </p>
@@ -576,14 +616,14 @@
                 </div>
 
                 <div class="pollution-type-info">
-                    <p>
+                    <p id="font">
                         Required before commencing operations
                         where applicable under pollution laws.
                     </p>
                 </div>
 
                 <div class="pollution-type-support">
-                    <p>
+                    <p id="font">
                         Operational compliance documentation,
                         application and follow-up.
                     </p>
@@ -602,14 +642,14 @@
                 </div>
 
                 <div class="pollution-type-info">
-                    <p>
+                    <p id="font">
                         Required for continuing industrial operations
                         beyond the validity of existing consent.
                     </p>
                 </div>
 
                 <div class="pollution-type-support">
-                    <p>
+                    <p id="font">
                         Renewal preparation, compliance review
                         and submission assistance.
                     </p>
@@ -628,14 +668,14 @@
                 </div>
 
                 <div class="pollution-type-info">
-                    <p>
+                    <p id="font">
                         Applicable when changes are made to
                         approved plant operations or facility details.
                     </p>
                 </div>
 
                 <div class="pollution-type-support">
-                    <p>
+                    <p id="font">
                         Modification documentation and
                         regulatory application support.
                     </p>
@@ -647,7 +687,7 @@
 
         <div class="pollution-types-note">
             <i class="bi bi-info-circle"></i>
-            <p>
+            <p id="fonts">
                 Consent applicability depends on industrial category,
                 activity, location and applicable regulatory requirements.
             </p>
@@ -673,7 +713,7 @@
                 <span>From Start to Submission.</span>
             </h2>
 
-            <p>
+            <p id="font">
                 We simplify the pollution consent application process
                 by helping industries manage technical documentation,
                 application requirements and regulatory coordination.
@@ -691,7 +731,7 @@
 
                 <div class="pollution-service-list-content">
                     <h3>CTE Application Assistance</h3>
-                    <p>
+                    <p id="font">
                         Assistance with Consent to Establish applications,
                         technical details and supporting documentation.
                     </p>
@@ -709,7 +749,7 @@
 
                 <div class="pollution-service-list-content">
                     <h3>CTO Application Assistance</h3>
-                    <p>
+                    <p id="font">
                         Support in preparing and submitting Consent
                         to Operate applications for eligible facilities.
                     </p>
@@ -727,7 +767,7 @@
 
                 <div class="pollution-service-list-content">
                     <h3>Consent Renewal & Extension</h3>
-                    <p>
+                    <p id="font">
                         Assistance with renewal applications, validity
                         requirements and supporting compliance records.
                     </p>
@@ -745,7 +785,7 @@
 
                 <div class="pollution-service-list-content">
                     <h3>Technical Documentation</h3>
-                    <p>
+                    <p id="font">
                         Preparation and compilation of technical information,
                         process details and supporting documents.
                     </p>
@@ -763,7 +803,7 @@
 
                 <div class="pollution-service-list-content">
                     <h3>Regulatory Coordination</h3>
-                    <p>
+                    <p id="font">
                         Application follow-up and coordination
                         with relevant regulatory authorities.
                     </p>
@@ -781,7 +821,7 @@
 
                 <div class="pollution-service-list-content">
                     <h3>Compliance Guidance</h3>
-                    <p>
+                    <p id="font">
                         Guidance on applicable conditions,
                         requirements and pollution control obligations.
                     </p>
@@ -818,14 +858,14 @@
                     <span>To Consent.</span>
                 </h2>
 
-                <p>
+                <p id="fonts">
                     Every application is approached systematically
                     to help ensure the required information,
                     documentation and submission process
                     are handled efficiently.
                 </p>
 
-                <a href="contact.html" class="pollution-process-btn">
+                <a href="/contact.html" class="pollution-process-btn">
                     Start Your Application
                     <i class="bi bi-arrow-up-right"></i>
                 </a>
@@ -841,7 +881,7 @@
 
                     <div>
                         <h3>Initial Assessment</h3>
-                        <p>
+                        <p id="fonts">
                             Understand the facility, industrial activity,
                             consent category and applicable requirements.
                         </p>
@@ -855,7 +895,7 @@
 
                     <div>
                         <h3>Document Collection</h3>
-                        <p>
+                        <p id="fonts">
                             Gather facility details, technical information
                             and required supporting documents.
                         </p>
@@ -869,7 +909,7 @@
 
                     <div>
                         <h3>Application Preparation</h3>
-                        <p>
+                        <p id="fonts">
                             Prepare application details and supporting
                             documentation according to requirements.
                         </p>
@@ -883,7 +923,7 @@
 
                     <div>
                         <h3>Submission & Follow-Up</h3>
-                        <p>
+                        <p id="fonts">
                             Support the application submission
                             and coordinate follow-up where required.
                         </p>
@@ -897,7 +937,7 @@
 
                     <div>
                         <h3>Consent & Guidance</h3>
-                        <p>
+                        <p id="fonts">
                             Assist with understanding issued consent
                             conditions and relevant compliance obligations.
                         </p>
@@ -929,7 +969,7 @@
                 <span>For Your Application.</span>
             </h2>
 
-            <p>
+            <p id="font">
                 Documentation requirements may vary depending on
                 the industrial category, application type and
                 regulatory authority.
@@ -946,7 +986,7 @@
                     <i class="bi bi-check2-circle"></i>
                     <div>
                         <h4>Company & Ownership Details</h4>
-                        <p>
+                        <p id="font">
                             Business registration and applicable
                             identification details.
                         </p>
@@ -957,7 +997,7 @@
                     <i class="bi bi-check2-circle"></i>
                     <div>
                         <h4>Land & Site Documents</h4>
-                        <p>
+                        <p id="font">
                             Property documents, site details
                             and applicable land records.
                         </p>
@@ -968,7 +1008,7 @@
                     <i class="bi bi-check2-circle"></i>
                     <div>
                         <h4>Manufacturing Process</h4>
-                        <p>
+                        <p id="font">
                             Process flow, production details
                             and raw material information.
                         </p>
@@ -979,7 +1019,7 @@
                     <i class="bi bi-check2-circle"></i>
                     <div>
                         <h4>Water & Wastewater Details</h4>
-                        <p>
+                        <p id="font">
                             Water consumption, wastewater generation
                             and treatment arrangements.
                         </p>
@@ -990,7 +1030,7 @@
                     <i class="bi bi-check2-circle"></i>
                     <div>
                         <h4>Air Pollution Control Details</h4>
-                        <p>
+                        <p id="font">
                             Emission sources, control equipment
                             and relevant technical details.
                         </p>
@@ -1001,7 +1041,7 @@
                     <i class="bi bi-check2-circle"></i>
                     <div>
                         <h4>Waste Management Information</h4>
-                        <p>
+                        <p id="font">
                             Waste generation, storage, handling
                             and disposal arrangements.
                         </p>
@@ -1091,7 +1131,7 @@
 
                     <div>
                         <h3>Incomplete Documentation</h3>
-                        <p>
+                        <p id="font">
                             Missing or inconsistent supporting
                             information can complicate applications.
                         </p>
@@ -1105,7 +1145,7 @@
 
                     <div>
                         <h3>Unclear Consent Requirements</h3>
-                        <p>
+                        <p id="font">
                             Identifying the applicable category
                             and regulatory requirements can be difficult.
                         </p>
@@ -1119,7 +1159,7 @@
 
                     <div>
                         <h3>Application Queries</h3>
-                        <p>
+                        <p id="font">
                             Additional information or clarifications
                             may be required during application review.
                         </p>
@@ -1133,7 +1173,7 @@
 
                     <div>
                         <h3>Compliance Gaps</h3>
-                        <p>
+                        <p id="font">
                             Existing pollution control arrangements
                             may require evaluation or improvements.
                         </p>
@@ -1195,7 +1235,7 @@
 
                 </div>
 
-                <a href="contact.html" class="pollution-challenges-contact">
+                <a href="/contact.html" class="pollution-challenges-contact">
                     Discuss Your Requirement
                     <i class="bi bi-arrow-up-right"></i>
                 </a>
@@ -1227,13 +1267,13 @@
                     <span>CTE, CTO or Pollution NOC?</span>
                 </h2>
 
-                <p>
+                <p id="fonts">
                     Let V-Care assist you with documentation,
                     application preparation and regulatory
                     coordination for your pollution consent requirements.
                 </p>
 
-                <a href="contact.html" class="pollution-connect-btn">
+                <a href="/contact.html" class="pollution-connect-btn">
                     Contact V-Care
                     <i class="bi bi-arrow-up-right"></i>
                 </a>
@@ -1340,12 +1380,12 @@
 
                 <div class="footer-contact-item">
                     <i class="bi bi-geo-alt"></i>
-                    <p>Indore, Madhya Pradesh - 453331,INDIA</p>
+                    <p>Indore, Madhya Pradesh - 453331,India</p>
                 </div>
 
                 <div class="footer-contact-item">
                     <i class="bi bi-telephone"></i>
-                    <a href="tel:+91 8815866625"> +91 8815866625, +91 9893283710</a>
+                   <a> +91 8815866625, <br>+91 9893283710,<br>+91 9981660126</a>
                 </div>
 
                 <div class="footer-contact-item">
@@ -1357,7 +1397,7 @@
 
                 <div class="footer-contact-item">
                     <i class="bi bi-clock"></i>
-                    <p>Monday – Saturday · 9 AM – 6 PM</p>
+                    <p>Monday – Saturday · 9 AM – 5 PM</p>
                 </div>
 
             </div>
